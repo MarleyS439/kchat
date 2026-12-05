@@ -5,7 +5,7 @@
   <p>
     <img src="https://img.shields.io/badge/Desktop-KDE%20Plasma%206-1D99F3.svg" alt="KDE Plasma 6" />
     <img src="https://img.shields.io/badge/N%C3%BAcleo-Rust-B7410E.svg" alt="Núcleo em Rust" />
-    <img src="https://img.shields.io/badge/Interface-PyQt6-41CD52.svg" alt="Interface em PyQt6" />
+    <img src="https://img.shields.io/badge/Interface-PySide6-41CD52.svg" alt="Interface em PySide6" />
     <img src="https://img.shields.io/badge/Rede-BitChat%20%2B%20Nostr-8A2BE2.svg" alt="BitChat e Nostr" />
     <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-Propriet%C3%A1ria%2C%20uso%20gratuito-lightgrey.svg" alt="Licença: proprietária, uso gratuito" /></a>
   </p>
@@ -83,14 +83,14 @@ git clone https://github.com/MarleyS439/kchat.git && cd kchat
 
 ### Requisitos
 
-O KDE Plasma 6 é recomendado (o KChat é um aplicativo Qt 6 e também roda em outros desktops). Para compilar, é preciso **Rust 1.89 ou mais novo**, um compilador C, o `pkg-config` e os arquivos de desenvolvimento do D-Bus; para rodar, **Python 3 com PyQt6**, o **BlueZ** com o serviço `bluetooth` ativo e, opcionalmente, o Qt Multimedia (mensagens de voz) e o `notify-send`.
+O KDE Plasma 6 é recomendado (o KChat é um aplicativo Qt 6 e também roda em outros desktops). Para compilar, é preciso **Rust 1.89 ou mais novo**, um compilador C, o `pkg-config` e os arquivos de desenvolvimento do D-Bus; para rodar, **Python 3 com PySide6**, o **BlueZ** com o serviço `bluetooth` ativo e, opcionalmente, o Qt Multimedia (mensagens de voz) e o `notify-send`.
 
 | Distribuição | Comando |
 | --- | --- |
-| Arch Linux, CachyOS, EndeavourOS, Manjaro | `sudo pacman -S --needed rust base-devel dbus python-pyqt6 qt6-multimedia bluez bluez-utils libnotify git` |
-| Debian, Ubuntu | `sudo apt install cargo rustc build-essential pkg-config libdbus-1-dev python3-pyqt6 python3-pyqt6.qtmultimedia bluez libnotify-bin git` |
-| Fedora | `sudo dnf install cargo rust gcc pkgconf-pkg-config dbus-devel python3-pyqt6 qt6-qtmultimedia bluez libnotify git` |
-| openSUSE | `sudo zypper install cargo rust gcc pkgconf-pkg-config dbus-1-devel python3-PyQt6 qt6-multimedia bluez libnotify-tools git` |
+| Arch Linux, CachyOS, EndeavourOS, Manjaro | `sudo pacman -S --needed rust base-devel dbus pyside6 qt6-multimedia bluez bluez-utils libnotify git` |
+| Debian, Ubuntu | `sudo apt install cargo rustc build-essential pkg-config libdbus-1-dev python3-pyside6.qtwidgets python3-pyside6.qtnetwork python3-pyside6.qtdbus python3-pyside6.qtmultimedia bluez libnotify-bin git` |
+| Fedora | `sudo dnf install cargo rust gcc pkgconf-pkg-config dbus-devel python3-pyside6 qt6-qtmultimedia bluez libnotify git` |
+| openSUSE | `sudo zypper install cargo rust gcc pkgconf-pkg-config dbus-1-devel python3-pyside6 qt6-multimedia bluez libnotify-tools git` |
 
 Se a sua distribuição traz um Rust mais antigo (comum no Debian e nas versões LTS do Ubuntu), instale um atual com o [rustup](https://rustup.rs). Ative o Bluetooth com `sudo systemctl enable --now bluetooth`.
 
@@ -148,7 +148,7 @@ Como está organizado:
 ```
 core/    Núcleo em Rust: mesh Bluetooth LE, Noise, Nostr, criptografia, modo terminal.
          `kchat-core --ipc` fala JSON Lines em stdin/stdout com a interface.
-app/     Interface em PyQt6 (segue o tema do Plasma); inicia e supervisiona o núcleo.
+app/     Interface em PySide6 (segue o tema do Plasma); inicia e supervisiona o núcleo.
 po/      Traduções da interface (gettext); o núcleo tem um catálogo embutido.
 data/    Atalho do menu e metadados AppStream.
 tools/   Ferramentas de tradução (update_po.py, msgfmt.py) e o script das capturas de tela.
@@ -164,4 +164,4 @@ Copyright © 2026 MarleyS439. Todos os direitos reservados.
 
 O KChat é **software proprietário**. Qualquer pessoa ou empresa pode baixar, instalar e usar gratuitamente, em quantos computadores quiser. **Não** é permitido redistribuí-lo (inclusive no AUR, no Flathub ou em lojas de aplicativos), vendê-lo, modificá-lo, criar versões derivadas ou reaproveitar o código em outros projetos sem autorização por escrito. O código-fonte é público apenas para consulta e auditoria de segurança. Os termos completos estão em [LICENSE](LICENSE); para pedir outras autorizações, abra uma issue.
 
-O KChat implementa os protocolos BitChat, Noise e Nostr para fins de interoperabilidade e não é afiliado ao projeto BitChat nem endossado por ele. Componentes de terceiros (Qt, PyQt6, BlueZ, crates Rust, dados do Natural Earth) continuam sob suas próprias licenças; veja [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+O KChat implementa os protocolos BitChat, Noise e Nostr para fins de interoperabilidade e não é afiliado ao projeto BitChat nem endossado por ele. Componentes de terceiros (Qt, PySide6, BlueZ, crates Rust, dados do Natural Earth) continuam sob suas próprias licenças; veja [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

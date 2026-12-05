@@ -101,7 +101,7 @@
             <li class="chip"><span class="dot dot-blue"></span> <span data-i18n="chipBle">Bluetooth LE mesh</span></li>
             <li class="chip"><span class="dot dot-green"></span> <span data-i18n="chipE2e">End-to-end encrypted private chats</span></li>
             <li class="chip"><span class="dot dot-purple"></span> <span data-i18n="chipNostr">BitChat-compatible · Nostr</span></li>
-            <li class="chip"><span class="dot dot-orange"></span> <span data-i18n="chipStack">Rust core · PyQt6 interface</span></li>
+            <li class="chip"><span class="dot dot-orange"></span> <span data-i18n="chipStack">Rust core · PySide6 interface</span></li>
           </ul>
         </div>
 
@@ -388,7 +388,7 @@ kchat --help</code></pre>
               </tr>
               <tr>
                 <td><strong data-i18n="cRowRunLabel">To run</strong></td>
-                <td data-i18n-html="cRowRunVal">Python 3 with PyQt6 and BlueZ with the <code>bluetooth</code> service enabled. Optional: Qt Multimedia (voice messages) and <code>notify-send</code>.</td>
+                <td data-i18n-html="cRowRunVal">Python 3 with PySide6 and BlueZ with the <code>bluetooth</code> service enabled. Optional: Qt Multimedia (voice messages) and <code>notify-send</code>.</td>
               </tr>
               <tr>
                 <td><strong data-i18n="cRowNetLabel">Network</strong></td>
@@ -490,22 +490,22 @@ cd ../app && python3 -m kchat.main</code></pre>
             </div>
             <p class="code-label">Arch Linux, CachyOS, EndeavourOS, Manjaro</p>
             <div class="code-wrap">
-              <pre><code id="cmd-arch">sudo pacman -S --needed rust base-devel dbus python-pyqt6 qt6-multimedia bluez bluez-utils libnotify git</code></pre>
+              <pre><code id="cmd-arch">sudo pacman -S --needed rust base-devel dbus pyside6 qt6-multimedia bluez bluez-utils libnotify git</code></pre>
               <button type="button" class="copy-btn" data-copy="cmd-arch" data-i18n="btnCopy">Copy</button>
             </div>
             <p class="code-label">Debian, Ubuntu</p>
             <div class="code-wrap">
-              <pre><code id="cmd-debian">sudo apt install cargo rustc build-essential pkg-config libdbus-1-dev python3-pyqt6 python3-pyqt6.qtmultimedia bluez libnotify-bin git</code></pre>
+              <pre><code id="cmd-debian">sudo apt install cargo rustc build-essential pkg-config libdbus-1-dev python3-pyside6.qtwidgets python3-pyside6.qtnetwork python3-pyside6.qtdbus python3-pyside6.qtmultimedia bluez libnotify-bin git</code></pre>
               <button type="button" class="copy-btn" data-copy="cmd-debian" data-i18n="btnCopy">Copy</button>
             </div>
             <p class="code-label">Fedora</p>
             <div class="code-wrap">
-              <pre><code id="cmd-fedora">sudo dnf install cargo rust gcc pkgconf-pkg-config dbus-devel python3-pyqt6 qt6-qtmultimedia bluez libnotify git</code></pre>
+              <pre><code id="cmd-fedora">sudo dnf install cargo rust gcc pkgconf-pkg-config dbus-devel python3-pyside6 qt6-qtmultimedia bluez libnotify git</code></pre>
               <button type="button" class="copy-btn" data-copy="cmd-fedora" data-i18n="btnCopy">Copy</button>
             </div>
             <p class="code-label">openSUSE</p>
             <div class="code-wrap">
-              <pre><code id="cmd-suse">sudo zypper install cargo rust gcc pkgconf-pkg-config dbus-1-devel python3-PyQt6 qt6-multimedia bluez libnotify-tools git</code></pre>
+              <pre><code id="cmd-suse">sudo zypper install cargo rust gcc pkgconf-pkg-config dbus-1-devel python3-pyside6 qt6-multimedia bluez libnotify-tools git</code></pre>
               <button type="button" class="copy-btn" data-copy="cmd-suse" data-i18n="btnCopy">Copy</button>
             </div>
           </div>

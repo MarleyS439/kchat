@@ -4,9 +4,9 @@ from __future__ import annotations
 import os
 import re
 
-from PyQt6.QtCore import QEvent, QRegularExpression, Qt, pyqtSignal
-from PyQt6.QtGui import QColor, QIcon, QRegularExpressionValidator
-from PyQt6.QtWidgets import (
+from PySide6.QtCore import QEvent, QRegularExpression, Qt, Signal
+from PySide6.QtGui import QColor, QIcon, QRegularExpressionValidator
+from PySide6.QtWidgets import (
     QCheckBox, QComboBox, QDialog, QDialogButtonBox, QFormLayout, QFrame, QGroupBox, QHBoxLayout, QLabel,
     QLineEdit, QListWidget, QListWidgetItem, QPushButton, QSpinBox, QTabWidget, QVBoxLayout, QWidget,
 )
@@ -120,8 +120,8 @@ class NewChatDialog(QDialog):
 class SettingsDialog(QDialog):
     """Configurações. Tudo vale ao salvar, menos os relays, que entram e saem na hora."""
 
-    relay_add = pyqtSignal(str)
-    relay_remove = pyqtSignal(str)
+    relay_add = Signal(str)
+    relay_remove = Signal(str)
 
     def __init__(self, state: dict, prefs: dict, tray_icons: dict, parent=None):
         super().__init__(parent)
@@ -407,7 +407,7 @@ class SendFileDialog(QDialog):
         return self._reduced if (self.kind == "image" and self.reduce.isChecked() and self._reduced) else self.original
 
     def _refresh(self):
-        from PyQt6.QtGui import QPixmap
+        from PySide6.QtGui import QPixmap
         media = self.media
         if self.kind == "image" and self.reduce.isChecked() and not self._reduced:
             self._reduced = media.prepare_image(self.original) or ""

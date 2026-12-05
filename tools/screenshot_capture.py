@@ -17,9 +17,9 @@ import time
 REPO, OUT, SUFFIX, CORE = sys.argv[1:5]
 sys.path.insert(0, os.path.join(REPO, "app"))
 
-from PyQt6.QtCore import QPoint, QRectF, Qt, QTimer  # noqa: E402
-from PyQt6.QtGui import QColor, QCursor, QImage, QLinearGradient, QPainter, QPainterPath  # noqa: E402
-from PyQt6.QtWidgets import QApplication  # noqa: E402
+from PySide6.QtCore import QPoint, QRectF, Qt, QTimer  # noqa: E402
+from PySide6.QtGui import QColor, QCursor, QImage, QLinearGradient, QPainter, QPainterPath  # noqa: E402
+from PySide6.QtWidgets import QApplication  # noqa: E402
 
 from kchat import APP_ID, APP_NAME, ICON_PATH, i18n  # noqa: E402
 
@@ -193,7 +193,7 @@ app.setApplicationDisplayName(APP_NAME)
 app.setDesktopFileName(APP_ID)
 i18n.install_qt_translators(app)
 if os.path.exists(ICON_PATH):
-    from PyQt6.QtGui import QIcon
+    from PySide6.QtGui import QIcon
     app.setWindowIcon(QIcon(ICON_PATH))
 
 GLOBE = globe_event()

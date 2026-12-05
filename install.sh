@@ -139,9 +139,10 @@ pkg() {
     cc:fedora) echo "gcc pkgconf-pkg-config" ;; cc:suse) echo "gcc pkgconf-pkg-config" ;;
     dbus:arch) echo "dbus" ;;             dbus:debian) echo "libdbus-1-dev" ;;
     dbus:fedora) echo "dbus-devel" ;;     dbus:suse) echo "dbus-1-devel" ;;
-    pyqt:arch) echo "python-pyqt6" ;;     pyqt:debian) echo "python3-pyqt6" ;;
-    pyqt:fedora) echo "python3-pyqt6" ;;  pyqt:suse) echo "python3-PyQt6" ;;
-    mm:arch) echo "qt6-multimedia" ;;     mm:debian) echo "python3-pyqt6.qtmultimedia" ;;
+    pyside:arch) echo "pyside6" ;;
+    pyside:debian) echo "python3-pyside6.qtwidgets python3-pyside6.qtnetwork python3-pyside6.qtdbus" ;;
+    pyside:fedora) echo "python3-pyside6" ;; pyside:suse) echo "python3-pyside6" ;;
+    mm:arch) echo "qt6-multimedia" ;;     mm:debian) echo "python3-pyside6.qtmultimedia" ;;
     mm:fedora) echo "qt6-qtmultimedia" ;; mm:suse) echo "qt6-multimedia" ;;
     bluez:arch) echo "bluez bluez-utils" ;; bluez:*) echo "bluez" ;;
     notify:arch) echo "libnotify" ;;      notify:debian) echo "libnotify-bin" ;;
@@ -162,11 +163,11 @@ install_cmd() {
 
 version_ge() { [[ "$(printf '%s\n%s\n' "$2" "$1" | sort -V | head -n1)" == "$2" ]]; }
 
-# Python with the system PyQt6 (a virtualenv or pyenv usually lacks it).
+# Python with the system PySide6 (a virtualenv or pyenv usually lacks it).
 PYTHON=""
 for p in /usr/bin/python3 "$(command -v python3 2>/dev/null || true)"; do
   [[ -n "$p" && -x "$p" ]] || continue
-  if "$p" -c "import PyQt6.QtWidgets, PyQt6.QtDBus, PyQt6.QtNetwork" 2>/dev/null; then PYTHON="$p"; break; fi
+  if "$p" -c "import PySide6.QtWidgets, PySide6.QtDBus, PySide6.QtNetwork" 2>/dev/null; then PYTHON="$p"; break; fi
 done
 [[ -n "$PYTHON" ]] || PYTHON="$(command -v python3 2>/dev/null || true)"
 
@@ -186,9 +187,9 @@ else
   [[ " ${need[*]} " == *" cc "* ]] || need+=(cc)
   need+=(dbus)          # cannot be checked without pkg-config
 fi
-if [[ -z "$PYTHON" ]] || ! "$PYTHON" -c "import PyQt6.QtWidgets, PyQt6.QtDBus, PyQt6.QtNetwork" 2>/dev/null; then
-  need+=(pyqt)
-elif ! "$PYTHON" -c "import PyQt6.QtMultimedia" 2>/dev/null; then
+if [[ -z "$PYTHON" ]] || ! "$PYTHON" -c "import PySide6.QtWidgets, PySide6.QtDBus, PySide6.QtNetwork" 2>/dev/null; then
+  need+=(pyside)
+elif ! "$PYTHON" -c "import PySide6.QtMultimedia" 2>/dev/null; then
   optional+=(mm); notes+=("Without Qt Multimedia, voice messages and audio playback are disabled.")
 fi
 command -v bluetoothctl >/dev/null || command -v bluetoothd >/dev/null || [[ -x /usr/lib/bluetooth/bluetoothd ]] \

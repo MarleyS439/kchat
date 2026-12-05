@@ -4,11 +4,11 @@ from __future__ import annotations
 import math
 from typing import List, Optional, Tuple
 
-from PyQt6.QtCore import QEasingCurve, QEvent, QPointF, QRectF, QSize, Qt, QVariantAnimation, pyqtSignal
-from PyQt6.QtGui import (
+from PySide6.QtCore import QEasingCurve, QEvent, QPointF, QRectF, QSize, Qt, QVariantAnimation, Signal
+from PySide6.QtGui import (
     QBrush, QColor, QFontMetricsF, QPainter, QPainterPath, QPalette, QPen, QPolygonF, QRadialGradient,
 )
-from PyQt6.QtWidgets import (
+from PySide6.QtWidgets import (
     QApplication, QCheckBox, QComboBox, QDialog, QFormLayout, QGroupBox, QHBoxLayout, QLabel, QLineEdit,
     QListWidget, QListWidgetItem, QPushButton, QStyle, QToolButton, QToolTip, QVBoxLayout, QWidget,
 )
@@ -167,8 +167,8 @@ def region_label(region: dict) -> str:
 
 # --------------------------------------------------------------------- widget
 class GlobeView(QWidget):
-    region_clicked = pyqtSignal(int)
-    point_clicked = pyqtSignal(float, float)
+    region_clicked = Signal(int)
+    point_clicked = Signal(float, float)
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -535,9 +535,9 @@ class GlobeView(QWidget):
 class GlobeWindow(QDialog):
     """Janela do globo. Não fala com o núcleo: quem a abre liga os sinais."""
 
-    search_requested = pyqtSignal(str)
-    point_requested = pyqtSignal(float, float)
-    join_requested = pyqtSignal(str, bool)
+    search_requested = Signal(str)
+    point_requested = Signal(float, float)
+    join_requested = Signal(str, bool)
 
     def __init__(self, parent=None):
         super().__init__(parent)

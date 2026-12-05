@@ -7,9 +7,9 @@ import subprocess
 import time
 from typing import Dict, List, Optional
 
-from PyQt6.QtCore import QEvent, QProcess, QSettings, QSize, QStringListModel, Qt, QTimer, pyqtSignal
-from PyQt6.QtGui import QAction, QCloseEvent, QIcon, QKeySequence
-from PyQt6.QtWidgets import (
+from PySide6.QtCore import QEvent, QProcess, QSettings, QSize, QStringListModel, Qt, QTimer, Signal
+from PySide6.QtGui import QAction, QCloseEvent, QIcon, QKeySequence
+from PySide6.QtWidgets import (
     QApplication, QCompleter, QFileDialog, QHBoxLayout, QLabel, QLineEdit, QListWidget, QListWidgetItem,
     QMainWindow, QMenu, QMessageBox, QProgressBar, QSplitter, QSystemTrayIcon, QToolButton, QVBoxLayout, QWidget,
 )
@@ -49,8 +49,8 @@ def _kind_icon(kind: str) -> QIcon:
 class ChatInput(QLineEdit):
     """Campo de mensagem com histórico (↑/↓) e autocompletar de comandos."""
 
-    image_pasted = pyqtSignal(object)  # QImage
-    escape_pressed = pyqtSignal()
+    image_pasted = Signal(object)  # QImage
+    escape_pressed = Signal()
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -1022,8 +1022,8 @@ class MainWindow(QMainWindow):
             self.tray.setVisible(v["tray"])
 
     def _open_debug_log(self):
-        from PyQt6.QtCore import QUrl
-        from PyQt6.QtGui import QDesktopServices
+        from PySide6.QtCore import QUrl
+        from PySide6.QtGui import QDesktopServices
         from kchat.core_process import debug_log_path
         path = debug_log_path()
         if os.path.exists(path):

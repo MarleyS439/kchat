@@ -11,11 +11,11 @@ import os
 import shutil
 from collections import OrderedDict
 
-from PyQt6.QtCore import QModelIndex, QPoint, QRect, QSize, Qt, QUrl, pyqtSignal
-from PyQt6.QtGui import (
+from PySide6.QtCore import QModelIndex, QPoint, QRect, QSize, Qt, QUrl, Signal
+from PySide6.QtGui import (
     QAction, QColor, QDesktopServices, QFont, QFontMetrics, QImageReader, QKeySequence, QPainter, QPalette, QPixmap,
 )
-from PyQt6.QtWidgets import (
+from PySide6.QtWidgets import (
     QAbstractItemView, QApplication, QFileDialog, QListView, QMenu, QStyle, QStyledItemDelegate,
     QStyleOptionViewItem,
 )
@@ -287,8 +287,8 @@ def _paint_attachment_impl(self, painter: QPainter, m: Message, kind: str, area:
     if kind == "image":
         pm = THUMBS.get(path)
         painter.save()
-        from PyQt6.QtCore import QRectF
-        from PyQt6.QtGui import QPainterPath
+        from PySide6.QtCore import QRectF
+        from PySide6.QtGui import QPainterPath
         clip = QPainterPath()
         clip.addRoundedRect(QRectF(body), 8, 8)
         painter.setClipPath(clip)
@@ -369,9 +369,9 @@ MessageDelegate._paint_attachment = _paint_attachment_impl
 
 
 class MessageView(QListView):
-    reply_requested = pyqtSignal(str)       # apelido para responder
-    dm_requested = pyqtSignal(object)       # Message (abrir conversa privada)
-    play_requested = pyqtSignal(str)        # caminho do áudio
+    reply_requested = Signal(str)       # apelido para responder
+    dm_requested = Signal(object)       # Message (abrir conversa privada)
+    play_requested = Signal(str)        # caminho do áudio
 
     def __init__(self, model: RoomModel, parent=None):
         super().__init__(parent)
@@ -421,7 +421,7 @@ class MessageView(QListView):
             try:
                 shutil.copyfile(src, dest)
             except OSError as e:
-                from PyQt6.QtWidgets import QMessageBox
+                from PySide6.QtWidgets import QMessageBox
                 QMessageBox.warning(self, _("Save"), _("Could not save: {error}").format(error=e))
 
     def _on_scroll(self, value: int):

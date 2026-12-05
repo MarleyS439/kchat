@@ -10,7 +10,7 @@ import time
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Set, Tuple
 
-from PyQt6.QtCore import QAbstractListModel, QDate, QLocale, QModelIndex, Qt
+from PySide6.QtCore import QAbstractListModel, QDate, QLocale, QModelIndex, Qt
 
 from kchat.i18n import _
 

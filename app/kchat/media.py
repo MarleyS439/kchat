@@ -12,8 +12,8 @@ import os
 import time
 from typing import List, Optional
 
-from PyQt6.QtCore import QMimeDatabase, QObject, Qt, QTimer, QUrl, pyqtSignal
-from PyQt6.QtGui import QImage, QImageReader
+from PySide6.QtCore import QMimeDatabase, QObject, Qt, QTimer, QUrl, Signal
+from PySide6.QtGui import QImage, QImageReader
 
 from kchat.i18n import _
 
@@ -115,20 +115,20 @@ def estimate_seconds(size: int) -> int:
 def multimedia_available() -> bool:
     import importlib.util
     try:
-        return importlib.util.find_spec("PyQt6.QtMultimedia") is not None
+        return importlib.util.find_spec("PySide6.QtMultimedia") is not None
     except (ImportError, ValueError):
         return False
 
 
 class VoiceRecorder(QObject):
     """Grava mensagem de voz no formato do BitChat. Para sozinho em VOICE_MAX_SECONDS."""
-    tick = pyqtSignal(int)            # segundos gravados
-    finished = pyqtSignal(str)        # caminho do .m4a
-    failed = pyqtSignal(str)
+    tick = Signal(int)            # segundos gravados
+    finished = Signal(str)        # caminho do .m4a
+    failed = Signal(str)
 
     def __init__(self, parent=None):
         super().__init__(parent)
-        from PyQt6.QtMultimedia import QAudioInput, QMediaCaptureSession, QMediaDevices, QMediaFormat, QMediaRecorder
+        from PySide6.QtMultimedia import QAudioInput, QMediaCaptureSession, QMediaDevices, QMediaFormat, QMediaRecorder
         self._QMediaRecorder = QMediaRecorder
         self._devices = QMediaDevices
         self._session = QMediaCaptureSession(self)
@@ -143,7 +143,7 @@ class VoiceRecorder(QObject):
         self._rec.setAudioChannelCount(1)
         self._rec.setAudioBitRate(20000)
         self._rec.setEncodingMode(QMediaRecorder.EncodingMode.ConstantBitRateEncoding)
-        # No PyQt6, sinais com argumento enum (errorOccurred, recorderStateChanged) não
+        # Sinais com argumento enum (errorOccurred, recorderStateChanged) nem sempre
         # conectam. Usamos errorChanged (sem argumentos) e verificamos o estado por polling.
         self._rec.errorChanged.connect(self._on_error)
         self._stop_poll = QTimer(self)
@@ -237,11 +237,11 @@ class VoiceRecorder(QObject):
 
 class AudioPlayer(QObject):
     """Um único player para as mensagens de voz (tocar uma pausa a anterior)."""
-    changed = pyqtSignal()
+    changed = Signal()
 
     def __init__(self, parent=None):
         super().__init__(parent)
-        from PyQt6.QtMultimedia import QAudioOutput, QMediaPlayer
+        from PySide6.QtMultimedia import QAudioOutput, QMediaPlayer
         self._QMediaPlayer = QMediaPlayer
         self._player = QMediaPlayer(self)
         self._out = QAudioOutput(self)

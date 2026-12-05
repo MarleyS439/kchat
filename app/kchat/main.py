@@ -65,10 +65,10 @@ def _dispatch_cli(argv):
 
 _dispatch_cli(sys.argv)
 
-from PyQt6.QtCore import QTimer  # noqa: E402
-from PyQt6.QtGui import QIcon  # noqa: E402
-from PyQt6.QtNetwork import QLocalServer, QLocalSocket  # noqa: E402
-from PyQt6.QtWidgets import QApplication  # noqa: E402
+from PySide6.QtCore import QTimer  # noqa: E402
+from PySide6.QtGui import QIcon  # noqa: E402
+from PySide6.QtNetwork import QLocalServer, QLocalSocket  # noqa: E402
+from PySide6.QtWidgets import QApplication  # noqa: E402
 
 
 def _server_name() -> str:

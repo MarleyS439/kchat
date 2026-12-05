@@ -214,7 +214,7 @@ def qt_locale_name() -> str:
 def install_qt_translators(app) -> None:
     """Loads Qt's own translations (Ok/Cancel/Save, file dialog…) for the chosen language."""
     try:
-        from PyQt6.QtCore import QLibraryInfo, QLocale, QTranslator
+        from PySide6.QtCore import QLibraryInfo, QLocale, QTranslator
     except ImportError:
         return
     if LANG == "en":

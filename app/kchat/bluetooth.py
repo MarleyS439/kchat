@@ -10,8 +10,8 @@ from typing import Optional
 
 import xml.etree.ElementTree as ET
 
-from PyQt6.QtCore import QObject, QTimer, pyqtSignal, pyqtSlot
-from PyQt6.QtDBus import QDBusConnection, QDBusInterface, QDBusMessage, QDBusVariant
+from PySide6.QtCore import SLOT, QObject, QTimer, Signal, Slot
+from PySide6.QtDBus import QDBusConnection, QDBusInterface, QDBusMessage, QDBusVariant
 
 from kchat.i18n import _
 
@@ -30,7 +30,7 @@ STATE_ON = "on"
 
 
 class BluetoothMonitor(QObject):
-    state_changed = pyqtSignal(str, str)   # estado, nome do adaptador
+    state_changed = Signal(str, str)   # estado, nome do adaptador
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -45,7 +45,7 @@ class BluetoothMonitor(QObject):
             # Reage na hora a mudanças de propriedade (ligar/desligar).
             try:
                 self._bus.connect(BLUEZ, "/org/bluez/hci0", PROPS_IFACE, "PropertiesChanged",
-                                  self._on_props_changed)
+                                  self, SLOT("_on_props_changed(QDBusMessage)"))
             except Exception:
                 pass  # o polling cobre
 
@@ -123,6 +123,6 @@ class BluetoothMonitor(QObject):
         QTimer.singleShot(500, self.refresh)
         return ""
 
-    @pyqtSlot(QDBusMessage)
+    @Slot(QDBusMessage)
     def _on_props_changed(self, _msg):
         QTimer.singleShot(100, self.refresh)

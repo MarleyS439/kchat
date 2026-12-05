@@ -6,7 +6,7 @@ change the rights those licenses grant for those components.
 
 KChat's source code does not include copies of third-party source code: the Rust crates below are
 downloaded by `cargo` from [crates.io](https://crates.io) at build time (exact versions in
-`core/Cargo.lock`), and Qt, PyQt6 and BlueZ come from your Linux distribution.
+`core/Cargo.lock`), and Qt, PySide6 and BlueZ come from your Linux distribution.
 
 ## Protocols
 
@@ -61,10 +61,17 @@ cd core && cargo metadata --format-version 1 --locked | python3 -c 'import json,
 
 ## System components (installed from your distribution)
 
-- **Qt 6** (LGPL-3.0 / GPL), <https://www.qt.io>
-- **PyQt6** (GPL-3.0 or a commercial license from Riverbank Computing),
-  <https://www.riverbankcomputing.com/software/pyqt/>. KChat does not include PyQt6; it uses the copy
+- **Qt 6** (LGPL-3.0-only), <https://www.qt.io/licensing/open-source-lgpl-obligations>
+- **PySide6 and shiboken6** (Qt for Python, LGPL-3.0-only),
+  <https://doc.qt.io/qtforpython-6/licenses.html>. KChat does not include PySide6; it uses the copy
   installed on your system.
 - **BlueZ** (GPL-2.0 / LGPL-2.1), <http://www.bluez.org>, used through its D-Bus interface.
 - **Python 3** (PSF License), <https://www.python.org>
 - **Breeze icons** and other freedesktop icon themes, used by name from your desktop theme.
+
+**Your rights under the LGPL.** Qt, PySide6 and the LGPL parts of BlueZ are used as shared libraries
+or through D-Bus, unmodified. You may replace them with other compatible versions, including versions
+you have modified, and the KChat license does not forbid the reverse engineering needed to debug such
+modifications. The full license texts come with each component in your distribution (usually under
+`/usr/share/licenses/`) and are also available at <https://www.gnu.org/licenses/lgpl-3.0.html> and
+<https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html>.

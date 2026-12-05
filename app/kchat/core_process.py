@@ -12,7 +12,7 @@ import os
 import time
 from typing import Callable, Dict, Optional
 
-from PyQt6.QtCore import QObject, QProcess, QProcessEnvironment, QTimer, pyqtSignal
+from PySide6.QtCore import QObject, QProcess, QProcessEnvironment, QTimer, Signal
 
 from kchat.i18n import _
 from kchat.paths import find_core_binary
@@ -34,22 +34,22 @@ def debug_log_path() -> str:
 
 class CoreClient(QObject):
     # Ciclo de vida
-    connected = pyqtSignal(dict)          # evento hello
-    disconnected = pyqtSignal(str)        # motivo
-    fatal = pyqtSignal(str)               # não dá para iniciar (binário ausente etc.)
-    already_running = pyqtSignal(str)     # outra instância (terminal) usando o Bluetooth
+    connected = Signal(dict)          # evento hello
+    disconnected = Signal(str)        # motivo
+    fatal = Signal(str)               # não dá para iniciar (binário ausente etc.)
+    already_running = Signal(str)     # outra instância (terminal) usando o Bluetooth
     # Eventos do núcleo
-    state_changed = pyqtSignal(dict)
-    messages_received = pyqtSignal(list)
-    note_received = pyqtSignal(str)
-    dm_alert = pyqtSignal(str)
-    file_saved = pyqtSignal(str)
-    room_cleared = pyqtSignal(str)
-    blescan_result = pyqtSignal(list)
-    transfer_update = pyqtSignal(dict)
-    globe_data = pyqtSignal(dict)         # regiões dos relays (e o mapa, ao abrir)
-    globe_results = pyqtSignal(str, list) # busca, lugares encontrados
-    globe_point = pyqtSignal(dict)        # lugar clicado no globo
+    state_changed = Signal(dict)
+    messages_received = Signal(list)
+    note_received = Signal(str)
+    dm_alert = Signal(str)
+    file_saved = Signal(str)
+    room_cleared = Signal(str)
+    blescan_result = Signal(list)
+    transfer_update = Signal(dict)
+    globe_data = Signal(dict)         # regiões dos relays (e o mapa, ao abrir)
+    globe_results = Signal(str, list) # busca, lugares encontrados
+    globe_point = Signal(dict)        # lugar clicado no globo
 
     def __init__(self, parent=None):
         super().__init__(parent)

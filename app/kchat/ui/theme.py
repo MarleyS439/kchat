@@ -3,8 +3,8 @@ from __future__ import annotations
 
 import hashlib
 
-from PyQt6.QtGui import QColor, QIcon, QPalette
-from PyQt6.QtWidgets import QApplication
+from PySide6.QtGui import QColor, QIcon, QPalette
+from PySide6.QtWidgets import QApplication
 
 
 def is_dark() -> bool:
