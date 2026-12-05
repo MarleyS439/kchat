@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KChat — Bluetooth mesh and Nostr chat for KDE Plasma</title>
+  <meta name="description" content="KChat lets you chat with people nearby over Bluetooth LE, with no internet, mobile network or account, in the public #mesh channel or in end-to-end encrypted private chats. Compatible with the BitChat apps, with regional Nostr channels and a terminal mode." />
+  <link rel="canonical" href="https://marleys439.github.io/kchat/" />
+  <meta name="theme-color" content="#1d99f3" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1e20" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KChat" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:url" content="https://marleys439.github.io/kchat/" />
+  <meta property="og:title" content="KChat — Bluetooth mesh and Nostr chat for KDE Plasma" />
+  <meta property="og:description" content="Chat with people nearby over Bluetooth, no internet needed, right from KDE Plasma. Talks to the BitChat apps for Android and iOS and joins regional Nostr channels." />
+  <meta property="og:image" content="https://marleys439.github.io/kchat/screenshots/chat.png" />
+  <meta property="og:image:width" content="1152" />
+  <meta property="og:image:height" content="720" />
+  <meta property="og:image:alt" content="The KChat #mesh channel with people nearby, a photo and a voice message" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KChat — Bluetooth mesh and Nostr chat for KDE Plasma" />
+  <meta name="twitter:description" content="Chat with people nearby over Bluetooth, no internet needed, right from KDE Plasma." />
+  <meta name="twitter:image" content="https://marleys439.github.io/kchat/screenshots/chat.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/kchat.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Plasma Top Panel -->
+  <header class="plasma-panel" role="banner">
+    <div class="container panel-inner">
+      <a href="#top" class="brand" aria-label="KChat home">
+        <img src="assets/kchat.svg" alt="KChat" width="28" height="28" class="brand-icon" />
+        <span class="brand-name">KChat</span>
+        <span class="badge-plasma" data-i18n="panelBadge">Linux · KDE Plasma</span>
+      </a>
+
+      <nav class="panel-nav" aria-label="Primary navigation">
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+        <a href="#terminal" data-i18n="navTerminal">Terminal</a>
+        <a href="#compatibility" data-i18n="navCompat">Requirements</a>
+        <a href="#install" data-i18n="navInstall">Install</a>
+        <a href="https://marleys439.github.io/" data-i18n="navApps">More apps</a>
+      </nav>
+
+      <div class="panel-actions">
+        <button id="langToggle" type="button" class="breeze-toolbtn" title="Switch language / Trocar idioma" aria-label="Switch language">
+          <span class="toolbtn-label" id="langLabel">PT</span>
+        </button>
+        <button id="themeToggle" type="button" class="breeze-toolbtn" title="Toggle Breeze Light/Dark" aria-label="Toggle Breeze Light/Dark">
+          <svg id="themeIconSun" class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <svg id="themeIconMoon" class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+          <span class="toolbtn-label" id="themeLabel">Dark</span>
+        </button>
+        <a href="https://github.com/MarleyS439/kchat" target="_blank" rel="noopener noreferrer" class="breeze-btn breeze-btn-ghost">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <img src="assets/kchat-symbolic.svg" alt="" width="16" height="16" class="symbolic-tint" />
+            <span data-i18n="heroKicker">Bluetooth mesh chat · no internet needed</span>
+          </div>
+          <h1 data-i18n="heroTitle">Chat with people nearby over Bluetooth, right from KDE Plasma</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            KChat talks to people around you over Bluetooth LE, with no internet, mobile network or account, in the public #mesh channel or in end-to-end encrypted private chats. It is compatible with the BitChat mesh network, so it talks to the BitChat apps for Android and iOS. Over the internet, it also joins regional Nostr channels, which you pick on a 3D globe of the relays.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#install" class="breeze-btn breeze-btn-primary">
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span data-i18n="ctaInstall">Install</span>
+            </a>
+            <a href="https://github.com/MarleyS439/kchat" target="_blank" rel="noopener noreferrer" class="breeze-btn breeze-btn-secondary">
+              <span data-i18n="ctaSource">Source code</span>
+            </a>
+          </div>
+
+          <ul class="tech-chips" aria-label="Highlights">
+            <li class="chip"><span class="dot dot-blue"></span> <span data-i18n="chipBle">Bluetooth LE mesh</span></li>
+            <li class="chip"><span class="dot dot-green"></span> <span data-i18n="chipE2e">End-to-end encrypted private chats</span></li>
+            <li class="chip"><span class="dot dot-purple"></span> <span data-i18n="chipNostr">BitChat-compatible · Nostr</span></li>
+            <li class="chip"><span class="dot dot-orange"></span> <span data-i18n="chipStack">Rust core · PyQt6 interface</span></li>
+          </ul>
+        </div>
+
+        <!-- Breeze Window Frame -->
+        <div class="breeze-window" role="region" aria-label="KChat preview">
+          <div class="breeze-titlebar">
+            <div class="titlebar-left">
+              <img src="assets/kchat.svg" alt="" width="18" height="18" />
+              <span class="titlebar-text">KChat</span>
+            </div>
+            <div class="titlebar-tabs" role="tablist" aria-label="App screens">
+              <button type="button" role="tab" aria-selected="true" class="win-tab active" data-screen="chat">#mesh</button>
+              <button type="button" role="tab" aria-selected="false" class="win-tab" data-screen="channel" data-i18n="tabChannel">Channel</button>
+              <button type="button" role="tab" aria-selected="false" class="win-tab" data-screen="globe" data-i18n="tabGlobe">Globe</button>
+              <button type="button" role="tab" aria-selected="false" class="win-tab" data-screen="settings" data-i18n="tabSettings">Settings</button>
+            </div>
+            <div class="titlebar-buttons" aria-hidden="true">
+              <span class="win-ctl win-min"></span>
+              <span class="win-ctl win-max"></span>
+              <span class="win-ctl win-close"></span>
+            </div>
+          </div>
+
+          <div class="breeze-viewport">
+            <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+              <img id="previewImage" data-shot="chat" src="screenshots/chat.png" width="1152" height="720" alt="The #mesh channel with people nearby, a photo and a voice message" />
+              <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="featEyebrow">What it does</span>
+          <h2 data-i18n="featTitle">Talk to the people around you, even when the network is down</h2>
+          <p data-i18n="featSub">
+            Bluetooth for the people nearby, Nostr for regional channels over the internet, and a native Qt interface that follows your Plasma theme.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="breeze-card accent-blue">
+            <div class="card-header">
+              <span class="card-icon icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 7l10 10-5 4V3l5 4L7 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 data-i18n="f1Title">Bluetooth Mesh (#mesh)</h3>
+            </div>
+            <p data-i18n="f1Desc">
+              Public chat with everyone in Bluetooth range, and with people further away through other BitChat devices that relay messages. It works without internet, and the people nearby appear in a side panel.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-green">
+            <div class="card-header">
+              <span class="card-icon icon-green" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 018 0v3M12 14v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <h3 data-i18n="f2Title">Private Chats</h3>
+            </div>
+            <p data-i18n="f2Desc">
+              End-to-end encrypted: a Noise XX session over Bluetooth, and gift-wrapped Nostr messages (NIP-17/NIP-44/NIP-59) over the internet, the same formats as the BitChat apps.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-purple">
+            <div class="card-header">
+              <span class="card-icon icon-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <h3 data-i18n="f3Title">Regional Channels</h3>
+            </div>
+            <p data-i18n="f3Desc">
+              Geohash channels over Nostr: 2 letters is a large region, 4 a state, 5 a city, 6 a neighborhood. You can join as a visitor ("teleport"), and the others see that you are not physically there.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-teal">
+            <div class="card-header">
+              <span class="card-icon icon-teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <h3 data-i18n="f4Title">Relay Globe</h3>
+            </div>
+            <p data-i18n="f4Desc">
+              A 3D globe with the regions of the built-in Nostr relays (Ctrl+G). Rotate, zoom, search a city, country, relay or geohash (the search works offline) and join the channel of any region.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-orange">
+            <div class="card-header">
+              <span class="card-icon icon-orange" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8.5" cy="10" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M21 16l-5-5-8 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 data-i18n="f5Title">Photos, Voice &amp; Files</h3>
+            </div>
+            <p data-i18n="f5Desc">
+              Attach, drag or paste files up to 2 MB. Photos are shrunk to 512 px and voice messages are recorded in M4A/AAC (up to 40 s), like BitChat. Media is only sent over Bluetooth, never over the internet.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-indigo">
+            <div class="card-header">
+              <span class="card-icon icon-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h8M12 17v4M3 13h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <h3 data-i18n="f6Title">Made for Plasma</h3>
+            </div>
+            <p data-i18n="f6Desc">
+              Follows Breeze light and dark, shows the Bluetooth status with a Turn On Bluetooth button, notifies private messages and mentions, and has an optional tray icon and Start with the system.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BitChat Section -->
+    <section id="bitchat" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="bcEyebrow">Works with BitChat</span>
+          <h2 data-i18n="bcTitle">Talks to the BitChat apps for Android and iOS</h2>
+          <p data-i18n="bcSub">KChat implements the BitChat mesh protocol and the BitChat use of Nostr, so a laptop and a phone can share the same #mesh and the same regional channels.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <h3 data-i18n="b1Title">What Gets Through</h3>
+            <p data-i18n="b1Desc">The BitChat phone apps show photos and audio; other files only appear between KChats. They accept up to about 112 KB in private chats and 1 MB in #mesh; between two KChats, up to 2 MB of any type works.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="b2Title">Bluetooth Speed</h3>
+            <p data-i18n="b2Desc">Transfers reach about 20 KB/s in the best case: a shrunk photo takes about a second, 2 MB about a minute and a half.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="b3Title">Honest About Losses</h3>
+            <p data-i18n="b3Desc">The BitChat protocol does not resend lost parts. If part of a file is lost, KChat says the file is incomplete so you can ask for it again.</p>
+          </div>
+        </div>
+
+        <p class="section-note" data-i18n="bcNote">KChat is an independent implementation for interoperability. It is not affiliated with, endorsed by or supported by the BitChat project; the name is used only to describe compatibility.</p>
+      </div>
+    </section>
+
+    <!-- Privacy Section -->
+    <section id="privacy" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="privEyebrow">Privacy &amp; security</span>
+          <h2 data-i18n="privTitle">No account, no server of our own, and clear about what is public</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <h3 data-i18n="p1Title">No Account, No Telemetry</h3>
+            <p data-i18n-html="p1Desc">Your identity is a random key created on first run and kept in <code>~/.local/share/kchat</code>, readable only by you. There is no server of our own and no telemetry.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p2Title">Ephemeral Messages</h3>
+            <p data-i18n="p2Desc">As in BitChat, messages are kept in memory only while the app is open and are not written to disk. Received files are saved only according to your Received files setting.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p3Title">Encrypted Private Chats</h3>
+            <p data-i18n="p3Desc">Private chats are end-to-end encrypted (Noise over Bluetooth, NIP-44/NIP-59 over Nostr). Relays still see that encrypted messages are exchanged, and when.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p4Title">Public Channels Are Public</h3>
+            <p data-i18n="p4Desc">Anyone in Bluetooth range can read #mesh, and anyone on the same relays can read a geohash channel. Each geohash channel uses a separate Nostr key derived from your identity, so your channels are not linked by one public key.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p5Title">Your IP and Tor</h3>
+            <p data-i18n="p5Desc">Without Tor, Nostr relays see your IP address. Automatic uses Tor when it is running locally; Always through Tor never connects to the internet without it.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p6Title">Local Diagnostics</h3>
+            <p data-i18n="p6Desc">The Bluetooth log records packet sizes and types, never their content, and stays on your computer. You can block people, and proof of work (NIP-13) reduces spam in internet channels.</p>
+          </div>
+        </div>
+
+        <div class="compat-table-wrap">
+          <table class="compat-table">
+            <thead>
+              <tr>
+                <th data-i18n="tColWhat">What you send</th>
+                <th data-i18n="tColHow">How it travels and who can read it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong data-i18n="tRowMeshLabel">#mesh messages</strong></td>
+                <td data-i18n="tRowMeshVal">Bluetooth LE, relayed by nearby BitChat devices. Public: anyone in range can read them. No internet involved.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="tRowBleDmLabel">Private chat over Bluetooth</strong></td>
+                <td data-i18n="tRowBleDmVal">Noise XX (Noise_XX_25519_ChaChaPoly_SHA256), end-to-end encrypted. Only you and the other person can read it.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="tRowGeoLabel">Geohash channel messages</strong></td>
+                <td data-i18n="tRowGeoVal">Internet, through Nostr relays. Public: anyone using the same relays can read them, and relays see your IP unless you use Tor.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="tRowNetDmLabel">Private chat over the internet</strong></td>
+                <td data-i18n="tRowNetDmVal">Nostr gift-wrapped messages (NIP-17/NIP-44/NIP-59), end-to-end encrypted. Relays see that encrypted messages are exchanged, and when.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="tRowMediaLabel">Photos, voice and files</strong></td>
+                <td data-i18n="tRowMediaVal">Bluetooth only, never over the internet. In #mesh they reach everyone in range; in a private chat they go inside the encrypted Noise session.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="section-note" data-i18n="privNote">Do not rely on KChat for emergencies: radio links and relays can lose or delay messages.</p>
+      </div>
+    </section>
+
+    <!-- Terminal Section -->
+    <section id="terminal" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="termEyebrow">Terminal mode</span>
+          <h2 data-i18n="termTitle">The same chat over SSH or on a machine without a desktop</h2>
+          <p data-i18n="termSub">The window and the terminal share the same Rust core, commands and identity.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <h3 data-i18n="w1Title">In the Terminal</h3>
+            <p data-i18n-html="w1Desc"><code>kchat --no-ui</code> opens the chat in the terminal, including the globe drawn in Braille characters. Without a graphical display, for example over SSH, <code>kchat</code> opens it by itself.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="w2Title">Keyboard and Commands</h3>
+            <p data-i18n-html="w2Desc">Messages starting with <code>/</code> are commands in both the window and the terminal: <code>/mesh</code>, <code>/j &lt;geohash&gt;</code>, <code>/tp</code>, <code>/dm</code>, <code>/nick</code>, <code>/relays</code>, <code>/tor</code>, <code>/block</code> and more. <code>F1</code> lists them all.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="w3Title">Resilient</h3>
+            <p data-i18n="w3Desc">The interface runs the Rust core as a child process: if the core stops, it is restarted and the messages on screen are kept; if the interface closes, the core notices and turns Bluetooth off.</p>
+          </div>
+        </div>
+
+        <div class="code-wrap" style="margin-top: 22px;">
+          <pre><code id="cmd-demo" data-i18n="termDemo">kchat                 # graphical interface (or the Plasma menu)
+kchat --no-ui         # terminal mode
+kchat --no-ui 6g      # terminal mode, straight into the #6g channel
+kchat --probe         # diagnostics: internet relays and Bluetooth devices
+kchat --help</code></pre>
+        </div>
+        <p class="section-note" data-i18n="termNote">Only one KChat runs at a time (window or terminal), because both would use the same Bluetooth adapter.</p>
+      </div>
+    </section>
+
+    <!-- Compatibility Section -->
+    <section id="compatibility" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="compatEyebrow">Requirements</span>
+          <h2 data-i18n="compatTitle">A Qt 6 app for Linux, at home on Plasma 6</h2>
+        </div>
+
+        <div class="compat-table-wrap">
+          <table class="compat-table">
+            <thead>
+              <tr>
+                <th data-i18n="cColComponent">Requirement</th>
+                <th data-i18n="cColDetails">Support</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong data-i18n="cRowDeskLabel">Desktop</strong></td>
+                <td data-i18n="cRowDeskVal">KDE Plasma 6 is recommended. KChat is a Qt 6 app and also runs on other desktops; the terminal mode needs no desktop at all.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowDistroLabel">Distributions</strong></td>
+                <td data-i18n="cRowDistroVal">The installer prints the exact package command for Arch Linux, CachyOS, EndeavourOS, Manjaro, Debian, Ubuntu, Fedora and openSUSE.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowBuildLabel">To build</strong></td>
+                <td data-i18n-html="cRowBuildVal">Rust 1.89 or newer, a C compiler, <code>pkg-config</code> and the D-Bus development files. If your distribution ships an older Rust (common on Debian and Ubuntu LTS), use <a href="https://rustup.rs" target="_blank" rel="noopener noreferrer">rustup</a>.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowRunLabel">To run</strong></td>
+                <td data-i18n-html="cRowRunVal">Python 3 with PyQt6 and BlueZ with the <code>bluetooth</code> service enabled. Optional: Qt Multimedia (voice messages) and <code>notify-send</code>.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowNetLabel">Network</strong></td>
+                <td data-i18n="cRowNetVal">A Bluetooth LE adapter for #mesh and private chats nearby. Internet is optional, only for the Nostr channels; Tor is optional too.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowLangLabel">Language</strong></td>
+                <td data-i18n-html="cRowLangVal">English and Brazilian Portuguese, following the system language. Set <code>KCHAT_LANG=en</code> or <code>KCHAT_LANG=pt_BR</code> to override it.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowLicLabel">License</strong></td>
+                <td data-i18n-html="cRowLicVal">Proprietary, free to download and use: anyone, including companies, may install it on any number of computers. Redistributing, selling or modifying it needs written permission. See the <a href="https://github.com/MarleyS439/kchat/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>; third-party components keep their own licenses (<a href="https://github.com/MarleyS439/kchat/blob/main/THIRD-PARTY-NOTICES.md" target="_blank" rel="noopener noreferrer">notices</a>).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Section -->
+    <section id="install" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="instEyebrow">Install</span>
+          <h2 data-i18n="instTitle">One line, no sudo, into ~/.local</h2>
+          <p data-i18n="instSub">
+            The installer shows what it will do and asks first. It builds the Rust core and installs the app, the kchat launcher, the menu entry, the icons and the translations. It never runs sudo: if a system package is missing, it prints the exact command for your distribution and stops.
+          </p>
+        </div>
+
+        <div class="install-box">
+          <div class="install-tabs" role="tablist" aria-label="Install methods">
+            <button type="button" role="tab" aria-selected="true" class="inst-tab active" data-install="script" data-i18n="tabScript">Install script</button>
+            <button type="button" role="tab" aria-selected="false" class="inst-tab" data-install="options" data-i18n="tabOptions">Options</button>
+            <button type="button" role="tab" aria-selected="false" class="inst-tab" data-install="source" data-i18n="tabSource">From source</button>
+            <button type="button" role="tab" aria-selected="false" class="inst-tab" data-install="deps" data-i18n="tabDeps">System packages</button>
+          </div>
+
+          <div class="install-pane active" id="pane-script">
+            <div class="pane-head">
+              <div>
+                <h3 data-i18n="scriptTitle">Install with curl</h3>
+                <p data-i18n="scriptNote">Builds the Rust core (Rust 1.89 or newer). Run the same command again to update.</p>
+              </div>
+              <a href="https://github.com/MarleyS439/kchat/blob/main/install.sh" target="_blank" rel="noopener noreferrer" class="breeze-btn breeze-btn-secondary" data-i18n="btnReadScript">Read the script</a>
+            </div>
+            <div class="code-wrap">
+              <pre><code id="cmd-script">curl -fsSL https://raw.githubusercontent.com/MarleyS439/kchat/main/install.sh | bash</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-script" data-i18n="btnCopy">Copy</button>
+            </div>
+          </div>
+
+          <div class="install-pane" id="pane-options">
+            <div class="pane-head">
+              <div>
+                <h3 data-i18n="optTitle">Installer options</h3>
+                <p data-i18n-html="optNote">Through a pipe, put them after <code>bash -s --</code>. <code>--dry-run</code> shows what would be done, <code>--yes</code> skips the confirmation, <code>--prefix DIR</code> installs under DIR instead of <code>~/.local</code>, and <code>--uninstall</code> removes KChat but keeps your identity, settings and received files.</p>
+              </div>
+            </div>
+            <p class="code-label" data-i18n="optDry">See what would be done, without changing anything</p>
+            <div class="code-wrap">
+              <pre><code id="cmd-dry">curl -fsSL https://raw.githubusercontent.com/MarleyS439/kchat/main/install.sh | bash -s -- --dry-run</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-dry" data-i18n="btnCopy">Copy</button>
+            </div>
+            <p class="code-label" data-i18n="optUninstall">Uninstall</p>
+            <div class="code-wrap">
+              <pre><code id="cmd-uninstall">curl -fsSL https://raw.githubusercontent.com/MarleyS439/kchat/main/install.sh | bash -s -- --uninstall</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-uninstall" data-i18n="btnCopy">Copy</button>
+            </div>
+            <p class="section-note" data-i18n-html="optData">To remove your data as well, delete <code>~/.local/share/kchat</code> (identity and settings), <code>~/.config/KChat</code> (window settings), <code>~/.local/state/kchat</code> (logs) and, if you want, <code>~/Downloads/KChat</code>.</p>
+          </div>
+
+          <div class="install-pane" id="pane-source">
+            <div class="pane-head">
+              <div>
+                <h3 data-i18n="sourceTitle">From the repository</h3>
+                <p data-i18n="sourceNote">Same installer, from a clone you can read first. The license allows building and installing the official, unmodified source code for your own use.</p>
+              </div>
+            </div>
+            <div class="code-wrap">
+              <pre><code id="cmd-source">git clone https://github.com/MarleyS439/kchat.git && cd kchat
+./install.sh</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-source" data-i18n="btnCopy">Copy</button>
+            </div>
+            <p class="code-label" data-i18n="sourceManual">Or build and run it by hand, from the clone</p>
+            <div class="code-wrap">
+              <pre><code id="cmd-build">cd core && cargo build --release
+cd ../app && python3 -m kchat.main</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-build" data-i18n="btnCopy">Copy</button>
+            </div>
+          </div>
+
+          <div class="install-pane" id="pane-deps">
+            <div class="pane-head">
+              <div>
+                <h3 data-i18n="depsTitle">System packages</h3>
+                <p data-i18n-html="depsNote">The installer tells you what is missing; these are the full lists. Then turn Bluetooth on with <code>sudo systemctl enable --now bluetooth</code>.</p>
+              </div>
+            </div>
+            <p class="code-label">Arch Linux, CachyOS, EndeavourOS, Manjaro</p>
+            <div class="code-wrap">
+              <pre><code id="cmd-arch">sudo pacman -S --needed rust base-devel dbus python-pyqt6 qt6-multimedia bluez bluez-utils libnotify git</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-arch" data-i18n="btnCopy">Copy</button>
+            </div>
+            <p class="code-label">Debian, Ubuntu</p>
+            <div class="code-wrap">
+              <pre><code id="cmd-debian">sudo apt install cargo rustc build-essential pkg-config libdbus-1-dev python3-pyqt6 python3-pyqt6.qtmultimedia bluez libnotify-bin git</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-debian" data-i18n="btnCopy">Copy</button>
+            </div>
+            <p class="code-label">Fedora</p>
+            <div class="code-wrap">
+              <pre><code id="cmd-fedora">sudo dnf install cargo rust gcc pkgconf-pkg-config dbus-devel python3-pyqt6 qt6-qtmultimedia bluez libnotify git</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-fedora" data-i18n="btnCopy">Copy</button>
+            </div>
+            <p class="code-label">openSUSE</p>
+            <div class="code-wrap">
+              <pre><code id="cmd-suse">sudo zypper install cargo rust gcc pkgconf-pkg-config dbus-1-devel python3-PyQt6 qt6-multimedia bluez libnotify-tools git</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-suse" data-i18n="btnCopy">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="plasma-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/kchat.svg" alt="KChat" width="24" height="24" />
+        <span><strong>KChat</strong> · &copy; 2026 MarleyS439 · <span data-i18n="footLicense">Proprietary, free to download and use</span></span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/MarleyS439/kchat" target="_blank" rel="noopener noreferrer" data-i18n="footRepo">Repository</a>
+        <a href="https://github.com/MarleyS439/kchat/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+        <a href="https://github.com/MarleyS439/kchat/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footLicenseLink">License</a>
+        <a href="https://github.com/MarleyS439/kchat/blob/main/THIRD-PARTY-NOTICES.md" target="_blank" rel="noopener noreferrer" data-i18n="footNotices">Third-party notices</a>
+        <a href="https://marleys439.github.io/" data-i18n="footApps">All apps</a>
+      </div>
+      <p class="footer-note" data-i18n="footNote">KChat is an independent project, not made by KDE, and not affiliated with the BitChat project. KDE® and Plasma® are trademarks of KDE e.V.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged screenshot">
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
