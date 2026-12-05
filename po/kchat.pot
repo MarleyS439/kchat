@@ -1,0 +1,1127 @@
+# KChat translations.
+# Copyright (C) 2026 MarleyS439. All rights reserved. See LICENSE.
+msgid ""
+msgstr ""
+"Project-Id-Version: kchat\n"
+"Report-Msgid-Bugs-To: https://github.com/MarleyS439/kchat/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: app/kchat/__init__.py:33
+msgid "KChat (media test)"
+msgstr ""
+
+#: app/kchat/autostart.py:59
+msgid "Starts KChat with the system"
+msgstr ""
+
+#: app/kchat/bluetooth.py:115
+msgid "No Bluetooth adapter found."
+msgstr ""
+
+#: app/kchat/bluetooth.py:121
+msgid "Bluetooth is blocked (airplane mode or the laptop's wireless switch)."
+msgstr ""
+
+#: app/kchat/bluetooth.py:122
+#, python-brace-format
+msgid "Could not turn Bluetooth on: {error}"
+msgstr ""
+
+#: app/kchat/core_process.py:83
+msgid ""
+"The kchat-core program was not found.\n"
+"Install KChat again with install.sh (see the README)."
+msgstr ""
+
+#: app/kchat/core_process.py:117
+msgid "The core is not ready yet."
+msgstr ""
+
+#: app/kchat/core_process.py:123
+msgid "No answer from the core (timed out)."
+msgstr ""
+
+#: app/kchat/core_process.py:129
+msgid "Could not talk to the core."
+msgstr ""
+
+#: app/kchat/core_process.py:181
+#, python-brace-format
+msgid "Internal error in the interface: {error}"
+msgstr ""
+
+#: app/kchat/core_process.py:214
+msgid "Fatal error in the core."
+msgstr ""
+
+#: app/kchat/core_process.py:223
+#, python-brace-format
+msgid "Incompatible core version (protocol {found}, expected {expected}). Install KChat again with install.sh."
+msgstr ""
+
+#: app/kchat/core_process.py:265
+#, python-brace-format
+msgid ""
+"Could not start the core:\n"
+"{path}"
+msgstr ""
+
+#: app/kchat/core_process.py:270
+msgid "The core was closed."
+msgstr ""
+
+#: app/kchat/core_process.py:278
+msgid "KChat is already open somewhere else (in a terminal?)."
+msgstr ""
+
+#: app/kchat/core_process.py:281
+msgid "The core stopped unexpectedly."
+msgstr ""
+
+#: app/kchat/core_process.py:281
+msgid "The core was restarted."
+msgstr ""
+
+#: app/kchat/main.py:20
+#, python-brace-format
+msgid ""
+"Usage:\n"
+"  {app}                   graphical interface\n"
+"  {app} --no-ui [channel] chat in the terminal (channel: mesh or a geohash, e.g. 6g)\n"
+"  {app} --probe           diagnostics: internet relays and Bluetooth devices\n"
+"  {app} --background      start hidden in the tray (used when starting with the system)\n"
+"  {app} --version         show the version\n"
+"\n"
+"Inside the terminal mode, /help lists the commands."
+msgstr ""
+
+#: app/kchat/main.py:36
+msgid "KChat: the kchat-core program was not found. Run install.sh again."
+msgstr ""
+
+#: app/kchat/main.py:60
+msgid "KChat: no graphical display, opening in terminal mode."
+msgstr ""
+
+#: app/kchat/main.py:62
+#, python-brace-format
+msgid "KChat: no graphical display. Use: {command}"
+msgstr ""
+
+#: app/kchat/media.py:96
+msgid "The BitChat app only shows photos and audio, so this file may not appear there (it works normally between KChats)."
+msgstr ""
+
+#: app/kchat/media.py:99
+#, python-brace-format
+msgid "In a private chat, the BitChat app accepts up to ~{size} KB; above that, only another KChat receives it."
+msgstr ""
+
+#: app/kchat/media.py:102
+msgid "In #mesh, the BitChat app accepts up to 1 MB; above that, only another KChat receives it."
+msgstr ""
+
+#: app/kchat/media.py:170
+msgid "No microphone found."
+msgstr ""
+
+#: app/kchat/media.py:208
+#, python-brace-format
+msgid "Recording error: {error}"
+msgstr ""
+
+#: app/kchat/media.py:230
+msgid "Recording too short: record for at least 1 second."
+msgstr ""
+
+#: app/kchat/media.py:233
+msgid "The recording is empty (check the microphone)."
+msgstr ""
+
+#: app/kchat/messages.py:106
+msgid "Today"
+msgstr ""
+
+#: app/kchat/messages.py:108
+msgid "Yesterday"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:19
+msgid ""
+"Internet channels are map regions (geohash). The more letters, the smaller the region:\n"
+"2 = country/large region · 4 = state · 5 = city · 6 = neighborhood · 7 = block"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:32
+msgid "Join a Channel"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:42
+#, python-brace-format
+msgid "e.g. {example}"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:45
+msgid "Geohash:"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:46
+msgid "Teleport (let others know I am not physically there)"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:55
+msgid "Go to Bluetooth (#mesh)"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:59
+#, python-brace-format
+msgid "My region (#{geohash})"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:66
+msgid "Join"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:83
+msgid "Use only geohash letters and digits (no a, i, l, o)."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:93
+msgid "New Private Chat"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:97
+msgid ""
+"Type the nickname of someone in the channel, a Bluetooth id or a Nostr npub.\n"
+"Private chats are end-to-end encrypted."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:105
+msgid "nickname, id or npub1…"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:111
+msgid "Open Chat"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:128
+msgid "KChat Settings"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:132
+msgid "General"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:133
+msgid "Internet"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:134
+msgid "System"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:152
+msgid "Your nickname:"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:155
+msgid "Ask before saving"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:155
+msgid "Save automatically"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:155
+msgid "Do not receive"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:159
+msgid "Received files:"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:161
+msgid "Notify about new private messages and mentions"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:166
+#, python-brace-format
+msgid "Your npub: {npub}"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:167
+#, python-brace-format
+msgid "Your Bluetooth id: {id}"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:180
+msgid "Default internet region:"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:183
+msgid "Automatic (uses Tor if it is running)"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:183
+msgid "Always through Tor (does not connect without it)"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:183
+msgid "Off"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:187
+msgid "Tor (internet):"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:192
+msgid "Anti-spam proof of work on internet messages. High values make sending slow."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:193
+msgid "Proof of work (bits):"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:196
+msgid "Your relays"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:198
+msgid "KChat already picks relays by region. The ones you add here are always used, in any region, and take effect immediately."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:208
+msgid "Add"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:222
+msgid "Remove"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:236
+msgid "Start with the system"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:239
+msgid "Keep running in the system tray when the window is closed"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:243
+msgid "Symbolic (follows the panel color)"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:243
+msgid "Colored (the app icon)"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:246
+msgid "Tray icon:"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:260
+msgid "When the computer starts, KChat opens only in the system tray."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:262
+msgid "When the computer starts, KChat opens minimized. Turn on the tray option to open it only there."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:272
+msgid "connected"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:272
+msgid "not connected"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:272
+msgid "connecting…"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:301
+#, python-brace-format
+msgid "Added: {relay}"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:304
+#, python-brace-format
+msgid "Removed: {relay}"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:323
+msgid "Invalid default region."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:327
+msgid "The nickname cannot be empty."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:331
+msgid "A relay was typed but not added: click Add or clear the text."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:356
+msgid "Send via Bluetooth"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:377
+#, python-brace-format
+msgid "To: {room} (private, encrypted)"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:377
+#, python-brace-format
+msgid "To: {room} (everyone nearby)"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:384
+#, python-brace-format
+msgid "Shrink photo to {pixels} px (like the BitChat app; sends much faster)"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:400
+msgid "Send"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:436
+#, python-brace-format
+msgid "estimated time: ~{time}"
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:442
+msgid "Empty or unreadable file."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:443
+msgid "Larger than 2 MB: it cannot be sent via Bluetooth."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:444
+msgid "Check “Shrink photo”."
+msgstr ""
+
+#: app/kchat/ui/dialogs.py:471
+msgid "Close message"
+msgstr ""
+
+#: app/kchat/ui/globe.py:26
+msgid "Region (2 letters)"
+msgstr ""
+
+#: app/kchat/ui/globe.py:26
+msgid "State (4 letters)"
+msgstr ""
+
+#: app/kchat/ui/globe.py:26
+msgid "City (5 letters)"
+msgstr ""
+
+#: app/kchat/ui/globe.py:27
+msgid "Neighborhood (6 letters)"
+msgstr ""
+
+#: app/kchat/ui/globe.py:159
+#, python-brace-format
+msgid "{n} relay"
+msgid_plural "{n} relays"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/kchat/ui/globe.py:160
+#, python-brace-format
+msgid "{n} connected"
+msgid_plural "{n} connected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/kchat/ui/globe.py:179
+msgid "Globe with the relay regions"
+msgstr ""
+
+#: app/kchat/ui/globe.py:432
+#, python-brace-format
+msgid "{channel} (current channel)"
+msgstr ""
+
+#: app/kchat/ui/globe.py:544
+msgid "Relay Globe"
+msgstr ""
+
+#: app/kchat/ui/globe.py:563
+msgid "Zoom in (+)"
+msgstr ""
+
+#: app/kchat/ui/globe.py:564
+msgid "Zoom out (−)"
+msgstr ""
+
+#: app/kchat/ui/globe.py:565
+msgid "Go to the current channel"
+msgstr ""
+
+#: app/kchat/ui/globe.py:581
+msgid "City, country, relay or #geohash…"
+msgstr ""
+
+#: app/kchat/ui/globe.py:597
+msgid "Chosen region"
+msgstr ""
+
+#: app/kchat/ui/globe.py:615
+msgid "Channel size:"
+msgstr ""
+
+#: app/kchat/ui/globe.py:617
+msgid "Teleport"
+msgstr ""
+
+#: app/kchat/ui/globe.py:618
+msgid "Let the channel know you are not physically there"
+msgstr ""
+
+#: app/kchat/ui/globe.py:674
+msgid "Regions with relays"
+msgstr ""
+
+#: app/kchat/ui/globe.py:676
+msgid "Results"
+msgstr ""
+
+#: app/kchat/ui/globe.py:676
+msgid "Nothing found. Try another city or country."
+msgstr ""
+
+#: app/kchat/ui/globe.py:733
+msgid "Join the channel"
+msgstr ""
+
+#: app/kchat/ui/globe.py:733
+#, python-brace-format
+msgid "Join #{channel}"
+msgstr ""
+
+#: app/kchat/ui/globe.py:735
+msgid "None"
+msgstr ""
+
+#: app/kchat/ui/globe.py:736
+msgid "Click the globe, pick from the list or search."
+msgstr ""
+
+#: app/kchat/ui/globe.py:744
+#, python-brace-format
+msgid "Nearest relays: {region} ({km} km)"
+msgstr ""
+
+#: app/kchat/ui/globe.py:748
+#, python-brace-format
+msgid "and {n} more"
+msgstr ""
+
+#: app/kchat/ui/globe.py:755
+msgid "connecting"
+msgstr ""
+
+#: app/kchat/ui/globe.py:756
+msgid "available"
+msgstr ""
+
+#: app/kchat/ui/globe.py:757
+msgid "current channel"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:183
+msgid "Starting…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:189
+msgid "Settings"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:197
+msgid "Channel"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:200
+msgid "Join an internet channel or go back to Bluetooth"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:204
+msgid "Chat"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:207
+msgid "New private chat"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:211
+msgid "Globe"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:214
+msgid "See the relay regions on a 3D globe and pick one (Ctrl+G or /globe)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:254
+msgid "Show people (Ctrl+P)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:274
+msgid "Send a photo, audio or file via Bluetooth (up to 2 MB)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:280
+#, python-brace-format
+msgid "Record a voice message (up to {seconds} s). Click again to send; Esc cancels."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:302
+msgid "Send (Enter)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:312
+msgid "People"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:322
+msgid "Double-click to chat in private."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:365
+msgid "Join Channel…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:366
+msgid "New Private Chat…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:367
+msgid "Relay Globe…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:368
+msgid "Scan for Bluetooth Devices"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:370
+msgid "Settings…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:374
+msgid "&View"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:375
+msgid "Previous Room"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:376
+msgid "Next Room"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:377
+msgid "Show People"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:379
+msgid "Clear Room Messages"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:381
+msgid "&Help"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:382
+msgid "Commands"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:383
+msgid "Open Bluetooth Log (Diagnostics)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:384
+msgid "About KChat"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:393
+msgid "Show KChat"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:395
+msgid "Quit"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:444
+msgid "An old copy of kbitchat is open. It uses the same Bluetooth adapter, so close it (the terminal mode is now: kchat --no-ui)."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:464
+msgid "Connecting to the core…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:476
+#, python-brace-format
+msgid "{reason} Reconnecting…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:478
+msgid "Connection to the core lost. Earlier messages stay here."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:482
+msgid "Core unavailable"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:483
+msgid "Try Again"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:487
+msgid "KChat is open somewhere else"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:489
+msgid "(The normal and the test editions use the same Bluetooth adapter: close one to open the other.)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:491
+msgid "If it is the terminal mode (kchat --no-ui), leave it with /quit and click Try Again."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:534
+#, python-brace-format
+msgid "{nick} (private)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:534
+#, python-brace-format
+msgid "{nick} mentioned you"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:554
+#, python-brace-format
+msgid "File received: {name} (saved in {folder})"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:556
+msgid "File received"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:562
+#, python-brace-format
+msgid "signal {rssi} dBm"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:563
+msgid "no name"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:572
+msgid "Bluetooth is off. The #mesh channel needs it to talk to people nearby."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:573
+msgid "Turn On Bluetooth"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:576
+msgid "Bluetooth is blocked (airplane mode or the laptop's wireless switch). Unblock it in the Plasma settings."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:580
+msgid "No Bluetooth adapter found. Internet channels keep working."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:583
+#, python-brace-format
+msgid "The Bluetooth service (bluetoothd) is not running. Enable it with: {command}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:592
+msgid "Open Settings"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:616
+msgid "Bluetooth (near you)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:617
+msgid "Internet (Nostr)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:641
+msgid "Public Bluetooth chat with people nearby"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:642
+msgid "Private Bluetooth chat (encrypted)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:643
+msgid "Private internet chat (encrypted)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:644
+#, python-brace-format
+msgid "Public channel of region #{geohash} ({precision})"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:669
+#, python-brace-format
+msgid "{n} person nearby"
+msgid_plural "{n} people nearby"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/kchat/ui/main_window.py:670
+msgid "looking for people nearby…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:675
+#, python-brace-format
+msgid "Internet · {precision}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:676
+#, python-brace-format
+msgid "{n} active person"
+msgid_plural "{n} active people"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/kchat/ui/main_window.py:679
+msgid "Private chat via Bluetooth · end-to-end encrypted"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:680
+msgid "Private chat via the internet · end-to-end encrypted"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:689
+msgid "Nearby (Bluetooth)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:694
+msgid "Active in the channel"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:698
+msgid "In this chat"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:711
+msgid "(blocked)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:717
+msgid "Nobody here yet."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:718
+msgid ""
+"Nobody nearby yet.\n"
+"KChat keeps looking on its own."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:728
+msgid "Bluetooth off"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:729
+msgid "Bluetooth blocked"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:730
+msgid "No Bluetooth"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:731
+msgid "Bluetooth stopped"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:732
+#, python-brace-format
+msgid "Bluetooth: {n} nearby"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:738
+#, python-brace-format
+msgid "Internet: {up}/{total} relays"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:740
+msgid "Tor: waiting"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:752
+#, python-brace-format
+msgid "(+{n} in the queue)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:755
+#, python-brace-format
+msgid "{nick} wants to send “{file}” ({size}, {type})"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:758
+msgid "Accept"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:759
+msgid "Decline"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:777
+msgid "Media only via Bluetooth: go to #mesh or a Bluetooth chat."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:782
+msgid "Message to people nearby…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:782
+msgid "Nobody connected via Bluetooth yet. Wait for someone nearby…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:784
+#, python-brace-format
+msgid "Message to {room}… (/help shows the commands)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:786
+#, python-brace-format
+msgid "Private message to {name}…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:799
+#, python-brace-format
+msgid "{n} unread"
+msgid_plural "{n} unread"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/kchat/ui/main_window.py:840
+#, python-brace-format
+msgid "Not sent: {reason}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:840
+msgid "unknown error"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:925
+msgid "Private Chat"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:926
+msgid "Mention"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:927
+msgid "Copy Id"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:929
+msgid "Add to Favorites"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:933
+msgid "Unblock"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:936
+msgid "Block"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:942
+#, python-brace-format
+msgid "Block {name}? You will no longer see this person's messages."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:964
+msgid "Clear Messages"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:967
+msgid "Close Chat"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1015
+#, python-brace-format
+msgid ""
+"Could not change this option:\n"
+"{error}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1032
+msgid "Log"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1032
+#, python-brace-format
+msgid ""
+"There is no log yet at:\n"
+"{path}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1036
+#, python-brace-format
+msgid "About {app}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1038
+msgid "<p>Chat for KDE Plasma that works over <b>Bluetooth</b>, without internet, with people nearby, and also in regional channels over the internet (Nostr).</p><p>Compatible with the BitChat network.</p>"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1041
+#, python-brace-format
+msgid "Core: {path}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1041
+msgid "not found"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1043
+msgid "Proprietary software, free to use."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1053
+msgid "Media can only be sent via Bluetooth (#mesh or a Bluetooth chat)."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1062
+msgid "Photos and audio"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1063
+msgid "Documents"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1064
+msgid "All files"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1074
+#, python-brace-format
+msgid "File not found: {path}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1089
+#, python-brace-format
+msgid "File not sent: {reason}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1137
+#, python-brace-format
+msgid "Recording unavailable: {error}"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1161
+#, python-brace-format
+msgid "({seconds}s left · Esc cancels)"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1167
+msgid "Recording canceled"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1186
+#, python-brace-format
+msgid "Incomplete file: {lost} of {total} parts missing. Ask for it to be sent again."
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1194
+msgid "File received, processing…"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1197
+#, python-brace-format
+msgid "Receiving file… {percent}%"
+msgstr ""
+
+#: app/kchat/ui/main_window.py:1207
+#, python-brace-format
+msgid "Could not send {name}: {reason}"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:309
+msgid "Voice message"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:310
+msgid "Audio"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:313
+msgid "file not found"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:327
+msgid "file"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:349
+#, python-brace-format
+msgid "Failed: {reason}"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:349
+msgid "sending error"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:361
+msgid "Waiting…"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:362
+#, python-brace-format
+msgid "Sending… {percent}%"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:418
+msgid "Save As"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:425
+msgid "Save"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:425
+#, python-brace-format
+msgid "Could not save: {error}"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:474
+msgid "Open"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:475
+msgid "Open Folder"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:477
+msgid "Save As…"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:479
+msgid "Copy"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:482
+#, python-brace-format
+msgid "Open {url}"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:486
+#, python-brace-format
+msgid "Reply to {nick}"
+msgstr ""
+
+#: app/kchat/ui/message_view.py:488
+#, python-brace-format
+msgid "Private chat with {nick}"
+msgstr ""

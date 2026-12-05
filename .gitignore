@@ -1,0 +1,23 @@
+# Build outputs
+core/target/
+*.mo
+app/kchat/locale/
+app/kchat/EDITION
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local data, logs and editor files
+*.log
+*.tmp
+.env
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store

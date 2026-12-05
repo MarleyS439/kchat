@@ -1,0 +1,149 @@
+KChat — End User License (proprietary software)
+Copyright © 2026 MarleyS439. All rights reserved.
+
+A Portuguese translation follows below. If the two versions differ, this
+English version prevails.
+
+KChat, a Bluetooth (BitChat mesh) and Nostr chat application for KDE Plasma,
+including the source code, binaries, translations, icons, texts and
+documentation in this repository (the "Software"), is the property of
+MarleyS439 (the "Author"). The Software is licensed, not sold. The source code
+is published for reference only; this does not make it free or open-source
+software.
+
+1. PERMITTED
+   Free of charge, any person or company may:
+   a) download the Software from the official repository or releases at
+      https://github.com/MarleyS439/kchat;
+   b) install and use the Software, for personal or professional purposes, on
+      any number of computers;
+   c) build and install the official, unmodified source code for their own
+      use only, as install.sh does;
+   d) read the source code to understand how it works or to review its
+      security.
+
+2. NOT PERMITTED
+   Without the Author's prior written permission, you may not:
+   a) redistribute, publish, mirror or host the Software or any part of it, in
+      source or binary form, including in package repositories (AUR, Flathub,
+      stores, download sites and the like);
+   b) sell, rent, sublicense or charge in any way for the Software;
+   c) modify the Software, create derivative works or distribute altered
+      versions;
+   d) copy or reuse the source code, or parts of it, in other projects;
+   e) remove or alter copyright, license or trademark notices.
+   Linking to the official project or release pages is allowed.
+
+3. CONTRIBUTIONS
+   By submitting a contribution (pull request, patch, translation or code
+   suggestion), you state that you have the right to submit it and grant the
+   Author a perpetual, worldwide, royalty-free and irrevocable license to use,
+   modify, sublicense and distribute it under any terms, including this
+   license.
+
+4. THIRD-PARTY COMPONENTS
+   The Software uses third-party components installed on the system or
+   declared as dependencies, such as Qt, PyQt6, BlueZ and Rust crates, which
+   remain governed by their own licenses. It implements the BitChat, Noise and
+   Nostr protocols for interoperability and is not affiliated with or endorsed
+   by the BitChat project. This license does not change the rights those
+   licenses grant for those components. See THIRD-PARTY-NOTICES.md.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. MESSAGES SENT OVER
+   BLUETOOTH OR THE INTERNET MAY BE LOST OR DELAYED; DO NOT RELY ON THE
+   SOFTWARE FOR EMERGENCIES. USE IT AT YOUR OWN RISK.
+
+6. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE FOR
+   ANY DIRECT, INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES, INCLUDING LOSS OF
+   DATA, ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+7. TERMINATION
+   This license ends automatically if any of its terms is breached. You must
+   then stop using the Software and delete all copies in your possession.
+
+8. GENERAL
+   This license is governed by the laws of the Federative Republic of Brazil.
+   The Author may publish new versions of this license; each release of the
+   Software is governed by the license that comes with it. To request
+   permissions not covered here, open an issue at
+   https://github.com/MarleyS439/kchat/issues.
+
+--------------------------------------------------------------------------------
+
+KChat — Licença de Uso (software proprietário)
+Copyright © 2026 MarleyS439. Todos os direitos reservados.
+
+Esta é uma tradução da licença acima, em inglês. Se as duas versões forem
+diferentes, prevalece a versão em inglês.
+
+O KChat, um aplicativo de chat por Bluetooth (rede mesh BitChat) e Nostr para
+o KDE Plasma, incluindo o código-fonte, os binários, as traduções, os ícones,
+os textos e a documentação deste repositório (o "Software"), é propriedade de
+MarleyS439 (o "Autor"). O Software é licenciado, não vendido. O código-fonte
+está publicado apenas para consulta; isso não o torna software livre nem de
+código aberto.
+
+1. O QUE É PERMITIDO
+   Gratuitamente, qualquer pessoa ou empresa pode:
+   a) baixar o Software do repositório oficial ou das releases em
+      https://github.com/MarleyS439/kchat;
+   b) instalar e usar o Software, para fins pessoais ou profissionais, em
+      quantos computadores quiser;
+   c) compilar e instalar o código-fonte oficial, sem alterações, apenas para
+      uso próprio, como faz o install.sh;
+   d) ler o código-fonte para entender o funcionamento ou avaliar a segurança.
+
+2. O QUE NÃO É PERMITIDO
+   Sem autorização prévia e por escrito do Autor, não é permitido:
+   a) redistribuir, publicar, espelhar ou hospedar o Software ou partes dele,
+      em forma de código-fonte ou binária, inclusive em repositórios de pacotes
+      (AUR, Flathub, lojas, sites de download e semelhantes);
+   b) vender, alugar, sublicenciar ou cobrar de qualquer forma pelo Software;
+   c) modificar o Software, criar obras derivadas ou distribuir versões
+      alteradas;
+   d) copiar ou reaproveitar o código-fonte, ou trechos dele, em outros
+      projetos;
+   e) remover ou alterar avisos de direitos autorais, de licença ou de marca.
+   Links para a página oficial do projeto ou das releases são permitidos.
+
+3. CONTRIBUIÇÕES
+   Ao enviar uma contribuição (pull request, patch, tradução ou sugestão de
+   código), você declara ter o direito de enviá-la e concede ao Autor uma
+   licença perpétua, mundial, gratuita e irrevogável para usar, modificar,
+   sublicenciar e distribuir a contribuição sob quaisquer termos, inclusive
+   esta licença.
+
+4. COMPONENTES DE TERCEIROS
+   O Software usa componentes de terceiros instalados no sistema ou declarados
+   como dependências, como Qt, PyQt6, BlueZ e crates Rust, que continuam
+   regidos por suas próprias licenças. Ele implementa os protocolos BitChat,
+   Noise e Nostr para fins de interoperabilidade e não é afiliado ao projeto
+   BitChat nem endossado por ele. Esta licença não altera os direitos que essas
+   licenças concedem sobre aqueles componentes. Veja THIRD-PARTY-NOTICES.md.
+
+5. SEM GARANTIA
+   O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIAS DE
+   QUALQUER TIPO, EXPRESSAS OU IMPLÍCITAS, INCLUINDO, SEM LIMITAÇÃO, GARANTIAS
+   DE COMERCIALIZAÇÃO, ADEQUAÇÃO A UM FIM ESPECÍFICO E NÃO VIOLAÇÃO. MENSAGENS
+   ENVIADAS POR BLUETOOTH OU PELA INTERNET PODEM SE PERDER OU ATRASAR; NÃO
+   DEPENDA DO SOFTWARE EM EMERGÊNCIAS. USE-O POR SUA CONTA E RISCO.
+
+6. LIMITAÇÃO DE RESPONSABILIDADE
+   NA MÁXIMA EXTENSÃO PERMITIDA POR LEI, O AUTOR NÃO SERÁ RESPONSÁVEL POR
+   QUAISQUER DANOS DIRETOS, INDIRETOS, INCIDENTAIS OU CONSEQUENTES, INCLUINDO
+   PERDA DE DADOS, DECORRENTES DO USO OU DA IMPOSSIBILIDADE DE USO DO SOFTWARE.
+
+7. ENCERRAMENTO
+   Esta licença termina automaticamente se qualquer de seus termos for
+   violado. Nesse caso, você deve parar de usar o Software e apagar todas as
+   cópias em seu poder.
+
+8. DISPOSIÇÕES GERAIS
+   Esta licença é regida pelas leis da República Federativa do Brasil. O Autor
+   pode publicar novas versões desta licença; cada release do Software é regida
+   pela licença que a acompanha. Para pedir autorizações não previstas aqui,
+   abra uma issue em https://github.com/MarleyS439/kchat/issues.

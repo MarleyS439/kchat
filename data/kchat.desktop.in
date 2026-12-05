@@ -1,0 +1,23 @@
+[Desktop Entry]
+Name=@NAME@
+Name[pt_BR]=@NAME_PT@
+GenericName=Bluetooth Chat
+GenericName[pt_BR]=Chat por Bluetooth
+Comment=Chat with people nearby over Bluetooth, without internet (BitChat network)
+Comment[pt_BR]=Converse com quem está por perto via Bluetooth, sem internet (rede BitChat)
+Exec=@EXEC@
+Icon=@APP_ID@
+Terminal=false
+Type=Application
+Categories=Network;Chat;InstantMessaging;Qt;KDE;
+Keywords=chat;bluetooth;mesh;bitchat;nostr;message;offline;
+Keywords[pt_BR]=chat;bluetooth;mesh;bitchat;nostr;mensagem;conversa;offline;
+StartupNotify=true
+StartupWMClass=@APP_ID@
+Actions=terminal;
+
+[Desktop Action terminal]
+Name=Open in Terminal (--no-ui)
+Name[pt_BR]=Abrir no terminal (--no-ui)
+Exec=konsole -e @EXEC@ --no-ui
+Icon=utilities-terminal

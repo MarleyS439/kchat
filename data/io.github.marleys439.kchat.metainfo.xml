@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 MarleyS439 -->
+<component type="desktop-application">
+  <id>io.github.marleys439.kchat</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://github.com/MarleyS439/kchat/blob/main/LICENSE</project_license>
+  <name>KChat</name>
+  <summary>Bluetooth mesh and Nostr chat for KDE Plasma</summary>
+  <summary xml:lang="pt_BR">Chat por Bluetooth (mesh) e Nostr para o KDE Plasma</summary>
+  <developer id="io.github.marleys439">
+    <name>MarleyS439</name>
+  </developer>
+  <description>
+    <p>
+      KChat lets you chat with people nearby over Bluetooth, without internet, in the public #mesh
+      channel or in end-to-end encrypted private chats. It is compatible with the BitChat network,
+      so it talks to the BitChat apps for Android and iOS.
+    </p>
+    <p xml:lang="pt_BR">
+      O KChat permite conversar com quem está por perto via Bluetooth, sem internet, no canal público
+      #mesh ou em conversas privadas criptografadas de ponta a ponta. Ele é compatível com a rede
+      BitChat, então conversa com os apps BitChat para Android e iOS.
+    </p>
+    <p>
+      Over the internet, it joins regional Nostr channels (geohash), which you can pick on a 3D globe
+      of the relays. Photos, voice messages and files can be sent over Bluetooth, and a terminal mode
+      is included.
+    </p>
+    <p xml:lang="pt_BR">
+      Pela internet, ele entra em canais regionais do Nostr (geohash), que você escolhe num globo 3D
+      dos relays. Fotos, mensagens de voz e arquivos podem ser enviados por Bluetooth, e há também
+      um modo terminal.
+    </p>
+  </description>
+  <launchable type="desktop-id">kchat.desktop</launchable>
+  <url type="homepage">https://github.com/MarleyS439/kchat</url>
+  <url type="bugtracker">https://github.com/MarleyS439/kchat/issues</url>
+  <url type="vcs-browser">https://github.com/MarleyS439/kchat</url>
+  <categories>
+    <category>Network</category>
+    <category>Chat</category>
+    <category>InstantMessaging</category>
+  </categories>
+  <keywords>
+    <keyword>bluetooth</keyword>
+    <keyword>mesh</keyword>
+    <keyword>bitchat</keyword>
+    <keyword>nostr</keyword>
+    <keyword>offline</keyword>
+  </keywords>
+  <provides>
+    <binary>kchat</binary>
+  </provides>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The #mesh channel with people nearby</caption>
+      <caption xml:lang="pt_BR">O canal #mesh com pessoas por perto</caption>
+      <image>https://raw.githubusercontent.com/MarleyS439/kchat/main/docs/screenshots/chat.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The relay globe</caption>
+      <caption xml:lang="pt_BR">O globo dos relays</caption>
+      <image>https://raw.githubusercontent.com/MarleyS439/kchat/main/docs/screenshots/globe.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">intense</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="1.3.0" date="2026-12-05"/>
+  </releases>
+</component>

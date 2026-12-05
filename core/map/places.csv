@@ -1,0 +1,2116 @@
+tipo;país;nome;lat;lon;população;apelidos;nome_en
+P;CHN;China;32.498;106.337;1397715000;People's Republic of China;
+P;IND;Índia;22.687;79.358;1366417754;India;India
+P;USA;Estados Unidos;39.538;-97.483;328239523;United States of America|EUA|USA|Estados Unidos da América;United States
+P;IDN;Indonésia;-0.954;101.893;270625568;Indonesia;Indonesia
+P;PAK;Paquistão;29.328;68.546;216565318;Pakistan;Pakistan
+P;BRA;Brasil;-12.099;-49.559;211049527;Brazil;Brazil
+P;NGA;Nigéria;9.440;7.503;200963599;Nigeria;Nigeria
+P;BGD;Bangladesh;24.215;89.685;163046161;;
+P;RUS;Rússia;58.249;44.686;144373535;Russia;Russia
+P;MEX;México;23.920;-102.289;127575529;Mexico;Mexico
+P;JPN;Japão;36.143;138.442;126264931;Japan;Japan
+P;ETH;Etiópia;8.033;39.089;112078730;Ethiopia;Ethiopia
+P;PHL;Filipinas;11.198;122.465;108116615;Philippines;Philippines
+P;EGY;Egito;26.186;29.446;100388073;Egypt;Egypt
+P;VNM;Vietnã;21.715;105.387;96462106;Vietname|Vietnam;Vietnam
+P;COD;República Democrática do Congo;-1.858;23.459;86790567;Democratic Republic of the Congo;Democratic Republic of the Congo
+P;TUR;Turquia;39.345;34.508;83429615;Turkey;Turkey
+P;DEU;Alemanha;50.962;9.678;83132799;Germany;Germany
+P;IRN;Irã;32.166;54.931;82913906;Irão|Iran;Iran
+P;THA;Tailândia;15.460;101.073;69625582;Thailand;Thailand
+P;FRA;França;46.696;2.552;67059887;France;France
+P;GBR;Reino Unido;54.403;-2.116;66834405;United Kingdom|Inglaterra|UK|Escócia|Gales;United Kingdom
+P;ITA;Itália;44.732;11.077;60297396;Italy;Italy
+P;ZAF;África do Sul;-29.709;23.666;58558270;South Africa;South Africa
+P;TZA;Tanzânia;-6.052;34.959;58005463;Tanzania;Tanzania
+P;MMR;Myanmar;21.574;95.804;54045420;Birmânia;
+P;KEN;Quênia;0.549;37.908;52573973;Quénia|Kenya;Kenya
+P;KOR;Coreia do Sul;36.385;128.130;51709098;South Korea;South Korea
+P;COL;Colômbia;3.373;-73.174;50339443;Colombia;Colombia
+P;ESP;Espanha;40.091;-3.465;47076781;Spain;Spain
+P;ARG;Argentina;-33.501;-64.173;44938712;;
+P;UKR;Ucrânia;49.725;32.141;44385155;Ukraine;Ukraine
+P;UGA;Uganda;1.973;32.949;44269594;;
+P;DZA;Argélia;27.397;2.808;43053054;Algeria;Algeria
+P;SDN;Sudão;16.331;29.261;42813238;Sudan;Sudan
+P;IRQ;Iraque;33.094;43.262;39309783;Iraq;Iraq
+P;AFG;Afeganistão;34.164;66.497;38041754;Afghanistan;Afghanistan
+P;POL;Polônia;51.990;19.490;37970874;Polónia|Poland;Poland
+P;CAN;Canadá;60.324;-101.911;37589262;Canada;Canada
+P;MAR;Marrocos;31.651;-7.187;36471769;Morocco;Morocco
+P;SAU;Arábia Saudita;23.807;44.700;34268528;Saudi Arabia;Saudi Arabia
+P;UZB;Uzbequistão;41.694;64.005;33580650;Uzbekistan;Uzbekistan
+P;PER;Peru;-12.977;-72.900;32510453;;
+P;MYS;Malásia;2.529;113.837;31949777;Malaysia;Malaysia
+P;AGO;Angola;-12.183;17.984;31825295;;
+P;GHA;Gana;7.718;-1.037;30417856;Ghana;Ghana
+P;MOZ;Moçambique;-13.943;37.838;30366036;Mozambique;Mozambique
+P;YEM;Iêmen;15.328;45.874;29161922;Iémen|Yemen;Yemen
+P;NPL;Nepal;28.298;83.640;28608710;;
+P;VEN;Venezuela;7.182;-64.599;28515829;;
+P;MDG;Madagascar;-18.628;46.704;26969307;Madagáscar;
+P;CMR;Camarões;4.585;12.473;25876380;Cameroon;Cameroon
+P;CIV;Costa do Marfim;7.491;-5.569;25716544;Ivory Coast;Ivory Coast
+P;PRK;Coreia do Norte;39.885;126.445;25666161;North Korea;North Korea
+P;AUS;Austrália;-24.130;134.050;25364307;Australia;Australia
+P;TWN;Taiwan;23.652;120.868;23568378;;
+P;NER;Níger;17.446;9.504;23310715;Niger;Niger
+P;LKA;Sri Lanka;7.581;80.705;21803000;;
+P;BFA;Burkina Faso;12.673;-1.364;20321378;;
+P;MLI;Mali;18.693;-2.038;19658031;;
+P;ROU;Romênia;45.733;24.973;19356544;Roménia|Romania;Romania
+P;CHL;Chile;-38.152;-72.319;18952038;;
+P;MWI;Malawi;-13.387;33.608;18628747;;
+P;KAZ;Cazaquistão;49.054;68.686;18513930;Kazakhstan;Kazakhstan
+P;ZMB;Zâmbia;-14.661;26.395;17861030;Zambia;Zambia
+P;ECU;Equador;-1.259;-78.188;17373662;Ecuador;Ecuador
+P;NLD;Países Baixos;52.422;5.611;17332850;Netherlands|Holanda;Netherlands
+P;SYR;Síria;35.007;38.278;17070135;Syria;Syria
+P;GTM;Guatemala;14.982;-90.497;16604026;;
+P;KHM;Camboja;12.648;104.505;16486542;Cambodia;Cambodia
+P;SEN;Senegal;15.138;-14.779;16296364;;
+P;TCD;Chade;15.143;18.645;15946876;Chad;Chad
+P;ZWE;Zimbábue;-18.912;29.925;14645468;Zimbabwe;Zimbabwe
+P;GIN;Guiné;10.619;-10.016;12771246;Guinea;Guinea
+P;RWA;Ruanda;-1.897;30.104;12626950;Rwanda;Rwanda
+P;BEN;Benim;10.325;2.352;11801151;Benin;Benin
+P;TUN;Tunísia;33.687;9.008;11694719;Tunisia;Tunisia
+P;BDI;Burundi;-3.333;29.917;11530580;;
+P;BOL;Bolívia;-16.666;-64.593;11513100;Bolivia;Bolivia
+P;BEL;Bélgica;50.785;4.800;11484055;Belgium;Belgium
+P;CUB;Cuba;21.334;-77.976;11333483;;
+P;HTI;Haiti;19.264;-72.224;11263077;;
+P;SDS;Sudão do Sul;7.230;30.390;11062113;South Sudan;South Sudan
+P;DOM;República Dominicana;19.104;-70.654;10738958;Dominican Republic;Dominican Republic
+P;GRC;Grécia;39.493;21.726;10716322;Greece;Greece
+P;CZE;Tchéquia;49.882;15.378;10669709;Chéquia|Czech Republic|República Tcheca;Czech Republic
+P;SWE;Suécia;65.859;19.017;10285453;Sweden;Sweden
+P;PRT;Portugal;39.607;-8.272;10269417;;
+P;SOM;Somália;3.569;45.192;10192317;Somalia;Somalia
+P;JOR;Jordânia;30.805;36.376;10101694;Jordan;Jordan
+P;AZE;Azerbaijão;40.402;47.211;10023318;Azerbaijan;Azerbaijan
+P;ARE;Emirados Árabes Unidos;23.466;54.547;9770529;United Arab Emirates|EAU|UAE;United Arab Emirates
+P;HUN;Hungria;47.087;19.448;9769949;Hungary;Hungary
+P;HND;Honduras;14.795;-86.888;9746117;;
+P;BLR;Belarus;53.822;28.418;9466856;Bielorrússia;
+P;TJK;Tajiquistão;38.200;72.587;9321018;Tajikistan;Tajikistan
+P;ISR;Israel;30.911;34.848;9053300;;
+P;AUT;Áustria;47.519;14.131;8877067;Austria;Austria
+P;PNG;Papua-Nova Guiné;-5.695;143.910;8776109;Papua New Guinea;Papua New Guinea
+P;CHE;Suíça;46.719;7.464;8574832;Switzerland;Switzerland
+P;TGO;Togo;8.807;1.058;8082366;;
+P;SLE;Serra Leoa;8.617;-11.764;7813215;Sierra Leone;Sierra Leone
+P;HKG;Hong Kong;22.449;114.098;7507400;;
+P;LAO;Laos;19.432;102.534;7169455;;
+P;PRY;Paraguai;-21.675;-60.146;7044636;Paraguay;Paraguay
+P;BGR;Bulgária;42.509;25.157;6975761;Bulgaria;Bulgaria
+P;SRB;Sérvia;44.190;20.788;6944975;Serbia;Serbia
+P;LBN;Líbano;34.133;35.993;6855713;Lebanon;Lebanon
+P;LBY;Líbia;26.639;18.011;6777452;Libya;Libya
+P;NIC;Nicarágua;12.671;-85.069;6545502;Nicaragua;Nicaragua
+P;KGZ;Quirguistão;41.669;74.533;6456900;Kyrgyzstan;Kyrgyzstan
+P;SLV;El Salvador;13.685;-88.890;6453553;;
+P;ERI;Eritreia;15.787;38.286;6081196;Eritrea;Eritrea
+P;TKM;Turcomenistão;39.855;58.677;5942089;Turquemenistão|Turkmenistan;Turkmenistan
+P;DNK;Dinamarca;55.967;9.018;5818553;Denmark;Denmark
+P;SGP;Singapura;1.367;103.817;5703569;Singapore;Singapore
+P;FIN;Finlândia;63.252;27.276;5520314;Finland;Finland
+P;SVK;Eslováquia;48.734;19.050;5454073;Slovakia;Slovakia
+P;COG;República do Congo;0.142;15.900;5380508;Republic of the Congo;Republic of the Congo
+P;NOR;Noruega;61.357;9.680;5347896;Norway;Norway
+P;SOL;Somalilândia;9.444;46.732;5096159;Somaliland;Somaliland
+P;CRI;Costa Rica;10.065;-84.078;5047561;;
+P;OMN;Omã;22.120;57.337;4974986;Oman;Oman
+P;IRL;Irlanda;53.079;-7.799;4941444;República da Irlanda|Ireland;Ireland
+P;LBR;Libéria;6.447;-9.460;4937374;Liberia;Liberia
+P;NZL;Nova Zelândia;-39.759;172.787;4917000;New Zealand;New Zealand
+P;CAF;República Centro-Africana;6.990;20.907;4745185;Central African Republic;Central African Republic
+P;PSX;Palestina;32.047;35.291;4685306;Palestine;Palestine
+P;MRT;Mauritânia;19.587;-9.740;4525696;Mauritania;Mauritania
+P;PAN;Panamá;8.722;-80.352;4246439;Panama;Panama
+P;KWT;Kuwait;29.414;47.314;4207083;;
+P;HRV;Croácia;45.806;16.372;4067500;Croatia;Croatia
+P;GEO;Geórgia;41.870;43.736;3720382;Georgia;Georgia
+P;URY;Uruguai;-32.961;-55.967;3461734;Uruguay;Uruguay
+P;BIH;Bósnia e Herzegovina;44.091;18.068;3301000;Bosnia and Herzegovina;Bosnia and Herzegovina
+P;MNG;Mongólia;45.997;104.150;3225167;Mongolia;Mongolia
+P;PRI;Porto Rico;18.235;-66.481;3193694;Puerto Rico;Puerto Rico
+P;ARM;Armênia;40.459;44.801;2957731;Arménia|Armenia;Armenia
+P;JAM;Jamaica;18.137;-77.319;2948279;;
+P;ALB;Albânia;40.655;20.114;2854191;Albania;Albania
+P;QAT;Catar;25.237;51.144;2832067;Qatar;Qatar
+P;LTU;Lituânia;55.104;24.090;2786844;Lithuania;Lithuania
+P;MDA;Moldávia;47.435;28.488;2657637;Moldova;Moldova
+P;NAM;Namíbia;-20.575;17.108;2494530;Namibia;Namibia
+P;GMB;Gâmbia;13.642;-14.998;2347706;The Gambia;The Gambia
+P;BWA;Botsuana;-22.103;24.179;2303697;Botswana;Botswana
+P;GAB;Gabão;-0.438;11.836;2172579;Gabon;Gabon
+P;LSO;Lesoto;-29.480;28.247;2125268;Lesotho;Lesotho
+P;SVN;Eslovênia;46.061;14.915;2087946;Eslovénia|Slovenia;Slovenia
+P;MKD;Macedônia do Norte;41.558;21.556;2083459;Macedónia do Norte|North Macedonia;North Macedonia
+P;GNB;Guiné-Bissau;12.164;-14.524;1920922;Guinea-Bissau;Guinea-Bissau
+P;LVA;Letônia;57.067;25.459;1912789;Letónia|Latvia;Latvia
+P;KOS;Kosovo;42.594;20.861;1794248;;
+P;BHR;Bahrein;26.056;50.555;1641172;Bahrain;Bahrain
+P;TTO;Trinidad e Tobago;10.999;-60.918;1394973;Trinidad and Tobago;Trinidad and Tobago
+P;GNQ;Guiné Equatorial;2.333;8.990;1355986;Equatorial Guinea;Equatorial Guinea
+P;EST;Estônia;58.725;25.867;1326590;Estónia|Estonia;Estonia
+P;TLS;Timor-Leste;-8.804;125.855;1293119;East Timor;East Timor
+P;MUS;Maurício;-20.300;57.566;1265711;Maurícia|Mauritius;Mauritius
+P;CYP;Chipre;34.913;33.084;1198575;Cyprus;Cyprus
+P;SWZ;Essuatíni (Suazilândia);-26.534;31.467;1148130;Essuatíni|Eswatini;Eswatini
+P;DJI;Djibouti;11.976;42.499;973560;;
+P;FJI;Fiji;-17.826;177.975;889953;;
+P;COM;Comores;-11.728;43.318;850886;Comoros;Comoros
+P;GUY;Guiana;5.124;-58.943;782766;Guyana;Guyana
+P;BTN;Butão;27.537;90.040;763092;Bhutan;Bhutan
+P;SLB;Ilhas Salomão;-8.030;159.170;669823;Solomon Islands;Solomon Islands
+P;MAC;Macau;22.130;113.556;640445;;
+P;MNE;Montenegro;42.803;19.144;622137;;
+P;LUX;Luxemburgo;49.734;6.078;619896;Luxembourg;Luxembourg
+P;SAH;Saara Ocidental;23.968;-12.630;603253;Sara Ocidental|Western Sahara;Western Sahara
+P;SUR;Suriname;4.144;-55.911;581363;;
+P;CPV;Cabo Verde;15.075;-23.639;549935;Cape Verde;Cape Verde
+P;MDV;Maldivas;4.174;73.508;530953;Maldives;Maldives
+P;MLT;Malta;35.893;14.433;502653;;
+P;BRN;Brunei;4.448;114.552;433285;;
+P;BLZ;Belize;17.202;-88.713;390353;;
+P;BHS;Bahamas;26.402;-77.147;389482;The Bahamas;The Bahamas
+P;ISL;Islândia;64.779;-18.674;361313;Iceland;Iceland
+P;CYN;República Turca do Chipre do Norte;35.216;33.692;326000;Turkish Republic of Northern Cyprus;Turkish Republic of Northern Cyprus
+P;VUT;Vanuatu;-15.372;166.909;299882;;
+P;NCL;Nova Caledônia;-21.065;165.084;287800;Nova Caledónia|New Caledonia;New Caledonia
+P;BRB;Barbados;13.164;-59.569;287025;;
+P;PYF;Polinésia Francesa;-17.628;-149.462;279287;French Polynesia;French Polynesia
+P;STP;São Tomé e Príncipe;0.971;7.021;215056;São Tomé and Príncipe;São Tomé and Príncipe
+P;WSM;Samoa;-13.639;-172.438;197097;;
+P;LCA;Santa Lúcia;13.892;-60.980;182790;Saint Lucia;Saint Lucia
+P;GUM;Guam;13.354;144.704;167294;;
+P;CUW;Curaçao;12.145;-68.921;157538;;
+P;KIR;Kiribati;1.820;-157.385;117606;;
+P;FSM;Micronésia;6.888;158.234;113815;Federated States of Micronesia;Federated States of Micronesia
+P;GRD;Granada;12.113;-61.680;112003;Grenada;Grenada
+P;VCT;São Vicente e Granadinas;13.088;-61.336;110589;Saint Vincent and the Grenadines;Saint Vincent and the Grenadines
+P;JEY;Jersey;49.221;-2.090;107800;;
+P;VIR;Ilhas Virgens Americanas;17.747;-64.779;106631;United States Virgin Islands;United States Virgin Islands
+P;ABW;Aruba;12.517;-69.973;106314;;
+P;TON;Tonga;-21.210;-175.163;104494;;
+P;SYC;Seychelles;-4.677;55.480;97625;;
+P;ATG;Antígua e Barbuda;17.352;-61.791;97118;Antigua and Barbuda;Antigua and Barbuda
+P;IMN;Ilha de Man;54.221;-4.530;84584;Isle of Man;Isle of Man
+P;AND;Andorra;42.548;1.539;77142;;
+P;DMA;Dominica;15.459;-61.345;71808;;
+P;CYM;Ilhas Cayman;19.320;-81.241;64948;Ilhas Caimão|Cayman Islands;Cayman Islands
+P;BMU;Bermudas;32.297;-64.764;63918;Bermuda;Bermuda
+P;GGY;Guernsey;49.464;-2.562;62792;;
+P;MHL;Ilhas Marshall;7.083;171.194;58791;Marshall Islands;Marshall Islands
+P;MNP;Ilhas Marianas do Norte;15.188;145.734;57216;Northern Mariana Islands;Northern Mariana Islands
+P;GRL;Groenlândia;74.319;-39.335;56225;Greenland;Greenland
+P;ASM;Samoa Americana;-14.327;-170.747;55312;American Samoa;American Samoa
+P;KNA;São Cristóvão e Nevis;17.337;-62.758;52834;Saint Kitts and Nevis;Saint Kitts and Nevis
+P;FRO;Ilhas Feroe;62.186;-7.058;48678;Faroe Islands;Faroe Islands
+P;SXM;São Martinho;18.041;-63.070;40733;Sint Maarten;Sint Maarten
+P;MCO;Mônaco;43.740;7.398;38964;Mónaco|Monaco;Monaco
+P;TCA;Turks e Caicos;21.817;-71.753;38191;Turks and Caicos Islands;Turks and Caicos Islands
+P;LIE;Liechtenstein;47.111;9.559;38019;;
+P;MAF;São Martinho;18.081;-63.049;38002;Saint Martin;Saint Martin
+P;SMR;San Marino;43.934;12.441;33860;;
+P;VGB;Ilhas Virgens Britânicas;18.427;-64.637;30030;British Virgin Islands;British Virgin Islands
+P;ALD;Åland;60.156;19.870;29884;;
+P;PLW;Palau;7.518;134.580;18008;;
+P;COK;Ilhas Cook;-21.216;-159.786;17459;Cook Islands;Cook Islands
+P;AIA;Anguilla;18.243;-63.026;14731;;
+P;NRU;Nauru;-0.520;166.933;12581;;
+P;TUV;Tuvalu;-8.514;179.210;11646;;
+P;WLF;Wallis e Futuna;-14.286;-178.137;11558;Wallis and Futuna;Wallis and Futuna
+P;BLM;Coletividade de São Bartolomeu;17.902;-62.833;9961;Saint Barthélemy;Saint Barthélemy
+P;KAS;Glaciar de Siachen;35.341;77.130;6000;Siachen Glacier;Siachen Glacier
+P;SPM;Saint-Pierre e Miquelon;47.040;-56.332;5997;Saint Pierre and Miquelon;Saint Pierre and Miquelon
+P;MSR;Montserrat;16.737;-62.188;4649;;
+P;SHN;Santa Helena;-15.950;-5.713;4534;Saint Helena;Saint Helena
+P;ATA;Antártida;-79.843;35.885;4490;Antarctica;Antarctica
+P;FLK;Ilhas Malvinas;-51.609;-58.739;3398;Falkland Islands;Falkland Islands
+P;IOT;Território Britânico do Oceano Índico;-6.191;71.348;3000;British Indian Ocean Territory;British Indian Ocean Territory
+P;IOA;Territórios australianos do Oceano Índico;-10.491;105.673;2387;Australian Indian Ocean Territories;Australian Indian Ocean Territories
+P;NFK;Ilha Norfolk;-29.033;167.955;2169;Norfolk Island;Norfolk Island
+P;NIU;Niue;-19.046;-169.863;1620;;
+P;VAT;Vaticano;41.903;12.453;825;Vatican City;Vatican City
+P;ATF;Terras Austrais e Antárticas Francesas;-49.304;69.122;140;French Southern and Antarctic Lands;French Southern and Antarctic Lands
+P;PCN;Ilhas Pitcairn;-24.365;-128.318;54;Pitcairn Islands;Pitcairn Islands
+P;SGS;Ilhas Geórgia do Sul e Sandwich do Sul;-55.683;-31.063;30;South Georgia and the South Sandwich Islands;South Georgia and the South Sandwich Islands
+P;HMD;Ilha Heard e Ilhas McDonald;-53.103;73.505;0;Heard Island and McDonald Islands;Heard Island and McDonald Islands
+P;ATC;Ilhas Ashmore e Cartier;-12.433;123.586;0;Ashmore and Cartier Islands;Ashmore and Cartier Islands
+C;JPN;Tóquio;35.687;139.749;35676000;Tokyo;Tokyo
+C;USA;Nova York;40.722;-73.996;19040000;Nova Iorque|New York|New York City;New York
+C;MEX;Cidade do México;19.444;-99.133;19028000;Mexico City;Mexico City
+C;IND;Mumbai;19.068;72.876;18978000;Bombaim;
+C;BRA;São Paulo;-23.557;-46.627;18845000;;
+C;IND;Délhi;28.672;77.228;15926000;Deli|Delhi;Delhi
+C;CHN;Xangai;31.218;121.435;14987000;Shanghai;Shanghai
+C;IND;Calcutá;22.570;88.369;14787000;Kolkata;Kolkata
+C;BGD;Daca;23.725;90.407;12797394;Dhaka;Dhaka
+C;ARG;Buenos Aires;-34.611;-58.433;12795000;;
+C;USA;Los Angeles;34.049;-118.232;12500000;;
+C;PAK;Carachi;24.872;66.988;12130000;Karachi;Karachi
+C;EGY;Cairo;30.052;31.248;11893000;;
+C;BRA;Rio de Janeiro;-22.907;-43.212;11748000;;
+C;JPN;Osaka;34.691;135.504;11294000;Ōsaka;
+C;CHN;Pequim;39.902;116.394;11106000;Beijing;Beijing
+C;PHL;Manila;14.606;120.980;11100000;;
+C;RUS;Moscou;55.754;37.614;10452000;Moscovo|Moscow;Moscow
+C;TUR;Istambul;41.018;28.974;10061000;Istanbul;Istanbul
+C;FRA;Paris;48.858;2.353;9904000;;
+C;KOR;Seul;37.568;126.998;9796000;Seoul;Seoul
+C;NGA;Lagos;6.445;3.390;9466000;;
+C;IDN;Jacarta;-6.172;106.827;9125000;Jakarta;Jakarta
+C;USA;Chicago;41.848;-87.635;8990000;;
+C;CHN;Cantão;23.125;113.262;8829000;Guangzhou;Guangzhou
+C;GBR;Londres;51.502;-0.119;8567000;London;London
+C;PER;Lima;-12.046;-77.052;8012000;;
+C;IRN;Teerã;35.674;51.422;7873000;Teerão|Tehran;Tehran
+C;COD;Kinshasa;-4.328;15.313;7843000;;
+C;COL;Bogotá;4.598;-74.085;7772000;Bogota;Bogota
+C;CHN;Shenzhen;22.548;114.061;7581000;;
+C;CHN;Wuhan;30.582;114.268;7243000;;
+C;HKG;Hong Kong;22.307;114.183;7206000;;
+C;CHN;Tianjin;39.083;117.197;7180000;;
+C;IND;Chennai;13.092;80.278;7163000;;
+C;TWN;Taipé;25.036;121.568;6900273;Taipei;Taipei
+C;IND;Bangalore;12.972;77.558;6787000;Bengaluru;Bengaluru
+C;THA;Bangkok;13.752;100.515;6704000;Banguecoque;
+C;PAK;Lahore;31.562;74.348;6577000;;
+C;CHN;Chongqing;29.567;106.593;6461000;;
+C;IND;Hyderabad;17.402;78.478;6376000;;
+C;IND;Amaravati;16.534;80.524;5800000;;
+C;CHL;Santiago;-33.440;-70.651;5720000;;
+C;USA;Miami;25.790;-80.226;5585000;;
+C;BRA;Belo Horizonte;-19.913;-43.917;5575000;;
+C;ESP;Madri;40.402;-3.685;5567000;Madrid;Madrid
+C;USA;Filadélfia;39.946;-75.180;5492000;Philadelphia;Philadelphia
+C;IND;Ahmedabad;23.032;72.578;5375000;;
+C;VNM;Cidade de Ho Chi Minh;10.762;106.703;5314000;Ho Chi Minh City;Ho Chi Minh City
+C;CAN;Toronto;43.665;-79.389;5213000;;
+C;SGP;Singapura;1.295;103.854;5183700;Singapore;Singapore
+C;AGO;Luanda;-8.836;13.232;5172900;;
+C;IRQ;Bagdá;33.341;44.392;5054000;Bagdade|Baghdad;Baghdad
+C;ESP;Barcelona;41.385;2.181;4920000;;
+C;IND;Haora;22.585;88.319;4841638;Howrah;Howrah
+C;USA;Dallas;32.772;-96.795;4798000;;
+C;CHN;Shenyang;41.807;123.448;4787000;Shenyeng;Shenyeng
+C;SDN;Cartum;15.590;32.532;4754000;Khartoum;Khartoum
+C;IND;Pune;18.516;73.852;4672000;;
+C;AUS;Sydney;-33.871;151.213;4630000;;
+C;RUS;São Petersburgo;59.941;30.314;4553000;St. Petersburg|Saint Petersburg;St. Petersburg
+C;BGD;Chittagong;22.332;91.798;4529000;Chattogram;Chattogram
+C;CHN;Dongguan;23.022;113.750;4528000;;
+C;USA;Atlanta;33.739;-84.368;4506000;;
+C;USA;Boston;42.332;-71.072;4467000;;
+C;SAU;Riade;24.634;46.720;4465000;Riyadh;Riyadh
+C;USA;Houston;29.741;-95.348;4459000;;
+C;VNM;Hanói;21.035;105.848;4378000;Hanoi;Hanoi
+C;USA;Washington;38.901;-77.011;4338000;Washington, D.C.;Washington, D.C.
+C;MEX;Guadalajara;20.672;-103.332;4198000;;
+C;AUS;Melbourne;-37.818;144.973;4170000;;
+C;EGY;Alexandria;31.202;29.948;4165000;;
+C;CHN;Chengdu;30.672;104.068;4123000;;
+C;USA;Detroit;42.334;-83.051;4101000;;
+C;MMR;Yangon;16.785;96.165;4088000;;
+C;CHN;Xian;34.277;108.893;4009000;Xi'an;Xi'an
+C;BRA;Porto Alegre;-30.048;-51.202;3917000;;
+C;TWN;Nova Taipé;25.013;121.465;3893740;Novo Taipé|New Taipei;New Taipei
+C;IND;Surate;21.202;72.838;3842000;Surat;Surat
+C;CHN;Hechi;24.695;108.083;3830000;;
+C;CIV;Abidjan;5.323;-4.020;3802000;;
+C;BRA;Brasília;-15.781;-47.918;3716996;;
+C;TUR;Ancara;39.929;32.862;3716000;Ankara;Ankara
+C;MEX;Monterrey;25.672;-100.332;3712000;Monterrei;
+C;JPN;Yokohama;35.431;139.602;3697894;;
+C;CHN;Nanquim;32.052;118.778;3679000;Nanjing;Nanjing
+C;CAN;Montreal;45.502;-73.585;3678000;Montréal;
+C;CHN;Guiyang;26.582;106.718;3662000;;
+C;BRA;Recife;-8.061;-34.909;3651000;;
+C;CHN;Harbin;45.752;126.648;3621000;;
+C;BRA;Fortaleza;-3.748;-38.582;3602319;;
+C;CHN;Ürümqi;43.807;87.573;3575000;;
+C;USA;Phoenix;33.448;-112.067;3551000;;
+C;CHN;Zhangzhou;24.520;117.670;3531147;;
+C;BRA;Salvador;-12.968;-38.482;3484000;;
+C;KOR;Busan;35.097;129.008;3480000;;
+C;USA;São Francisco;37.784;-122.400;3450000;San Francisco;San Francisco
+C;ZAF;Joanesburgo;-26.168;28.028;3435000;Johannesburg;Johannesburg
+C;DEU;Berlim;52.524;13.400;3406000;Berlin;Berlin
+C;DZA;Argel;36.765;3.049;3354000;Algiers;Algiers
+C;ITA;Roma;41.898;12.481;3339000;Rome;Rome
+C;PRK;Pyongyang;39.021;125.753;3300000;;
+C;COL;Medellín;6.277;-75.577;3297000;Medellin;Medellin
+C;AFG;Cabul;34.519;69.181;3277000;Kabul;Kabul
+C;GRC;Atenas;37.985;23.731;3242000;Athens;Athens
+C;JPN;Nagoya;35.157;136.913;3230000;Nagoia;
+C;ZAF;Cidade do Cabo;-33.918;18.433;3215000;Cape Town;Cape Town
+C;CHN;Changchun;43.867;125.338;3183000;;
+C;MAR;Casablanca;33.602;-7.618;3181000;;
+C;CHN;Dalian;38.925;121.628;3167000;;
+C;IND;Kanpur;26.462;80.318;3162000;;
+C;NGA;Kano;12.002;8.518;3140000;;
+C;ISR;Tel Aviv;32.082;34.768;3112000;;
+C;ETH;Adis Abeba;9.035;38.698;3100000;Addis Ababa;Addis Ababa
+C;BRA;Curitiba;-25.418;-49.322;3084000;;
+C;USA;Seattle;47.600;-122.315;3074000;;
+C;CHN;Zibo;36.821;117.996;3061000;;
+C;SAU;Jidá;21.519;39.217;3012000;Jeddah;Jeddah
+C;USA;Irvine;33.680;-117.830;3010232;;
+C;KEN;Nairóbi;-1.281;36.815;3010000;Nairobi;Nairobi
+C;CHN;Hangzhou;30.252;120.168;3007000;;
+C;ZAF;Benoni;-26.148;28.328;2986000;;
+C;VEN;Caracas;10.503;-66.919;2985000;;
+C;ITA;Milão;45.472;9.203;2945000;Milan;Milan
+C;DEU;Stuttgart;48.780;9.200;2944700;Estugarda;
+C;CHN;Kunming;25.043;102.697;2931000;;
+C;TZA;Dar es Salaam;-6.798;39.266;2930000;;
+C;IND;Jaipur;26.923;75.808;2917000;;
+C;USA;San Diego;32.719;-117.151;2916000;;
+C;CHN;Taiyuan;37.877;112.543;2913000;;
+C;DEU;Frankfurt;50.100;8.675;2895000;;
+C;CHN;Qingdao;36.092;120.328;2866000;;
+C;IDN;Surabaia;-7.247;112.749;2845000;Surabaya;Surabaya
+C;PRT;Lisboa;38.725;-9.147;2812000;Lisbon;Lisbon
+C;CHN;Jinan;36.677;116.993;2798000;;
+C;JPN;Fukuoka;33.597;130.408;2792000;;
+C;BRA;Campinas;-22.908;-47.056;2791000;;
+C;TWN;Kaohsiung;22.633;120.267;2769072;;
+C;PHL;Quezon City;14.650;121.030;2761720;Cidade Quezon;
+C;POL;Katowice;50.260;19.020;2746000;;
+C;SYR;Alepo;36.232;37.168;2738000;Aleppo;Aleppo
+C;ZAF;Durban;-29.861;31.011;2729000;;
+C;UKR;Kiev;50.435;30.515;2709000;Kyiv;Kyiv
+C;IND;Lucknow;26.857;80.913;2695000;;
+C;EGY;Gizé;30.010;31.190;2681863;Giza;Giza
+C;CHN;Zhengzhou;34.757;113.663;2636000;;
+C;TWN;Taichung;24.152;120.682;2629323;;
+C;NGA;Ibadan;7.382;3.928;2628000;;
+C;PAK;Faisalabad;31.412;73.108;2617000;;
+C;USA;Minneapolis;44.982;-93.254;2616000;;
+C;CHN;Fucheu;26.082;119.298;2606000;Fuzhou;Fuzhou
+C;CHN;Changsha;28.202;112.968;2604000;;
+C;SEN;Dakar;14.718;-17.475;2604000;;
+C;TUR;Esmirna;38.438;27.150;2587000;İzmir;İzmir
+C;CHN;Xiangtan;27.850;112.900;2586948;;
+C;CHN;Lanzhou;36.058;103.790;2561000;;
+C;KOR;Incheon;37.478;126.640;2550000;;
+C;JPN;Sapporo;43.077;141.338;2544000;;
+C;CHN;Xiamen;24.452;118.078;2519000;;
+C;ECU;Guaiaquil;-2.218;-79.922;2514000;Guayaquil;Guayaquil
+C;MYS;George Town;5.414;100.329;2500000;;
+C;PRI;San Juan;18.440;-66.130;2478905;;
+C;IRN;Mashhad;36.272;59.568;2469000;Meshed;
+C;SYR;Damasco;33.502;36.298;2466000;Damascus;Damascus
+C;KOR;Daegu;35.869;128.605;2460000;;
+C;IND;Nagpur;21.172;79.088;2454000;;
+C;CHN;Lianshan;40.752;120.828;2426000;Jinxi;Jinxi
+C;CHN;Shijiazhuang;38.052;114.478;2417000;;
+C;TUN;Túnis;36.803;10.180;2412500;Tunes|Tunis;Tunis
+C;AUT;Viena;48.202;16.365;2400000;Vienna;Vienna
+C;CHN;Jilin;43.852;126.548;2396000;Jilin City;Jilin City
+C;SDN;Omdurman;15.617;32.480;2395159;;
+C;IDN;Bandung;-6.948;107.568;2394000;;
+C;IDN;Bekasi;-6.217;106.972;2378211;;
+C;DEU;Mannheim;49.500;8.470;2362000;;
+C;CHN;Nanchang;28.682;115.878;2350000;;
+C;CHN;Wenzhou;28.022;120.648;2350000;;
+C;USA;Tampa;27.949;-82.461;2314000;;
+C;CAN;Vancouver;49.275;-123.124;2313328;;
+C;USA;Denver;39.741;-104.986;2313000;;
+C;GBR;Birmingham;52.477;-1.922;2285000;;
+C;USA;Baltimore;39.282;-76.615;2255000;;
+C;COL;Cali;3.402;-76.502;2254000;Cáli;
+C;ITA;Nápoles;40.842;14.243;2250000;Naples;Naples
+C;JPN;Sendai;38.268;140.870;2250000;;
+C;GBR;Manchester;53.475;-2.249;2230000;;
+C;USA;St. Louis;38.637;-90.242;2199000;;
+C;MEX;Puebla;19.033;-98.204;2195000;Puebla City;Puebla City
+C;LBY;Trípoli;32.892;13.180;2189000;Tripoli;Tripoli
+C;UZB;Tasquente;41.304;69.269;2184000;Tashkent;Tashkent
+C;CUB;Havana;23.134;-82.366;2174000;;
+C;CHN;Nanchong;30.782;106.128;2174000;;
+C;BRA;Belém;-1.448;-48.482;2167000;;
+C;CHN;Nanning;22.822;108.318;2167000;;
+C;IND;Patna;25.627;85.128;2158000;;
+C;DOM;Santo Domingo;18.471;-69.930;2154000;;
+C;CHN;Zaoshuang;34.882;117.568;2145000;Zaozhuang;Zaozhuang
+C;AZE;Baku;40.397;49.860;2122300;;
+C;GHA;Acra;5.552;-0.219;2121000;Accra;Accra
+C;CHN;Yantai;37.532;121.398;2116000;;
+C;IDN;Medan;3.582;98.648;2115000;;
+C;BOL;Santa Cruz de la Sierra;-17.752;-63.228;2102998;Santa Cruz;Santa Cruz
+C;CHN;Xuzhou;34.282;117.178;2091000;;
+C;CHN;Linyi;35.082;118.328;2082000;;
+C;VEN;Maracaibo;10.732;-71.662;2072000;;
+C;KWT;Kuwait;29.372;47.976;2063000;Kuwait City;Kuwait City
+C;SAU;Dammam;26.430;50.098;2054710;;
+C;CHN;Haikou;20.050;110.320;2046189;;
+C;JPN;Hiroshima;34.390;132.441;2045000;;
+C;USA;Fort Lauderdale;26.136;-80.142;2042042;;
+C;USA;Long Beach;33.777;-118.200;2036134;;
+C;CHN;Baotou;40.654;109.820;2036000;;
+C;CHN;Hefei;31.852;117.278;2035000;;
+C;IND;Indore;22.717;75.863;2026000;;
+C;BRA;Goiânia;-16.718;-49.302;2022000;;
+C;YEM;Sana;15.357;44.205;2008000;Sanaa;Sanaa
+C;HTI;Porto Príncipe;18.543;-72.338;1998000;Port-au-Prince;Port-au-Prince
+C;VNM;Haiphong;20.832;106.678;1969000;;
+C;CHN;Sucheu;33.638;116.977;1964000;Suzhou;Suzhou
+C;CHN;Nanyang;33.002;112.528;1944000;;
+C;ROU;Bucareste;44.435;26.098;1942000;Bucharest;Bucharest
+C;CHN;Ningbo;29.882;121.548;1923000;;
+C;CMR;Duala;4.062;9.708;1906000;Douala;Douala
+C;USA;Cleveland;41.472;-81.697;1890000;;
+C;CHN;Tangshan;39.626;118.192;1879000;;
+C;TWN;Tainan;23.000;120.200;1876312;;
+C;USA;Portland;45.522;-122.682;1875000;;
+C;CHN;Datong;40.082;113.298;1873000;;
+C;PRY;Assunção;-25.291;-57.626;1870000;Asunción;Asunción
+C;PAK;Saidū Sharīf;34.750;72.350;1860310;Saidu|Saidu Sharif;Saidu
+C;AUS;Brisbane;-27.453;153.033;1860000;;
+C;PAK;Rawalpindi;33.591;73.068;1858000;;
+C;LBN;Beirute;33.874;35.508;1846000;Beirut;Beirut
+C;USA;Pittsburgh;40.432;-80.002;1838000;;
+C;USA;Las Vegas;36.165;-115.151;1823000;;
+C;BLR;Minsk;53.902;27.565;1805000;;
+C;JPN;Quioto;35.032;135.748;1805000;Kyoto;Kyoto
+C;COL;Barranquilla;10.962;-74.802;1798000;;
+C;CHN;Shuyang;34.130;118.773;1770000;;
+C;VEN;Valencia;10.232;-67.982;1770000;;
+C;DEU;Hamburgo;53.552;9.998;1757000;Hamburg;Hamburg
+C;IND;Vadodara;22.312;73.178;1756000;;
+C;BRA;Manaus;-3.098;-60.002;1753000;;
+C;CHN;Shangqiu;34.413;115.650;1753000;;
+C;IDN;Palimbão;-2.978;104.748;1749000;Palembang;Palembang
+C;CHN;Wuxi;31.582;120.298;1749000;;
+C;USA;San Bernardino;34.122;-117.302;1745000;;
+C;BEL;Bruxelas;50.835;4.331;1743000;Brussels;Brussels
+C;DEU;Essen;51.450;7.017;1742135;;
+C;IND;Bhopal;23.252;77.408;1727000;;
+C;CHN;Hohhot;40.822;111.658;1726000;;
+C;CHN;Luoyang;34.644;112.444;1715000;;
+C;BRA;Santos;-23.962;-46.328;1709000;;
+C;CHN;Jingmen;30.652;113.158;1708000;Jianmen|Jingmen City;Jianmen
+C;POL;Varsóvia;52.231;21.005;1707000;Warsaw;Warsaw
+C;MAR;Rabat;34.025;-6.836;1705000;;
+C;BRA;Vitória;-20.332;-40.354;1704000;Vitoria;Vitoria
+C;ECU;Quito;-0.213;-78.502;1701000;;
+C;MDG;Antananarivo;-18.915;47.515;1697000;;
+C;IND;Coimbatore;11.002;76.948;1696000;;
+C;CHN;Daqing;46.582;124.998;1693000;;
+C;CHN;Lu'an;31.752;116.478;1690000;Luan;Luan
+C;CHN;Wanzhou;30.820;108.400;1680000;;
+C;HUN;Budapeste;47.502;19.081;1679000;Budapest;Budapest
+C;USA;San José;37.331;-121.888;1668000;São José|San Jose;San Jose
+C;ITA;Turim;45.072;7.668;1652000;Turin;Turin
+C;CHN;Suzhou;31.302;120.618;1650000;;
+C;IND;Ludhiana;30.930;75.870;1649000;;
+C;GHA;Kumasi;6.692;-1.632;1646000;;
+C;CHN;Qiqihar;47.347;123.988;1641000;;
+C;CHN;Anshan;41.117;122.938;1639000;;
+C;USA;Cincinnati;39.164;-84.459;1636000;;
+C;TWN;Zhongli;24.965;121.217;1632616;;
+C;CHN;Handan;36.582;114.478;1631000;;
+C;CHN;Tai'an;36.202;117.118;1629000;Taian;Taian
+C;IRN;Isfahan;32.702;51.698;1628000;;
+C;CMR;Yaoundé;3.869;11.515;1611000;;
+C;USA;Sacramento;38.577;-121.472;1604000;;
+C;CHN;Shantou;23.372;116.668;1601000;;
+C;IND;Agra;27.172;78.013;1592000;;
+C;BOL;La Paz;-16.496;-68.152;1590000;;
+C;CHN;Zhanjiang;21.202;110.378;1590000;;
+C;IND;Kalyan;19.250;73.160;1576614;;
+C;NGA;Abuja;9.055;7.490;1576000;;
+C;ZWE;Harare;-17.816;31.043;1572000;;
+C;CHN;Xiantao;30.372;113.438;1556000;Xiantao City;Xiantao City
+C;BGD;Khulna;22.842;89.558;1553000;;
+C;MEX;Tijuana;32.502;-117.082;1553000;;
+C;CHN;Weifang;36.702;119.156;1553000;;
+C;DOM;Santiago de los Caballeros;19.500;-70.670;1550753;Santiago;Santiago
+C;CHN;Xinyang;32.132;114.068;1541000;;
+C;CHN;Luzhou;28.882;105.378;1537000;;
+C;AUS;Perth;-31.953;115.838;1532000;;
+C;MEX;Toluca;19.289;-99.653;1531000;;
+C;GBR;Leeds;53.790;-1.551;1529000;;
+C;IND;Vishakhapatnam;17.683;83.220;1529000;Visakhapatnam;Visakhapatnam
+C;JPN;Kōbe;34.680;135.170;1528478;;
+C;PAK;Multan;30.202;71.453;1522000;;
+C;IND;Cochim;10.017;76.222;1519000;Kochi;Kochi
+C;PAK;Gujranwala;32.162;74.183;1513000;;
+C;URY;Montevidéu;-34.905;-56.187;1513000;Montevideo;Montevideo
+C;USA;Oakland;37.805;-122.278;1510271;;
+C;BRA;Niterói;-22.883;-43.106;1500513;;
+C;ITA;Florença;43.780;11.250;1500000;Florence;Florence
+C;CHN;Ganzhou;25.920;114.950;1500000;;
+C;CHN;Liuzhou;24.321;109.414;1497000;;
+C;MLI;Bamako;12.652;-8.002;1494000;;
+C;GIN;Conacri;9.533;-13.682;1494000;Conakry;Conakry
+C;TUR;Bursa;40.202;29.068;1492000;;
+C;USA;Virginia Beach;36.855;-75.980;1491000;;
+C;MEX;León;21.152;-101.702;1488000;León de Los Aldama;León de Los Aldama
+C;IND;Nashik;20.002;73.778;1473000;Nasik;Nasik
+C;USA;San Antonio;29.420;-98.493;1473000;;
+C;CHN;Fushun;41.867;123.868;1470000;;
+C;CHN;Changde;29.032;111.678;1469000;;
+C;USA;Kansas City (Missouri);39.109;-94.606;1469000;;
+C;KOR;Daejeon;36.337;127.423;1468000;;
+C;CHN;Neijiang;29.582;105.048;1466000;;
+C;KHM;Phnom Penh;11.552;104.915;1466000;;
+C;CHN;Quanzhou;24.902;118.578;1463000;;
+C;UKR;Kharkiv;50.002;36.248;1461000;Carcóvia;
+C;PAK;Hyderabad;25.382;68.373;1459000;;
+C;ARG;Córdoba;-31.398;-64.184;1452000;Córdova;
+C;TGO;Lomé;6.134;1.221;1452000;;
+C;CHN;Huainan;32.632;116.978;1451000;;
+C;QAT;Doha;25.287;51.533;1450000;;
+C;MYS;Kuala Lumpur;3.140;101.689;1448000;;
+C;MOZ;Maputo;-25.953;32.587;1446000;;
+C;NGA;Kaduna;10.522;7.438;1442000;;
+C;USA;Fort Worth;32.740;-97.340;1440454;Ft. Worth;Ft. Worth
+C;KOR;Gwangju;35.173;126.908;1440000;;
+C;JPN;Kawasaki;35.530;139.705;1437266;;
+C;USA;Indianápolis;39.752;-86.172;1436000;Indianapolis;Indianapolis
+C;SLV;San Salvador;13.703;-89.216;1433000;;
+C;CHN;Suining;30.535;105.531;1425000;;
+C;IRN;Karaj;35.802;50.968;1423000;;
+C;FRA;Lyon;45.772;4.828;1423000;;
+C;UGA;Kampala;0.319;32.581;1420000;;
+C;IRN;Tabriz;38.088;46.299;1413000;;
+C;NLD;Haia;52.080;4.270;1406000;The Hague;The Hague
+C;PHL;Davao;7.112;125.628;1402000;Cidade Davao|Davao City;Davao City
+C;FRA;Marselha;43.292;5.373;1400000;Marseille;Marseille
+C;IND;Meerut;29.002;77.698;1398000;;
+C;CHN;Mianyang;31.465;104.690;1396000;;
+C;IDN;Semarang;-6.965;110.418;1396000;;
+C;IND;Faridabad;28.435;77.315;1394000;;
+C;RUS;Novosibirsk;55.032;82.958;1389000;;
+C;USA;Milwaukee;43.030;-87.917;1388000;;
+C;SAU;Meca;21.432;39.818;1385000;Makkah|Mecca;Makkah
+C;ARE;Dubai;25.215;55.287;1379000;;
+C;NZL;Auckland;-36.848;174.763;1377200;;
+C;CHN;Maanshan;31.673;118.485;1366302;Ma'anshan;Ma'anshan
+C;COG;Brazavile;-4.257;15.283;1355000;Brazzaville;Brazzaville
+C;COD;Lubumbashi;-11.678;27.478;1352000;;
+C;IND;Varanasi;25.332;82.998;1352000;;
+C;CHN;Yiyang;28.602;112.328;1352000;;
+C;USA;Orlando;28.512;-81.382;1350000;;
+C;MEX;Ciudad Juárez;31.692;-106.492;1343000;;
+C;IND;Ghaziabad;28.662;77.406;1341000;;
+C;CHN;Heze;35.232;115.448;1338000;;
+C;ZAF;Pretória;-25.705;28.227;1338000;Pretoria;Pretoria
+C;PRT;Porto;41.152;-8.622;1337000;;
+C;IND;Asansol;23.685;86.981;1328000;;
+C;ZMB;Lusaca;-15.415;28.281;1328000;Lusaka;Lusaka
+C;CHN;Changzhou;31.782;119.968;1327000;;
+C;IRQ;Mossul;36.347;43.143;1316000;Mosul;Mosul
+C;RUS;Ecaterimburgo;56.852;60.598;1313000;Yekaterinburg;Yekaterinburg
+C;PAK;Peshawar;34.007;71.533;1303000;;
+C;IND;Jamshedpur;22.789;86.196;1300000;;
+C;MMR;Mandalay;21.972;96.083;1300000;;
+C;COD;Mbuji-Mayi;-6.148;23.598;1295000;;
+C;IND;Madurai;9.922;78.118;1294000;;
+C;TUR;Adana;36.997;35.318;1293000;;
+C;GBR;Sheffield;53.367;-1.500;1292900;;
+C;IND;Jabalpur;23.177;79.953;1285000;;
+C;CRI;San José;9.930;-84.079;1284000;;
+C;PAN;Cidade do Panamá;8.970;-79.535;1281000;Panama City;Panama City
+C;RUS;Níjni Novgorod;56.335;43.998;1278000;Nizhny Novgorod;Nizhny Novgorod
+C;CHN;Chifeng;42.272;118.948;1277000;;
+C;USA;Providence;41.823;-71.417;1277000;;
+C;DEU;Duisburg;51.430;6.750;1276757;Duisburgo;
+C;DEU;Munique;48.132;11.573;1275000;Munich;Munich
+C;USA;Columbus;39.982;-82.992;1270000;;
+C;SWE;Estocolmo;59.324;18.066;1264000;Stockholm;Stockholm
+C;CHN;Huai’an;33.585;119.066;1264000;Huaiyin|Huai'an;Huaiyin
+C;IDN;Macáçar;-5.138;119.430;1262000;Makassar;Makassar
+C;IND;Rajkot;22.312;70.798;1260000;;
+C;USA;West Palm Beach;26.745;-80.124;1250000;;
+C;IND;Dhanbad;23.802;86.418;1246000;;
+C;CHN;Mudanjiang;44.577;129.588;1244000;Mudangiang;Mudangiang
+C;CHE;Genebra;46.210;6.140;1240000;Geneva;Geneva
+C;IRN;Xiraz;29.632;52.568;1240000;Shiraz;Shiraz
+C;CHN;Huzhou;30.872;120.098;1231000;;
+C;CHN;Tianshui;34.602;105.918;1225000;;
+C;CHN;Liupanshui;26.596;104.831;1221000;;
+C;DEU;Düsseldorf;51.220;6.780;1220000;;
+C;CHN;Chaozhou;21.920;110.870;1217715;Maoming;Maoming
+C;ESP;Sevilha;37.405;-5.980;1212045;Seville;Seville
+C;IND;Amritsar;31.642;74.868;1212000;;
+C;BRA;Vila Velha;-20.338;-40.290;1209091;;
+C;KAZ;Almaty;43.327;76.913;1209000;;
+C;IND;Warangal;18.010;79.580;1203853;;
+C;ARG;Rosário;-32.949;-60.668;1203000;Rosario;Rosario
+C;IND;Prayagraj;25.457;81.838;1201000;Allahabad;Allahabad
+C;NGA;Benin City;6.342;5.618;1190000;;
+C;CHN;Jining;35.402;116.548;1186000;;
+C;BRA;Maceió;-9.618;-35.732;1186000;;
+C;BGR;Sófia;42.685;23.315;1185000;Sofia;Sofia
+C;PAK;Abbottabad;34.150;73.200;1183647;;
+C;LBY;Bengasi;32.119;20.065;1180000;Banghazi|Benghazi;Banghazi
+C;IDN;Cilacap;-7.719;109.015;1174964;;
+C;USA;Raleigh;35.773;-78.647;1163515;;
+C;CZE;Praga;50.087;14.423;1162000;Prague;Prague
+C;USA;Austin;30.269;-97.745;1161000;;
+C;GBR;Glasgow;55.862;-4.239;1160000;;
+C;CHN;Leshan;29.569;103.731;1157000;;
+C;BFA;Ouagadougou;12.372;-1.527;1149000;;
+C;AUS;Adelaide;-34.933;138.598;1145000;;
+C;CAN;Ottawa;45.419;-75.702;1145000;;
+C;CHN;Shangrao;28.470;117.970;1144577;;
+C;MEX;Torreón;25.572;-103.422;1144000;;
+C;IND;Srinagar;34.069;74.828;1140000;;
+C;RUS;Samara;53.197;50.149;1137000;;
+C;IND;Vijayawada;16.522;80.628;1137000;;
+C;RUS;Omsk;54.992;73.398;1135000;;
+C;USA;Birmingham;33.530;-86.825;1128047;;
+C;PRK;Nampo;38.769;125.450;1127000;Nampho;Nampho
+C;CHN;Yulin;22.632;110.148;1127000;;
+C;CHN;Xianyang;34.348;108.713;1126000;;
+C;PHL;Cagayan de Ouro;8.451;124.685;1121561;Cagayan de Oro;Cagayan de Oro
+C;VNM;Can Tho;10.050;105.770;1121000;Cần Thơ;
+C;VEN;Barquisimeto;10.052;-69.302;1116000;;
+C;RUS;Cazã;55.752;49.124;1115000;Kazan;Kazan
+C;FIN;Helsinque;60.164;24.932;1115000;Helsínquia|Helsinki;Helsinki
+C;IND;Aurangabad;19.862;75.329;1113000;;
+C;CAN;Calgary;51.085;-114.082;1110000;;
+C;MEX;Nezahualcóyotl;19.410;-99.030;1109363;Nezahualcoyotl|Ciudad Nezahualcóyotl;Nezahualcoyotl
+C;CHE;Zurique;47.382;8.548;1108000;Zürich;Zürich
+C;CHN;Baoding;38.858;115.469;1107000;;
+C;CHN;Zigong;29.402;104.778;1105000;;
+C;ARE;Sharjah;25.371;55.406;1103027;;
+C;ARM;Erevan;40.183;44.512;1102000;Yerevan;Yerevan
+C;CHN;Ankang;32.680;109.020;1100000;;
+C;AGO;Huambo;-12.748;15.758;1100000;;
+C;SOM;Mogadíscio;2.069;45.365;1100000;Mogadishu;Mogadishu
+C;GEO;Tiblíssi;41.727;44.789;1100000;Tbilisi;Tbilisi
+C;NGA;Ikare;7.530;5.760;1099931;;
+C;SRB;Belgrado;44.821;20.466;1099000;Belgrade;Belgrade
+C;IND;Bhilai;21.211;81.372;1097000;;
+C;CHN;Jinhua;29.120;119.650;1092852;;
+C;RUS;Cheliabinsk;55.157;61.437;1091000;Chelyabinsk;Chelyabinsk
+C;BRA;Natal;-5.778;-35.242;1088000;;
+C;TJK;Duchambe;38.560;68.774;1086244;Dushanbe;Dushanbe
+C;USA;Mesa;33.415;-111.821;1085394;;
+C;DNK;Copenhague;55.681;12.562;1085000;Copenhaga|København|Copenhagen;Copenhagen
+C;KOR;Changwon;35.219;128.584;1081499;;
+C;USA;Memphis;35.145;-90.029;1081000;;
+C;CHN;Zhuzhou;27.832;113.148;1080000;;
+C;KOR;Suwon;37.260;127.009;1078000;;
+C;ZAF;Vereeniging;-26.648;27.958;1074000;;
+C;CHN;Xiangyang;32.022;112.128;1069000;;
+C;KOR;Ulsan;35.549;129.315;1061000;;
+C;JOR;Amã;31.952;35.931;1060000;Amman;Amman
+C;CHN;Zhucheng;35.990;119.380;1060000;;
+C;IRL;Dublin;53.347;-6.257;1059000;;
+C;CAN;Edmonton;53.552;-113.502;1058000;;
+C;IND;Sholapur;17.672;75.898;1057000;Solapur;Solapur
+C;RUS;Rostov do Don;47.237;39.711;1052000;Rostov|Rostov-on-Don;Rostov
+C;UKR;Dnipro;48.482;34.998;1050000;;
+C;CHN;Xining;36.622;101.768;1048000;;
+C;USA;Norfolk;36.850;-76.280;1047869;;
+C;CHN;Zhangjiakou;40.805;114.852;1046000;;
+C;TUR;Gaziantep;37.077;37.383;1044000;;
+C;FRA;Lille;50.652;3.078;1044000;;
+C;IND;Ranchi;23.372;85.328;1044000;;
+C;LBR;Monróvia;6.315;-10.800;1041000;Monrovia;Monrovia
+C;BRA;São Luís;-2.514;-44.268;1038000;;
+C;NLD;Amsterdã;52.352;4.915;1031000;Amesterdão|Amsterdam;Amsterdam
+C;ISR;Jerusalém;31.778;35.207;1029300;Jerusalem;Jerusalem
+C;GTM;Cidade da Guatemala;14.623;-90.529;1024000;Guatemala City;Guatemala City
+C;BRA;Florianópolis;-27.578;-48.522;1023000;;
+C;CHN;Zhuhai;22.279;113.566;1023000;;
+C;ZAF;Porto Elizabeth;-33.968;25.598;1021000;Port Elizabeth;Port Elizabeth
+C;CHN;Jiamusi;46.832;130.348;1020000;;
+C;NGA;Port Harcourt;4.812;7.008;1020000;;
+C;USA;Bridgeport;41.182;-73.202;1018000;;
+C;RUS;Ufa;54.792;56.038;1018000;;
+C;USA;Buffalo;42.882;-78.882;1016000;;
+C;CHN;Hengyang;26.882;112.588;1016000;;
+C;CHN;Benxi;41.332;123.748;1012000;;
+C;ISR;Haifa;32.822;34.978;1011000;;
+C;SAU;Medina;24.502;39.578;1010000;;
+C;COL;Bucaramanga;7.132;-73.128;1009000;;
+C;VEN;Maracay;10.249;-67.598;1007000;;
+C;SYR;Homs;34.732;36.718;1005000;;
+C;NLD;Roterdão;51.922;4.478;1005000;Rotterdam;Rotterdam
+C;DEU;Colónia;50.932;6.948;1004000;Cologne;Cologne
+C;CHN;Qinhuangdao;39.932;119.618;1003000;;
+C;MAR;Fez;34.057;-5.002;1002000;;
+C;CHN;Baoshan;25.120;99.150;1000000;;
+C;BOL;Cochabamba;-17.410;-66.170;1000000;;
+C;VNM;Da Nang;16.060;108.250;1000000;;
+C;CHN;Yongzhou;26.418;111.609;1000000;;
+C;YEM;Áden;12.780;45.009;1000000;Aden;Aden
+C;JPN;Kitakyushu;33.870;130.820;997536;Kitakyūshū;
+C;RUS;Perm;58.002;56.248;997000;;
+C;IRN;Ahvaz;31.282;48.718;996000;Ahwaz;Ahwaz
+C;USA;Charlotte;35.207;-80.832;995000;;
+C;IND;Jodhpur;26.294;73.015;995000;;
+C;MEX;San Luis Potosí;22.172;-101.002;992000;;
+C;UKR;Odessa;46.492;30.708;991000;;
+C;CHN;Yinchuan;38.470;106.271;991000;;
+C;TCD;N'Djamena;12.115;15.047;989000;Jamena;
+C;UKR;Donetsk;48.002;37.828;988000;;
+C;USA;Jacksonville;30.332;-81.672;988000;;
+C;CHN;Jiaxing;30.772;120.748;988000;;
+C;BRA;Joinville;-26.318;-48.842;988000;;
+C;CHN;Guilin;25.282;110.278;987000;;
+C;IRQ;Dohuk;36.867;43.000;986000;Duhok;Duhok
+C;RUS;Volgogrado;48.712;44.498;984000;Volgograd;Volgograd
+C;IND;Guwahati;26.162;91.768;983000;;
+C;CHN;Yichun (Jiangxi);27.835;114.398;982000;;
+C;CHN;Yangquan;37.870;113.570;981448;;
+C;IND;Chandigarh;30.722;76.778;979000;;
+C;IND;Gwalior;26.200;78.169;978000;;
+C;JPN;Hamamatsu;34.718;137.733;977023;;
+C;IRN;Qom;34.652;50.948;973000;;
+C;USA;Salt Lake City;40.777;-111.932;966000;;
+C;CHN;Jixi;45.302;130.968;965000;;
+C;MEX;Mérida;20.969;-89.619;965000;;
+C;CHN;Xinyi;34.380;118.350;962656;;
+C;CHN;Pingxiang;27.622;113.848;961000;;
+C;MEX;Querétaro;20.578;-100.387;961000;Santiago de Querétaro;Santiago de Querétaro
+C;CHN;Jinzhou;41.122;121.098;956000;;
+C;BRA;João Pessoa;-7.099;-34.878;956000;;
+C;MYS;Klang;3.043;101.447;956000;Kelang;Kelang
+C;ITA;Salerno;40.680;14.770;954265;;
+C;IND;Thiruvananthapuram;8.516;76.925;954000;;
+C;IND;Calecute;11.252;75.768;953000;Kozhikode;Kozhikode
+C;NGA;Ogbomosho;8.132;4.238;951000;;
+C;IND;Tiruchirappalli;10.801;78.688;951000;Trichy;Trichy
+C;PHL;General Santos;6.111;125.175;950530;;
+C;VNM;Huế;16.470;107.580;950000;Hue;Hue
+C;PHL;Bacolod;10.632;122.982;949354;;
+C;USA;Louisville;38.227;-85.751;948000;;
+C;CHN;Nantong;31.982;120.925;947000;;
+C;USA;Tulsa;36.120;-95.930;946962;;
+C;HND;Tegucigalpa;14.104;-87.219;946000;;
+C;CHN;Foshan;23.010;113.114;943000;;
+C;KOR;Seongnam;37.441;127.136;942000;Songnam;Songnam
+C;JAM;Kingston;17.977;-76.767;937700;;
+C;MMR;Naypyidaw;19.769;96.117;930000;;
+C;FRA;Nice;43.717;7.263;927000;;
+C;IRQ;Arbil;36.181;44.007;926000;Irbil|Erbil;Irbil
+C;RUS;Krasnoyarsk;56.016;92.864;925000;;
+C;DJI;Djibouti;11.595;43.148;923000;;
+C;BRA;Olinda;-8.000;-34.850;921840;;
+C;BEL;Antuérpia;51.222;4.413;920000;Antwerpen|Antwerp;Antwerpen
+C;NIC;Manágua;12.155;-86.270;920000;Managua;Managua
+C;TUR;Cónia;37.877;32.473;919000;Konya;Konya
+C;IDN;Bogor;-6.568;106.748;918000;;
+C;NER;Niamey;13.519;2.115;915000;;
+C;USA;Hartford;41.772;-72.682;913000;;
+C;CHN;Huaibei;33.952;116.748;913000;;
+C;CHN;Xinyu;27.802;114.928;913000;;
+C;USA;Richmond;37.552;-77.452;912000;;
+C;BRA;Teresina;-5.093;-42.782;907000;;
+C;JPN;Naha;26.207;127.673;905238;;
+C;KOR;Goyang;37.655;126.835;903000;;
+C;CHN;Xinxiang;35.302;113.909;903000;;
+C;CHN;Yibin;28.772;104.568;902000;;
+C;USA;Albuquerque;35.105;-106.641;898642;;
+C;NGA;Aba;5.100;7.350;897560;;
+C;NGA;Maiduguri;11.852;13.158;896000;;
+C;ALB;Tirana;41.328;19.819;895350;;
+C;NPL;Catmandu;27.719;85.315;895000;Kathmandu;Kathmandu
+C;JOR;Zarqa;32.070;36.100;894691;Az Zarqa;Az Zarqa
+C;TUR;Tarso;36.920;34.880;894318;Tarsus;Tarsus
+C;CHN;Bengbu;32.952;117.328;894000;;
+C;ARG;Mendoza;-32.881;-68.819;893000;;
+C;IND;Hubli;15.362;75.123;890000;Hubballi;Hubballi
+C;CHL;Concepción;-36.830;-73.050;889725;;
+C;NGA;Zaria;11.082;7.708;889000;;
+C;CHN;Anyang;36.082;114.348;887000;;
+C;COL;Cartagena das Índias;10.402;-75.516;887000;Cartagena;Cartagena
+C;IND;Mysore;12.312;76.658;887000;Mysuru;Mysuru
+C;MEX;Mexicali;32.652;-115.482;885000;;
+C;MNG;Ulan Bator;47.919;106.915;885000;Ulaanbaatar;Ulaanbaatar
+C;CHN;Tongliao;43.622;122.268;884000;;
+C;KEN;Mombaça;-4.038;39.688;882000;Mombasa;Mombasa
+C;GBR;Newcastle upon Tyne;54.990;-1.612;882000;Newcastle;Newcastle
+C;IDN;Bandar Lampung;-5.450;105.300;881801;;
+C;USA;Omaha;41.240;-96.010;877110;;
+C;USA;Nashville;36.172;-86.782;877000;;
+C;BRA;Novo Hamburgo;-29.710;-51.140;876990;;
+C;PER;El Callao;-12.070;-77.135;876877;Callao;Callao
+C;ESP;Bilbau;43.250;-2.930;875552;Bilbao;Bilbao
+C;MYS;Johor Bahru;1.482;103.728;875000;;
+C;IND;Raipur;21.237;81.633;875000;;
+C;CHN;Yichang;30.702;111.278;875000;;
+C;IND;Salem;11.672;78.178;873000;;
+C;CHN;Yangjiang;21.850;111.970;872363;;
+C;CHN;Kaifeng;34.794;114.355;872000;;
+C;MAR;Marraquexe;31.632;-8.002;872000;Marrakesh;Marrakesh
+C;USA;Albany;42.654;-73.758;870716;;
+C;IRQ;Baçorá;30.515;47.812;870000;Basra;Basra
+C;CHN;Dandong;40.146;124.392;870000;;
+C;MEX;Aguascalientes;21.881;-102.292;869000;Aguascalientes City;Aguascalientes City
+C;JPN;Okayama;34.672;133.917;866092;;
+C;KOR;Bucheon;37.501;126.781;866000;;
+C;CHN;Xuanzhou;30.954;118.753;866000;Xuancheng;Xuancheng
+C;CHN;Rizhao;35.430;119.450;865000;;
+C;ITA;Palermo;38.127;13.348;863000;;
+C;GBR;Cardiff;51.483;-3.168;861400;;
+C;RWA;Kigali;-1.952;30.059;860000;;
+C;MEX;Tampico;22.300;-97.870;859419;Ciudad Madero Tamaulipas;Ciudad Madero Tamaulipas
+C;CHN;Jiaozuo;35.201;113.260;857000;;
+C;IND;Jalandhar;31.337;75.567;855000;Jullundur;Jullundur
+C;IDN;Padang;-0.958;100.358;855000;;
+C;CHL;Valparaíso;-33.048;-71.617;854000;;
+C;CHN;Zhenjiang;32.176;119.430;854000;;
+C;CHN;Yarkand;38.426;77.250;851374;Shache|Yarkant County;Shache
+C;CHN;Anshun;26.252;105.928;849000;;
+C;CHN;Pingdingshan;33.732;113.298;849000;;
+C;CHN;Zunyi;27.702;106.918;849000;;
+C;FRA;Toulouse;43.622;1.448;847000;;
+C;USA;New Haven;41.330;-72.900;846766;;
+C;BRA;Nova Iguaçu;-22.755;-43.445;844583;;
+C;IND;Bhubaneswar;20.272;85.825;844000;;
+C;RUS;Voronej;51.665;39.187;844000;Voronezh;Voronezh
+C;RUS;Saratov;51.582;46.028;843000;;
+C;BRA;Duque de Caxias;-22.796;-43.306;842890;;
+C;CHN;Yuci;37.682;112.728;840000;;
+C;CHN;Yancheng;33.338;120.168;839000;;
+C;KGZ;Bisqueque;42.875;74.583;837000;Bishkek;Bishkek
+C;NOR;Oslo;59.919;10.748;835000;;
+C;MEX;Cuernavaca;18.921;-99.240;834001;;
+C;CHN;Linfen;36.082;111.518;834000;;
+C;CAF;Bangui;4.367;18.558;831925;;
+C;NGA;Warri;5.520;5.760;830106;;
+C;CHE;Basileia;47.580;7.590;830000;Basel;Basel
+C;ARG;San Miguel de Tucumán;-26.814;-65.219;830000;Tucumán;Tucumán
+C;IRN;Kermanshah;34.382;47.058;828313;;
+C;GRC;Salonica;40.698;22.883;828000;Thessaloniki;Thessaloniki
+C;SLE;Freetown;8.472;-13.236;827000;;
+C;IND;Kota;25.182;75.833;827000;;
+C;PRT;Braga;41.555;-8.421;826833;;
+C;IND;Jhansi;25.453;78.557;826494;;
+C;CHN;Yueyang;29.382;113.098;826000;;
+C;GBR;Nottingham;52.941;-1.166;825600;;
+C;MAR;Agadir;30.440;-9.620;825467;;
+C;USA;Tucson;32.207;-110.892;823000;;
+C;MYS;Butterworth;5.417;100.400;821652;;
+C;IND;Bareli;28.347;79.418;817000;Bareilly;Bareilly
+C;NGA;Jos;9.930;8.890;816824;;
+C;CHN;Xingyi;25.092;104.888;816000;;
+C;PER;Arequipa;-16.418;-71.532;815000;;
+C;PHL;Cidade de Cebu;10.322;123.898;815000;Cebu|Cebu City;Cebu
+C;GBR;Liverpool;53.405;-2.962;811000;;
+C;CHN;Langfang;39.522;116.678;810000;;
+C;BGD;Rajshahi;24.377;88.603;810000;;
+C;CHN;Wuhu;31.352;118.368;810000;;
+C;MEX;Culiacán;24.832;-107.382;809000;;
+C;CHN;Zhaotong;27.322;103.718;809000;Zhaotang;Zhaotang
+C;ESP;Valência;39.487;-0.402;808000;Valencia;Valencia
+C;BRA;Cuiabá;-15.568;-56.087;806000;;
+C;CHN;Lingyuan;41.242;119.399;806000;;
+C;VNM;Qui Nhơn;13.780;109.180;805290;Qui Nhon;Qui Nhon
+C;IND;Aligarh;27.894;78.060;805000;;
+C;IDN;Malang;-7.978;112.608;805000;;
+C;UKR;Lviv;49.835;24.030;803880;;
+C;FRA;Bordéus;44.852;-0.597;803000;Bordeaux;Bordeaux
+C;USA;São Petersburgo;27.771;-82.679;800313;St. Petersburg;St. Petersburg
+C;CHN;Baoji;34.380;107.150;800000;;
+C;IDN;Pekanbaru;0.567;101.423;799000;;
+C;DZA;Orã;35.712;-0.622;798000;Oran;Oran
+C;IND;Bhiwandi;19.352;73.128;795000;;
+C;CHN;Yingkou;40.672;122.278;795000;Yingkow;Yingkow
+C;CHN;Liaoyang;41.282;123.178;794000;;
+C;MEX;Chihuahua;28.647;-106.087;793000;Chihuahua City;Chihuahua City
+C;IND;Jammu;32.714;74.845;791000;;
+C;MYS;Malaca;2.206;102.246;788706;Malacca|Melaka City;Malacca
+C;USA;Oklahoma City;35.472;-97.521;788000;;
+C;UKR;Zaporizhzhya;47.859;35.175;788000;Zaporizhzhia;Zaporizhzhia
+C;IND;Moradabad;28.844;78.755;787000;Muradabad;Muradabad
+C;USA;Honolulu;21.303;-157.858;786000;;
+C;USA;Nova Orleães;29.969;-90.088;785000;New Orleans;New Orleans
+C;TUR;Antália;36.892;30.698;783000;Antalya;Antalya
+C;YEM;Al Hudaydah;14.800;42.951;780000;;
+C;PAK;Islamabad;33.689;73.081;780000;;
+C;BRA;Campo Grande;-20.448;-54.619;778000;;
+C;CHN;Shaoxing;30.002;120.568;777000;;
+C;CHN;Yichun (Heilongjiang);47.702;128.898;777000;;
+C;IND;Mangalore;12.900;74.850;776632;Mangaluru;Mangaluru
+C;DEU;Wuppertal;51.250;7.170;776525;;
+C;KOR;Cheongju;36.644;127.501;775096;;
+C;PHL;Cidade de Zamboanga;6.922;122.078;773000;Zamboanga|Zamboanga City;Zamboanga
+C;USA;Dayton;39.752;-84.202;773000;;
+C;PRK;Hamhung;39.912;127.543;773000;;
+C;CHN;Fuyang;30.055;119.950;771000;;
+C;NGA;Ilorin;8.492;4.548;771000;;
+C;DEU;Saarbrücken;49.250;6.970;770001;;
+C;CHN;Fuxin;42.012;121.658;770000;;
+C;CHN;Shiyan;32.570;110.780;770000;;
+C;PAK;Quetta;30.222;67.023;768000;;
+C;PER;Trujillo;-8.120;-79.020;765171;;
+C;COD;Kananga;-5.888;22.398;765000;;
+C;TUR;Trebizonda;40.980;39.720;764714;Trabzon;Trabzon
+C;BEN;Cotonou;6.363;2.404;762000;;
+C;CHN;Jincheng;35.500;112.830;760000;;
+C;POL;Łódź;51.768;19.458;758000;;
+C;POL;Cracóvia;50.062;19.958;756000;Kraków;Kraków
+C;USA;Rochester;43.172;-77.622;755000;;
+C;MEX;Saltillo;25.422;-101.007;754000;;
+C;LAO;Vienciana;17.967;102.600;754000;Vientiane;Vientiane
+C;BRA;São José dos Campos;-23.200;-45.880;753769;;
+C;USA;El Paso;31.782;-106.512;753000;;
+C;YEM;Ta'izz;13.606;44.037;751000;Taizz;Taizz
+C;ZAF;Pietermaritzburg;-29.610;30.390;750845;;
+C;MAR;Tânger;35.776;-5.806;750060;Tangier;Tangier
+C;TWN;Changhua;24.073;120.513;750000;;
+C;UZB;Fergana;40.390;71.780;750000;Fargona;Fargona
+C;TWN;Hsinchu;24.817;120.977;750000;;
+C;IND;Kolhapur;16.700;74.220;750000;;
+C;UZB;Namangan;41.000;71.670;750000;;
+C;BEL;Liège;50.630;5.580;749110;;
+C;USA;Stamford;41.053;-73.539;746920;;
+C;VEN;Ciudad Guayana;8.370;-62.620;746535;;
+C;CHN;Hegang;47.347;130.297;743307;;
+C;LVA;Riga;56.950;24.100;742572;;
+C;MRT;Nouakchott;18.086;-15.975;742144;;
+C;PHL;Naga;13.619;123.181;741635;;
+C;POL;Gdańsk;54.360;18.640;740000;;
+C;KOR;Ansan;37.348;126.860;739493;;
+C;DEU;Nuremberg;49.450;11.080;737304;Nuremberga|Nürnberg;
+C;NGA;Oyo;7.850;3.930;736072;;
+C;USA;Saint Paul;44.944;-93.085;734854;St. Paul;St. Paul
+C;OMN;Mascate;23.585;58.378;734697;Muscat;Muscat
+C;IND;Amravati;20.926;77.782;734451;;
+C;IDN;Dempassar;-8.650;115.220;732344;Denpasar;Denpasar
+C;NGA;Sokoto;13.060;5.240;732178;;
+C;CHN;Beihai;21.480;109.100;728978;;
+C;TKM;Asgabate;37.950;58.383;727700;Ashgabat;Ashgabat
+C;DEU;Bremen;53.080;8.800;724909;;
+C;USA;Arlington;32.685;-97.020;724777;;
+C;USA;Lowell;42.634;-71.317;723629;;
+C;IRQ;As-Sulaymaniyah;35.561;45.431;723170;As Sulaymaniyah|Sulaymaniyah;As Sulaymaniyah
+C;HRV;Zagreb;45.800;16.000;722526;;
+C;DEU;Hanover;52.367;9.717;722490;;
+C;COL;Cúcuta;7.920;-72.520;722146;;
+C;CAN;Hamilton;43.250;-79.830;721053;;
+C;TZA;Moshi;-3.340;37.340;721018;;
+C;CHN;Shaoguan;24.800;113.580;720266;;
+C;USA;Tacoma;47.241;-122.447;719868;;
+C;JPN;Kumamoto;32.801;130.701;718232;;
+C;CHN;Lianyungang;34.587;119.226;715600;;
+C;MEX;Acapulco;16.850;-99.916;715584;Acapulco de Juárez;Acapulco de Juárez
+C;AFG;Kandahar;31.610;65.695;715542;;
+C;IND;Dehradun;30.320;78.050;714223;Dehra Dun;Dehra Dun
+C;KOR;Jeonju;35.831;127.140;711424;;
+C;UZB;Samarcanda;39.670;66.945;708000;Samarkand;Samarkand
+C;CHN;Qingyuan;23.700;113.030;706717;;
+C;CHN;Changzhi;36.184;113.105;706000;;
+C;USA;Akron;41.070;-81.520;703200;;
+C;RUS;Togliatti;53.508;49.420;702879;Tolyatti;Tolyatti
+C;BRA;Jaboatão dos Guararapes;-8.110;-35.020;702621;Jaboatao;Jaboatao
+C;JPN;Shizuoka;34.986;138.385;701561;;
+C;ZWE;Bulawayo;-20.170;28.580;699385;;
+C;COL;Soledad;10.920;-74.770;698852;;
+C;MAR;Meknès;33.900;-5.560;697628;Meknes;Meknes
+C;BIH;Sarajevo;43.850;18.383;696731;;
+C;CHN;Aksu;41.150;80.250;695000;;
+C;ARG;La Plata;-34.923;-57.954;694253;;
+C;IND;Malegaon;20.560;74.525;690844;;
+C;NGA;Enugu;6.450;7.500;688862;;
+C;MDA;Chișinău;47.005;28.858;688134;;
+C;CHN;Huangshi;30.220;115.100;688090;;
+C;BRA;Aracaju;-10.900;-37.120;685356;;
+C;USA;Stockton;37.958;-121.290;685306;;
+C;DEU;Bona;50.720;7.080;680543;Bonn;Bonn
+C;HND;San Pedro Sula;15.500;-88.030;680091;;
+C;IND;Nellore;14.440;79.990;678004;;
+C;ITA;Catânia;37.500;15.080;674542;Catania;Catania
+C;IND;Gorakhpur;26.750;83.380;674246;;
+C;MYS;Ipoh;4.600;101.065;673318;;
+C;PRK;Chongjin;41.785;129.790;672614;;
+C;JPN;Utsunomiya;36.550;139.870;667752;;
+C;CHN;Puyang;35.700;114.980;666322;;
+C;IRQ;An-Najaf;32.000;44.335;665552;Najaf;Najaf
+C;BRA;São José dos Pinhais;-25.570;-49.180;665063;;
+C;USA;Syracuse;43.050;-76.150;662577;;
+C;BRA;Santo André;-23.653;-46.528;662373;;
+C;POL;Bytom;50.350;18.910;662247;;
+C;COG;Pointe-Noire;-4.770;11.880;659084;;
+C;SAU;Ta’if;21.262;40.382;657282;At Taif|Ta'if;At Taif
+C;EGY;Ismaília;30.590;32.260;656135;Ismaïlia|Ismailia;
+C;USA;Knoxville;35.970;-83.920;655400;;
+C;IND;Shivamogga;13.930;75.560;654055;;
+C;VNM;Bien Hoa;10.970;106.830;652646;Biên Hòa;
+C;CHN;Zhanyi;25.600;103.817;652604;;
+C;UKR;Kryvyi Rih;47.928;33.345;652380;Kryvyy Rih;Kryvyy Rih
+C;CHN;Turpan;42.935;89.165;651853;;
+C;UZB;Andijon;40.790;72.340;650000;Andijan;Andijan
+C;JOR;Irbid;32.550;35.850;650000;;
+C;IND;Tiruppur;11.080;77.330;650000;Tirupur;Tirupur
+C;RUS;Krasnodar;45.020;39.000;649851;;
+C;ESP;Saragoça;41.650;-0.890;649404;Zaragoza;Zaragoza
+C;ITA;Génova;44.410;8.930;647497;Genoa;Genoa
+C;MWI;Lilongwe;-13.983;33.783;646750;;
+C;TUR;Diyarbakır;37.920;40.230;644763;;
+C;MEX;Morelia;19.733;-101.189;644306;;
+C;RUS;Ulianovsk;54.330;48.410;640680;Ulyanovsk;Ulyanovsk
+C;CHN;Shihezi;44.300;86.030;640000;;
+C;NLD;Utrecht;52.100;5.120;640000;;
+C;COD;Kikwit;-5.030;18.850;637736;;
+C;SAU;Al Hufuf;25.349;49.586;637389;Hofuf;Hofuf
+C;IDN;Yogyakarta;-7.780;110.375;636660;Yogyakarta City;Yogyakarta City
+C;POL;Wrocław;51.110;17.030;634893;;
+C;CAN;Winnipeg;49.883;-97.166;632063;;
+C;RUS;Ijevsk;56.850;53.230;631038;Izhevsk;Izhevsk
+C;USA;Pasadena;29.661;-95.148;628492;;
+C;CHN;Zhuozhou;39.540;115.790;628000;;
+C;USA;San Mateo;37.541;-122.303;626406;;
+C;IND;Rourkela;22.230;84.830;625831;Raurkela;Raurkela
+C;CAN;Quebec;46.840;-71.246;624177;Québec|Quebec City;
+C;POL;Poznań;52.406;16.900;623997;;
+C;EGY;Porto Said;31.260;32.290;623864;Bur Said|Port Said;Bur Said
+C;IND;Nanded;19.197;77.308;623708;;
+C;PAK;Bannu;32.989;70.599;622419;;
+C;ERI;Asmara;15.333;38.933;620802;;
+C;GBR;Southend-on-Sea;51.550;0.720;618386;;
+C;DEU;Dresden;51.050;13.750;617515;;
+C;DEU;Wiesbaden;50.080;8.250;617126;;
+C;TUR;Mersin;36.800;34.620;616990;Icel;Icel
+C;USA;Fresno;36.748;-119.773;616353;;
+C;CHN;Changping;40.225;116.194;614821;;
+C;CHN;Korla;41.730;86.150;613000;;
+C;IDN;Palu;-0.907;119.833;612445;;
+C;CHN;Taizhou;32.490;119.900;612356;;
+C;CHN;Xingtai;37.050;114.500;611739;Xiangtai;Xiangtai
+C;USA;Oceanside;33.191;-117.346;609854;;
+C;TUR;Samsun;41.280;36.344;609339;;
+C;EGY;Luxor;25.700;32.650;609248;;
+C;IND;Belgaum;15.865;74.505;608756;Belagavi;Belagavi
+C;IDN;Pontianak;-0.030;109.320;607311;;
+C;RUS;Iaroslavl;57.620;39.870;606730;Yaroslavl;Yaroslavl
+C;DZA;Constantina;36.360;6.600;605179;Constantine;Constantine
+C;IDN;Banjarmasin;-3.330;114.580;603576;Bandjarmasin;Bandjarmasin
+C;ARE;Abu Dhabi;24.467;54.367;603492;;
+C;IRQ;Kirkuk;35.472;44.392;601433;;
+C;IND;Sangli;16.860;74.575;601214;;
+C;VEN;Barcelona;10.130;-64.720;600954;;
+C;EGY;Almançora;31.050;31.380;600000;El Mansura|sharkia;El Mansura
+C;BRA;Canoas;-29.920;-51.180;600000;;
+C;EGY;Sohag;26.550;31.700;600000;;
+C;RUS;Barnaul;53.355;83.745;599579;;
+C;IRN;Zahedan;29.500;60.830;598887;;
+C;AFG;Jalalabad;34.442;70.436;597971;;
+C;PER;Chiclayo;-6.763;-79.837;596792;;
+C;MEX;Hermosillo;29.099;-110.954;595811;;
+C;MUS;Port Louis;-20.167;57.500;595491;;
+C;IND;Chandrapur;19.970;79.300;595118;;
+C;SAU;Al-Hillah;23.489;46.756;594605;Al Hillah;Al Hillah
+C;IRQ;Al-Hillah;32.472;44.422;594605;Al Hillah|Hillah;Al Hillah
+C;IRN;Resht;37.300;49.630;594590;Rasht;Rasht
+C;JPN;Nagano;36.650;138.170;594311;;
+C;VNM;Vinh;18.700;105.680;593645;;
+C;NGA;Abeokuta;7.160;3.350;593100;;
+C;TUR;Kayseri;38.735;35.490;592840;;
+C;IDN;Samarinda;-0.500;117.150;592228;;
+C;USA;Gary;41.580;-87.330;591180;;
+C;IND;Ajmer;26.450;74.640;589985;;
+C;USA;Sarasota;27.336;-82.531;589959;;
+C;DEU;Dortmund;51.530;7.450;588462;;
+C;USA;Aurora (Colorado);39.696;-104.808;587540;;
+C;RUS;Vladivostok;43.130;131.910;587022;;
+C;RUS;Irkutsk;52.285;104.284;586695;;
+C;USA;Covington;39.084;-84.509;585489;;
+C;MWI;Blantyre;-15.790;34.990;584877;;
+C;CHN;Anqing;30.500;117.050;580497;;
+C;IND;Cuttack;20.470;85.890;580000;Pochinki;Pochinki
+C;CHN;Kumul;42.827;93.515;580000;Hami|Yizhou;Hami
+C;JPN;Hachioji;35.658;139.326;579399;Hachiōji;
+C;RUS;Khabarovsk;48.455;135.120;579000;;
+C;MEX;Veracruz;19.177;-96.160;578963;;
+C;COD;Kisangani;0.520;25.220;578470;;
+C;USA;Joliet;41.530;-88.107;578460;;
+C;GAB;Libreville;0.385;9.458;578156;;
+C;IRN;Kerman;30.300;57.080;577514;;
+C;IRN;Urmia;37.530;45.000;577307;;
+C;IND;Bikaner;28.015;73.332;576015;;
+C;GTM;Quetzaltenango;14.830;-91.520;575263;;
+C;MYS;Kuching;1.530;110.330;570407;;
+C;CHN;Shuozhou;39.300;112.420;570000;;
+C;JPN;Niigata;37.920;139.040;569797;;
+C;COL;Pereira;4.810;-75.680;568750;;
+C;MAC;Macau;22.189;113.544;568700;;
+C;CIV;Bouaké;7.690;-5.030;567481;;
+C;IDN;Binjai;3.620;98.500;564979;;
+C;BHR;Manama;26.236;50.583;563920;;
+C;BRA;Uberlândia;-18.900;-48.280;563536;;
+C;BRA;Sorocaba;-23.490;-47.470;563281;;
+C;CHN;Tongling;30.950;117.780;562832;;
+C;CHN;Weihai;37.500;122.100;560255;;
+C;ARG;Mar del Plata;-38.000;-57.580;555897;;
+C;CUB;Santiago de Cuba;20.025;-75.821;555865;;
+C;CHN;Siping;43.170;124.330;555609;;
+C;JPN;Kagoshima;31.586;130.561;555352;;
+C;IDN;Surakarta;-7.565;110.825;555308;;
+C;RUS;Mahackala;42.980;47.500;554981;Makhachkala;Makhachkala
+C;IND;Bhavnagar;21.778;72.130;554978;;
+C;NGA;Uyo;5.036;7.916;554906;;
+C;GBR;Bristol;51.450;-2.583;553528;;
+C;PAK;Bahawalpur;29.390;71.675;552607;;
+C;MAR;Kenitra;34.270;-6.580;551786;;
+C;BRA;Ribeirão Preto;-21.170;-47.830;551267;;
+C;JPN;Kanazawa;36.560;136.640;551249;;
+C;RUS;Oremburgo;51.780;55.110;550204;Orenburg;Orenburg
+C;ESP;Málaga;36.720;-4.420;550058;;
+C;SAU;Tabuk;28.384;36.555;547957;;
+C;VEN;Puerto la Cruz;10.170;-64.680;546616;;
+C;CHN;Jiujiang;29.730;115.980;545616;;
+C;IND;Hisar;29.170;75.725;544829;;
+C;MOZ;Matola;-25.970;32.460;543907;;
+C;IND;Bilaspur;22.090;82.160;543454;;
+C;PAK;Sargodha;32.085;72.675;542603;;
+C;DEU;Leipzig;51.335;12.410;542529;;
+C;CHN;Kuldja;43.900;81.350;542507;Yining|Yining City;Yining
+C;LTU;Vilnius;54.683;25.317;542366;;
+C;IND;Tirunelveli;8.730;77.690;542200;;
+C;MEX;Cancún;21.170;-86.830;542043;Cancun;Cancun
+C;AUS;Newcastle;-32.930;151.770;540796;;
+C;CHN;Yangzhou;32.400;119.430;539715;;
+C;RUS;Novokuznetsk;53.750;87.115;539616;;
+C;SYR;Lataquia;35.540;35.780;539147;Latakia;Latakia
+C;MEX;Heroica Matamoros;25.880;-97.500;538785;Matamoros;Matamoros
+C;SWE;Gotemburgo;57.709;11.979;537797;Göteborg|Gothenburg;Göteborg
+C;JPN;Ōtsu;35.006;135.867;536976;;
+C;USA;Grand Rapids;42.964;-85.670;535829;;
+C;RUS;Tomsk;56.495;84.975;535479;;
+C;CHN;Linxia;35.600;103.200;534555;Linxia City;Linxia City
+C;JPN;Matsuyama;33.846;132.766;533541;;
+C;FRA;Ruão;49.430;1.080;532559;Rouen;Rouen
+C;CHN;Jiangmen;22.580;113.080;532419;;
+C;MEX;Oaxaca de Juárez;17.083;-96.670;530728;Oaxaca;Oaxaca
+C;MOZ;Beira;-19.820;34.870;530604;;
+C;IND;Guntur;16.330;80.450;530577;;
+C;LBN;Trípoli;34.438;35.832;530000;Ṭarābulus|Tripoli;Ṭarābulus
+C;USA;Harrisburg;40.274;-76.885;528892;;
+C;IRN;Hamadã;34.796;48.515;528256;Hamadan;Hamadan
+C;CHN;Cangzhou;38.320;116.870;527681;;
+C;MYS;Kota Kinabalu;5.980;116.110;527671;;
+C;AUS;Gold Coast;-28.082;153.448;527660;;
+C;USA;Vancouver;45.630;-122.640;525802;;
+C;CHN;Ji'an;27.130;115.000;520248;Jian;Jian
+C;BRA;Londrina;-23.300;-51.180;520238;;
+C;RUS;Riazan;54.620;39.720;520173;Ryazan;Ryazan
+C;CHN;Jingzhou;30.320;112.230;520000;;
+C;COL;Bello;6.330;-75.570;519670;;
+C;RUS;Tiumen;57.140;65.530;519119;Tyumen;Tyumen
+C;RUS;Lipetsk;52.620;39.640;515655;;
+C;IND;Shiliguri;26.720;88.455;515574;Siliguri;Siliguri
+C;TUR;Eskişehir;39.795;30.530;514869;;
+C;IDN;Banda Achém;5.550;95.320;513698;Banda Aceh;Banda Aceh
+C;IND;Ujjain;23.190;75.790;513350;;
+C;ARG;Salta;-24.783;-65.417;512686;;
+C;RUS;Penza;53.180;45.000;512602;;
+C;DZA;Blida;36.420;2.830;511348;;
+C;UKR;Mykolaiv;46.968;31.984;510840;Mykolayiv;Mykolayiv
+C;IRQ;Karbala;32.615;44.024;510692;;
+C;EGY;Suez;30.005;32.550;508335;;
+C;POL;Gliwice;50.330;18.670;507670;;
+C;IDN;Bukittinggi;-0.303;100.361;506964;;
+C;CHN;Kashgar;39.476;75.970;506640;Kashgar City;Kashgar City
+C;CHN;Liaoyuan;42.900;125.130;506548;;
+C;PSX;Gaza;31.530;34.445;505700;Gaza City;Gaza City
+C;MYS;Kota Bharu;6.120;102.230;505583;Kota Baharu;Kota Baharu
+C;BRA;Jundiaí;-23.200;-46.880;505548;;
+C;GBR;Edimburgo;55.948;-3.219;504966;Edinburgh;Edinburgh
+C;MEX;Tlaxcala;19.320;-98.230;503878;;
+C;IRN;Arak;34.080;49.700;503647;;
+C;IND;Davangere;14.470;75.920;503564;;
+C;CHL;Viña del Mar;-33.025;-71.557;503534;;
+C;TWN;Pingtung;22.682;120.482;503530;Pingtung City;Pingtung City
+C;DZA;Annaba;36.920;7.760;503524;;
+C;IND;Akola;20.710;77.010;503502;;
+C;GBR;Brighton;50.830;-0.170;503008;;
+C;RUS;Astracã;46.349;48.055;502533;Astrakhan;Astrakhan
+C;GBR;Bradford;53.792;-1.754;501700;;
+C;USA;Kansas City (Kansas);39.114;-94.630;501577;;
+C;ITA;Bari;41.114;16.873;500577;;
+C;NGA;Awka;6.210;7.070;500000;;
+C;TWN;Chiayi;23.475;120.435;500000;Chiayi City;Chiayi City
+C;EGY;Damanhur;31.050;30.470;500000;Damanhûr;
+C;USA;Glendale;33.535;-112.174;500000;;
+C;TWN;Keelung;25.133;121.733;500000;;
+C;MEX;Mazatán;29.017;-110.133;500000;Mazatlán;Mazatlán
+C;EGY;Minya;28.090;30.750;500000;El Minya;El Minya
+C;IDN;Pasuruan;-7.630;112.900;500000;;
+C;PRY;San Lorenzo;-25.340;-57.520;500000;;
+C;CHN;Shuangyashan;46.670;131.350;500000;;
+C;TWN;Taoyuan;24.989;121.311;500000;;
+C;VNM;Thái Nguyên;21.600;105.830;500000;;
+C;JPN;Tsu;34.717;136.517;500000;;
+C;IDN;Mataram;-8.580;116.135;499409;;
+C;BRA;Macapá;0.033;-51.050;499166;;
+C;MEX;Reynosa;26.080;-98.300;498654;;
+C;UZB;Shahrisabz;39.062;66.831;498545;;
+C;USA;Allentown;40.600;-75.500;496442;;
+C;USA;Berkeley;37.874;-122.271;496356;;
+C;SYR;Douma;33.583;36.400;496145;;
+C;CHN;Songyuan;45.180;124.820;495900;;
+C;MKD;Skopje;42.000;21.433;494087;;
+C;TZA;Mwanza;-2.520;32.930;493944;;
+C;USA;Colorado Springs;38.863;-104.792;493654;;
+C;CHN;Wuwei;37.928;102.641;493092;;
+C;SDN;Porto Sudão;19.616;37.216;489725;Port Sudan;Port Sudan
+C;ARG;Santa Fé;-31.624;-60.690;489505;Santa Fe;Santa Fe
+C;RUS;Tula;54.200;37.630;489486;;
+C;EGY;Beni Suef;29.080;31.090;489450;;
+C;CHN;Yanji;42.882;129.513;488740;;
+C;ITA;Bolonha;44.500;11.340;488172;Bologna;Bologna
+C;USA;Everett;47.960;-122.200;486903;;
+C;IND;Saharanpur;29.970;77.550;484873;;
+C;IND;Gulbarga;17.350;76.820;483615;Kalaburagi;Kalaburagi
+C;IND;Bhatpara;22.853;88.414;483129;;
+C;NGA;Ifé;7.480;4.560;482365;Ife;Ife
+C;BRA;Feira de Santana;-12.250;-38.970;481911;;
+C;MYS;Shah Alam;3.067;101.550;481654;;
+C;UKR;Mariupol;47.096;37.556;481626;;
+C;MEX;Tuxtla Gutiérrez;16.750;-93.150;481128;;
+C;AFG;Herat;34.330;62.170;481009;;
+C;BLR;Gomel;52.430;31.000;480951;Homyel;Homyel
+C;CHN;Zhaoqing;23.050;112.450;480000;;
+C;BRA;Americana;-22.750;-47.330;479472;;
+C;IND;Dhule;20.900;74.770;479073;;
+C;CZE;Ostrava;49.830;18.250;478963;;
+C;IRN;Yazd;31.920;54.370;477905;;
+C;SOL;Hargeisa;9.560;44.065;477876;;
+C;PAK;Sialkot;32.520;74.560;477396;Sialkote;Sialkote
+C;RUS;Kemerovo;55.340;86.090;477090;;
+C;ETH;Nazret;8.550;39.270;476892;Adama;Adama
+C;CHN;Jiaojiang;28.680;121.450;471500;Jiaojing;Jiaojing
+C;CHN;Kuqa;41.728;82.936;470600;Kuqa County;Kuqa County
+C;CHN;Chaoyang;41.550;120.420;470296;;
+C;BRA;Juiz de Fora;-21.770;-43.375;470193;;
+C;USA;Toledo;41.640;-83.553;469924;;
+C;IND;Udaipur;24.600;73.730;469737;;
+C;TUR;İzmit;40.776;29.931;466504;;
+C;GRC;Pireu;37.950;23.700;466065;Piraeus;Piraeus
+C;KAZ;Shymkent;42.320;69.595;465392;;
+C;KOS;Pristina;42.667;21.166;465186;;
+C;PHL;Iligan;8.171;124.215;464599;;
+C;IRN;Qazvin;36.270;50.000;464551;;
+C;ZAF;Bloemfontein;-29.120;26.230;463064;;
+C;NGA;Calabar;4.960;8.330;461796;;
+C;TUR;Malatya;38.370;38.300;461574;;
+C;CHN;Panzhihua;26.550;101.730;461513;;
+C;IRN;Bandar Abbas;27.204;56.272;461499;Bandar-e-Abbas;Bandar-e-Abbas
+C;RUS;Naberejnye Chelny;55.732;52.392;461086;Naberezhnyye Chelny|Naberezhnye Chelny;Naberezhnyye Chelny
+C;SYR;Hama;35.150;36.730;460602;Hamah;Hamah
+C;AUS;Cranbourne;-38.100;145.283;460491;;
+C;PER;Iquitos;-3.750;-73.250;458729;;
+C;AFG;Mazar-e Sharif;36.700;67.100;458151;Mazar-i-Sharif;Mazar-i-Sharif
+C;GBR;Leicester;52.630;-1.133;457983;;
+C;RUS;Kirov;58.590;49.670;457437;;
+C;CHN;Jingdezhen;29.270;117.180;457298;;
+C;MEX;Victoria de Durango;24.031;-104.670;457140;Durango;Durango
+C;IDN;Jambi;-1.590;103.610;457090;;
+C;BRA;Volta Redonda;-22.520;-44.095;456362;;
+C;CHN;Hengshui;37.720;115.700;456356;;
+C;TUN;Sfax;34.750;10.720;453050;;
+C;GBR;Sunderland;54.903;-1.380;452934;;
+C;MEX;Xalapa;19.530;-96.920;452186;;
+C;UKR;Lugansk;48.570;39.334;452000;Luhansk;Luhansk
+C;IDN;Manado;1.480;124.850;451893;;
+C;KAZ;Qaraghandy;49.885;73.115;451800;Karaganda;Karaganda
+C;IRQ;Nassíria;31.043;46.268;451547;An Nasiriyah|Nasiriya;An Nasiriyah
+C;CAN;Oshawa;43.880;-78.850;450963;;
+C;CHN;Qitaihe;45.768;131.009;450617;;
+C;GBR;Belfast;54.594;-5.928;450406;;
+C;TUR;Şanlıurfa;37.170;38.795;449549;;
+C;CHN;Chengde;40.960;117.930;449325;;
+C;CHN;Xuchang;34.020;113.820;449258;;
+C;DZA;Chlef;36.170;1.320;449167;;
+C;JPN;Oita;33.243;131.598;448907;Ōita;
+C;PHL;Baguio;16.430;120.570;447824;;
+C;ARG;San Juan;-31.550;-68.520;447048;;
+C;RUS;Cheboksary;56.130;47.250;446781;;
+C;NGA;Ado Ekiti;7.630;5.220;446749;;
+C;IDN;Balikpapan;-1.250;116.830;445905;;
+C;IND;Bellary;15.150;76.915;445388;Ballari;Ballari
+C;CMR;Bamenda;5.960;10.150;445299;;
+C;BEL;Gante;51.030;3.700;444336;Gent|Ghent;Gent
+C;JPN;Tokushima;34.067;134.553;443760;;
+C;USA;Bakersfield;35.370;-119.020;443129;;
+C;CHN;Wuzhou;23.480;111.320;442315;;
+C;GBR;Portsmouth;50.800;-1.080;442252;;
+C;VEN;Cabimas;10.430;-71.450;441094;;
+C;BRA;Foz do Iguaçu;-25.523;-54.530;440455;;
+C;JPN;Wakayama;34.223;135.168;440006;;
+C;FRA;Estrasburgo;48.580;7.750;439972;Strasbourg;Strasbourg
+C;MMR;Moulmein;16.500;97.670;438861;Mawlamyine;Mawlamyine
+C;VEN;San Cristóbal;7.770;-72.250;438798;;
+C;FRA;Nantes;47.210;-1.590;438537;;
+C;TJK;Khujand;40.290;69.620;437684;;
+C;CHN;Guangyuan;32.430;105.870;437435;;
+C;IRN;Khomeini-Shahr;32.700;51.470;437138;Khomeini Shahr|Khomeyni Shahr;Khomeini Shahr
+C;CMR;Garoua;9.300;13.390;436899;;
+C;COD;Bukavu;-2.510;28.840;436779;;
+C;IND;Thoothukudi;8.798;78.132;436094;Tuticorin;Tuticorin
+C;JPN;Nagasaki;32.765;129.885;435455;;
+C;KOR;Pohang;36.021;129.372;435266;;
+C;RUS;Caliningrado;54.700;20.497;434954;Kaliningrad;Kaliningrad
+C;USA;Laredo;27.506;-99.507;434768;;
+C;COD;Likasi;-10.970;26.780;434408;;
+C;JAM;Spanish Town;17.983;-76.950;432704;;
+C;ARG;San Luis;-33.300;-66.350;432310;;
+C;NGA;Katsina;12.990;7.600;432149;;
+C;ZAF;Welkom;-27.970;26.730;431944;;
+C;COL;Santa Marta;11.247;-74.202;431781;;
+C;MEX;Villahermosa;18.000;-92.900;428564;;
+C;RUS;Briansk;53.260;34.430;427236;Bryansk;Bryansk
+C;GBR;Bournemouth;50.730;-1.900;426945;;
+C;IDN;Bengkulu;-3.800;102.270;426673;;
+C;DEU;Heidelberg;49.420;8.700;426590;;
+C;IND;Kurnool;15.830;78.030;424920;;
+C;PHL;Cidade de Batangas;13.782;121.022;424508;Batangas|Batangas City;Batangas
+C;SVK;Bratislava;48.150;17.117;423737;;
+C;IND;Gaya;24.800;85.000;423692;;
+C;DZA;Arak;25.280;3.750;423251;;
+C;USA;Baton Rouge;30.458;-91.140;422072;;
+C;USA;Springfield;42.120;-72.580;421780;;
+C;COL;Ibagué;4.439;-75.232;421685;;
+C;RUS;Ivanovo;57.010;41.010;420839;;
+C;TUR;Erzurum;39.920;41.290;420691;;
+C;NGA;Akure;7.250;5.200;420594;;
+C;EGY;Assiut;27.190;31.180;420585;Asyut;Asyut
+C;COD;Kolwezi;-10.717;25.472;418000;;
+C;PAK;Sukkur;27.714;68.849;417767;;
+C;CHN;Luohe;33.570;114.030;417356;;
+C;BRA;Campina Grande;-7.230;-35.880;417261;;
+C;CAN;Kitchener;43.450;-80.500;417001;;
+C;GBR;Middlesbrough;54.580;-1.230;416042;;
+C;CHN;Meizhou;24.300;116.120;414930;;
+C;IRN;Ardabil;38.250;48.300;414603;;
+C;RUS;Magnitogorsk;53.423;58.980;413351;;
+C;JPN;Gifu;35.423;136.763;412895;;
+C;PER;Huancayo;-12.080;-75.200;412733;;
+C;USA;Charleston;32.792;-79.992;411940;;
+C;VNM;Nha Trang;12.250;109.170;411556;;
+C;VEN;Maturín;9.750;-63.170;410972;;
+C;CHN;Xuanhua;40.594;115.024;409745;;
+C;RUS;Kursk;51.740;36.190;409431;;
+C;MAR;Oujda;34.690;-1.910;409391;Taza;Taza
+C;FRA;Metz;49.120;6.180;409186;;
+C;CHN;Hotan;37.100;79.927;408894;;
+C;ARE;Al Ain;24.230;55.740;408733;Al Ayn;Al Ayn
+C;KOR;Jeju;33.510;126.522;408364;;
+C;NGA;Osogbo;7.770;4.560;408245;Oshogbo;Oshogbo
+C;BRA;Ipatinga;-19.480;-42.520;407894;;
+C;POL;Estetino;53.420;14.530;407811;Szczecin;Szczecin
+C;USA;Miami Beach;25.810;-80.132;407750;;
+C;ESP;Múrcia;37.980;-1.130;406807;Murcia;Murcia
+C;ZMB;Kitwe;-12.810;28.220;404901;;
+C;EGY;Tanta;30.790;31.000;404901;;
+C;TZA;Zanzibar;-6.160;39.200;403658;Zanzibar City;Zanzibar City
+C;BRA;Taubaté;-23.020;-45.560;403560;;
+C;GNB;Bissau;11.865;-15.598;403339;;
+C;PHL;Pasay;14.550;121.000;403064;Pasay City;Pasay City
+C;UGA;Mbale;1.090;34.170;402368;;
+C;USA;Wichita;37.676;-97.328;401843;;
+C;SDN;Kassala;15.460;36.390;401477;;
+C;PRK;Sunchon;39.424;125.939;400629;;
+C;RUS;Tver;56.860;35.890;400212;;
+C;IND;Sikar;27.610;75.140;400000;;
+C;RUS;Surgut;61.260;73.425;400000;;
+C;IND;Tumkur;13.330;77.100;399606;Tumakuru;Tumakuru
+C;MEX;Gómez Palacio;25.570;-103.500;399328;;
+C;SAU;Buraydah;26.366;43.963;398581;Buraidah;Buraidah
+C;UKR;Khmelnytskyi;49.425;27.002;398346;Khmelnytskyy;Khmelnytskyy
+C;USA;Columbia;38.952;-92.334;398093;;
+C;USA;Colúmbia;33.997;-81.031;398093;Columbia;Columbia
+C;NLD;Eindhoven;51.430;5.500;398053;;
+C;THA;Chiang Mai;18.800;98.980;397211;;
+C;PER;Piura;-5.210;-80.630;396932;;
+C;UKR;Gorlovka;48.300;38.055;396885;Horlivka;Horlivka
+C;ZMB;Ndola;-13.000;28.650;396339;;
+C;CHN;Yuxi;24.380;102.570;396325;;
+C;KEN;Kisumu;-0.090;34.750;395615;;
+C;USA;Metairie;29.984;-90.153;394206;;
+C;IND;Coulão;8.900;76.570;394163;Kollam;Kollam
+C;EST;Tallinn;59.434;24.728;394024;;
+C;NZL;Wellington;-41.292;174.777;393400;;
+C;SDN;Al-Ubayyid;13.183;30.217;393311;;
+C;SDN;Niala;12.060;24.890;392373;Nyala;Nyala
+C;MYS;Sandakan;5.843;118.108;392288;;
+C;IND;Ahmadnagar;19.082;74.746;391760;Ahmednagar;Ahmednagar
+C;KGZ;Osh;40.540;72.790;391277;;
+C;GBR;Stoke-on-Trent;53.000;-2.180;390801;Stoke;Stoke
+C;USA;Palm Springs;33.777;-116.533;390115;;
+C;IND;Bhilwara;25.350;74.635;389911;;
+C;USA;Elgin;42.039;-88.290;389514;;
+C;BGD;Cumilla;23.470;91.170;389411;Comilla;Comilla
+C;THA;Samut Prakan;13.607;100.611;388920;;
+C;USA;Greensboro;36.070;-79.800;388887;;
+C;FRA;Grenoble;45.180;5.720;388574;;
+C;MOZ;Nampula;-15.136;39.293;388526;;
+C;IND;Nizamabad;18.670;78.100;388505;;
+C;ESP;Granada;37.165;-3.585;388290;;
+C;CZE;Brno;49.200;16.610;388277;;
+C;GBR;Coventry;52.401;-1.503;388271;;
+C;CRI;Alajuela;10.020;-84.230;387743;;
+C;PHL;Cidade de Iloilo;10.705;122.545;387681;Iloilo|Iloilo City;Iloilo
+C;BRA;Campos dos Goytacazes;-21.750;-41.320;387417;Campos;Campos
+C;ARG;Resistência;-27.460;-58.990;387158;Resistencia;Resistencia
+C;CHN;Baicheng;45.620;122.820;386861;;
+C;UZB;Qarshi;38.870;65.800;386361;;
+C;LBY;Misratah;32.380;15.100;386120;Misrata;Misrata
+C;SAU;Ha'il;27.524;41.700;385257;Hail|Saudi Arabia;Hail
+C;DZA;Bugia;36.760;5.070;384937;Béjaïa|Bejaïa;Béjaïa
+C;GBR;Southampton;50.900;-1.400;384417;;
+C;MEX;Celaya;20.530;-100.800;383697;Guanajuato;Guanajuato
+C;COL;Pasto;1.214;-77.281;382236;San Juan de Pasto;San Juan de Pasto
+C;BRA;Caxias do Sul;-29.180;-51.170;381270;;
+C;RUS;Nizhny Tagil;57.920;59.975;381116;;
+C;USA;Des Moines;41.580;-93.620;380655;;
+C;CHN;Xichang;27.880;102.300;379993;;
+C;CHN;Dezhou;37.450;116.300;379555;;
+C;RUS;Sebastopol;44.604;33.524;379200;Sevastopol;Sevastopol
+C;ESP;Vigo;42.220;-8.730;378952;;
+C;ESP;Las Palmas;28.100;-15.430;378495;Las Palmas de Gran Canaria;Las Palmas de Gran Canaria
+C;IND;Parbhani;19.270;76.760;378326;;
+C;DEU;Karlsruhe;49.000;8.400;377487;;
+C;USA;Ogden;41.232;-111.968;377224;;
+C;CHN;Zhoukou;33.630;114.630;377061;;
+C;UKR;Makeevka;48.030;37.975;376610;Makiyivka|Makiivka;Makiyivka
+C;CHN;Putian;25.430;119.020;376558;;
+C;TUR;Kahramanmaraş;37.610;36.945;376045;;
+C;COL;Manizales;5.060;-75.520;375848;;
+C;ESP;Palma de Maiorca;39.574;2.654;375773;Palma|Palma de Mallorca;Palma
+C;NZL;Manukau;-37.000;174.885;375600;Manukau City;Manukau City
+C;IND;Shillong;25.570;91.880;375527;;
+C;IRN;Corramabade;33.480;48.350;375198;Khorramabad;Khorramabad
+C;COL;Villavicêncio;4.153;-73.635;374763;Villavicencio;Villavicencio
+C;BRA;São José do Rio Preto;-20.800;-49.390;374699;;
+C;LTU;Kaunas;54.950;23.880;374643;;
+C;IND;Latur;18.400;76.570;374394;;
+C;MYS;Seremban;2.710;101.940;372917;;
+C;TUR;Denizli;37.770;29.080;372344;;
+C;TUR;Van;38.495;43.400;371713;;
+C;ESP;Corunha;43.330;-8.420;370610;La Coruña|A Coruña;La Coruña
+C;IRN;Abadan;30.331;48.280;370180;;
+C;CHN;Quzhou;28.970;118.870;370000;;
+C;IND;Rajapalayam;9.420;77.580;369991;Rajapalaiyam;Rajapalaiyam
+C;GBR;Reading;51.470;-0.980;369804;;
+C;SAU;Najrã;17.507;44.132;369609;Najran;Najran
+C;BLR;Mahilou;53.899;30.325;369200;Mahilyow|Mogilev;Mahilyow
+C;SAU;Al-Qaṭīf;26.520;50.012;368892;Al-Qatif|Qatif governorate;Al-Qatif
+C;MLT;Valeta;35.900;14.515;368250;Valletta;Valletta
+C;MEX;Mazatlán;23.221;-106.420;368204;Juarez;Juarez
+C;CHN;Longyan;25.074;116.995;367896;;
+C;USA;Hampton;37.030;-76.350;366766;;
+C;USA;Trenton;40.217;-74.743;366513;;
+C;POL;Bydgoszcz;53.120;18.010;366452;;
+C;MYS;Kuantan;3.830;103.320;366229;;
+C;IDN;Gorontalo;0.550;123.070;365497;;
+C;KEN;Nakuru;-0.280;36.070;364727;;
+C;RUS;Vladikavkaz;43.050;44.670;364630;;
+C;PAK;Larkana;27.562;68.207;364033;;
+C;USA;McAllen;26.203;-98.230;364004;;
+C;NZL;Christchurch;-43.535;172.630;363200;;
+C;RUS;Stavropol;45.050;41.980;363064;;
+C;CHN;Sanya;18.259;109.504;362689;;
+C;IND;Bhagalpur;25.230;86.980;361548;;
+C;LSO;Maseru;-29.317;27.483;361324;;
+C;PAK;Shekhupura;31.720;73.990;361303;Sheikhu Pura|Sheikhupura;Sheikhu Pura
+C;PER;Cusco;-13.525;-71.972;361182;Cuzco;Cuzco
+C;GHA;Tamale;9.400;-0.840;360579;;
+C;USA;St. Charles;38.784;-90.506;360485;;
+C;RUS;Ulan-Ude;51.825;107.625;360278;;
+C;BFA;Bobo Dioulasso;11.180;-4.290;360106;;
+C;POL;Lublin;51.250;22.573;360044;;
+C;CAN;Halifax;44.650;-63.600;359111;;
+C;DEU;Augsburg;48.350;10.900;358989;Augsburgo;
+C;MYS;Sungai Petani;5.650;100.479;358499;;
+C;IRQ;Diwaniya;31.989;44.924;358408;Ad Diwaniyah|Al Diwaniyah;Ad Diwaniyah
+C;KAZ;Taraz;42.900;71.365;358153;;
+C;RUS;Simferopol;44.949;34.099;358108;;
+C;FRA;Toulon;43.134;5.919;357693;;
+C;IRN;Zanjan;36.670;48.500;357471;;
+C;ESP;San Sebastián;43.320;-1.980;357468;Donostia-San Sebastián;Donostia-San Sebastián
+C;JPN;Iwaki;37.055;140.890;357309;;
+C;PRY;Encarnación;-27.347;-55.874;357119;;
+C;ARG;Posadas;-27.358;-55.885;357119;;
+C;USA;Provo;40.249;-111.638;356712;;
+C;VNM;Cà Mau;9.177;105.150;356636;;
+C;JPN;Asahikawa;43.755;142.380;356612;;
+C;PAK;Mirpur Khas;25.532;69.012;356435;;
+C;RUS;Arcangel;64.575;40.545;356051;Archangel|Arkhangelsk;Archangel
+C;CHN;Wafangdian;39.626;121.996;355844;;
+C;IDN;Kota Ambon;-3.717;128.200;355596;Ambon;Ambon
+C;MEX;Orizaba;18.850;-97.130;355333;;
+C;CHN;Longxi;35.003;104.671;355037;;
+C;ARG;Santiago del Estero;-27.783;-64.267;354692;;
+C;JPN;Mito;36.370;140.480;353892;;
+C;MAR;Safim;32.320;-9.240;353476;Safi;Safi
+C;KEN;Eldoret;0.520;35.270;353381;;
+C;PAK;Rahim Yar Khan;28.420;70.295;353203;;
+C;COL;Neiva;2.931;-75.330;352855;;
+C;UKR;Vinnytsia;49.225;28.482;352115;Vinnytsya;Vinnytsya
+C;USA;Greenville;34.853;-82.394;350954;;
+C;TWN;Hualien;23.984;121.600;350468;Hualien City;Hualien City
+C;MYS;Kuala Terenggan;5.330;103.120;350210;Kuala Terengganu;Kuala Terengganu
+C;USA;Aurora (Illinois);41.765;-88.300;350000;;
+C;USA;Evanston;42.048;-87.700;350000;;
+C;UZB;Kokand;40.540;70.940;350000;Qoqon;Qoqon
+C;VNM;Long Xuyen;10.380;105.420;350000;Long Xuyên;
+C;VNM;Viet Tri;21.330;105.430;350000;Việt Trì;
+C;CHN;Yumen;39.830;97.730;350000;Yumen City;Yumen City
+C;NLD;Haarlem;52.380;4.630;349957;;
+C;VNM;Buon Ma Thuot;12.667;108.050;349945;Buon Me Thuot|Buôn Ma Thuột;Buon Me Thuot
+C;PER;Chimbote;-9.070;-78.570;349846;;
+C;IND;Muzaffarnagar;29.485;77.695;349706;;
+C;MEX;Novo Laredo;27.500;-99.550;349550;Nuevo Laredo;Nuevo Laredo
+C;IRN;Sanandaj;35.300;47.020;349176;;
+C;AUT;Linz;48.319;14.289;349161;;
+C;ZAF;Nelspruit;-25.470;30.980;348138;Mbombela;Mbombela
+C;USA;Spokane;47.670;-117.420;347705;;
+C;CUB;Camagüey;21.381;-77.917;347562;;
+C;ITA;Verona;45.440;10.990;347459;;
+C;CAN;London;42.970;-81.250;346765;;
+C;KAZ;Astana;51.181;71.428;345604;Nur-Sultã|Nur-Sultan;Nur-Sultan
+C;VEN;Mérida;8.570;-71.183;345489;;
+C;BEL;Charleroi;50.420;4.450;345367;;
+C;RUS;Belgorod;50.630;36.600;345289;;
+C;SDN;Kosti;13.170;32.660;345068;;
+C;IRQ;Amara;31.842;47.151;345007;Al Amarah|Thi Qar;Al Amarah
+C;JPN;Maebashi;36.393;139.073;344871;;
+C;RUS;Kurgan;55.460;65.345;343129;;
+C;PAK;Kohat;33.603;71.433;343027;;
+C;BLR;Vitebsk;55.189;30.185;342700;Vitsyebsk;Vitsyebsk
+C;BRA;Piracicaba;-22.730;-47.641;342209;;
+C;KOR;Yeosu;34.737;127.746;341994;;
+C;PAK;Jhang;31.280;72.325;341210;;
+C;IDN;Pematangsiantar;2.961;99.061;341200;;
+C;TZA;Arusha;-3.360;36.670;341136;;
+C;ARG;Corrientes;-27.490;-58.810;340823;;
+C;JPN;Koriyama;37.410;140.380;340560;Kōriyama;
+C;BGR;Plovdiv;42.154;24.754;340494;;
+C;ZWE;Chitungwiza;-18.000;31.100;340360;;
+C;CHN;Tieling;42.300;123.820;340000;;
+C;CHN;Yan;29.980;103.080;340000;Yaan|Ya'an;Yaan
+C;MEX;Irapuato;20.676;-101.351;339554;;
+C;RUS;Kaluga;54.520;36.270;338978;;
+C;ZAF;East London;-32.970;27.870;338627;;
+C;PRK;Kaesong;37.964;126.564;338155;;
+C;USA;Boise;43.609;-116.227;338071;;
+C;VEN;Ciudad Bolívar;8.100;-63.600;338000;;
+C;JPN;Kawagoe;35.918;139.491;337931;;
+C;NPL;Patan;27.667;85.333;337785;Lalitpur;Lalitpur
+C;VNM;Phan Thiet;10.934;108.100;336846;Phan Thiết;
+C;MYS;Alor Setar;6.113;100.373;336475;;
+C;ESP;Santa Cruz de Tenerife;28.470;-16.250;336061;;
+C;ESP;Gijón;43.530;-5.670;335972;;
+C;JPN;Kochi;33.562;133.538;335570;Kōchi;
+C;USA;Salem;42.522;-70.883;335509;;
+C;BRA;Bauru;-22.330;-49.080;335024;;
+C;THA;Nakhon Ratchasima;15.000;102.100;334984;;
+C;RUS;Oriol;52.970;36.070;334552;Orel|Oryol;Orel
+C;JPN;Takamatsu;34.345;134.045;334223;;
+C;USA;Sanford;28.790;-81.280;333460;;
+C;IND;Muzaffarpur;26.120;85.380;333200;;
+C;COD;Beni;0.490;29.450;332903;;
+C;JPN;Toyama;36.700;137.230;332812;;
+C;CHN;Hangu;39.232;117.777;332793;Lunan;Lunan
+C;SDN;Wad Madani;14.400;33.520;332714;Medani;Medani
+C;BRA;Montes Claros;-16.720;-43.860;332379;;
+C;DEU;Bielefeld;52.030;8.530;331906;;
+C;BDI;Bujumbura;-3.376;29.360;331700;;
+C;CHN;Heyuan;23.730;114.680;330961;;
+C;IND;Mathura;27.500;77.670;330511;;
+C;BGD;Mymensingh;24.750;90.380;330126;;
+C;CHN;Baishan;41.900;126.430;330000;;
+C;IND;Patiala;30.320;76.385;329224;;
+C;PRK;Wonsan;39.160;127.431;329207;;
+C;KAZ;Pavlodar;52.300;76.950;329002;;
+C;USA;Reno;39.530;-119.820;328585;;
+C;BRA;Maringá;-23.410;-51.930;328335;;
+C;IND;Sagar;23.850;78.750;328240;;
+C;AUS;Canberra;-35.283;149.129;327700;Camberra;
+C;RUS;Sóchi;43.590;39.730;327608;Sochi;Sochi
+C;USA;Madison;43.073;-89.401;327447;;
+C;FRA;Montpellier;43.610;3.870;327254;;
+C;BRA;Itajaí;-26.900;-48.680;327126;;
+C;TUN;Sousse;35.830;10.625;327004;;
+C;ROU;Iași;47.168;27.575;325914;;
+C;IND;Berhampur;19.320;84.800;324726;Brahmapur;Brahmapur
+C;IRN;Birjand;32.880;59.220;324703;;
+C;RUS;Iochkar-Ola;56.635;47.875;324406;Yoshkar Ola|Yoshkar-Ola;Yoshkar Ola
+C;JPN;Miyazaki;31.918;131.418;324384;;
+C;USA;Modesto;37.655;-120.990;323386;;
+C;RUS;Volzhsky;48.795;44.774;323293;Volzhskiy;Volzhskiy
+C;CHN;Chenzhou;25.800;113.030;322997;;
+C;ESP;Valladolid;41.650;-4.750;322304;;
+C;IRQ;Kut;32.491;45.830;321521;Al Kut;Al Kut
+C;ESP;Córdoba;37.880;-4.770;321376;Córdova;
+C;RUS;Smolensk;54.783;32.047;320991;;
+C;PRY;Ciudad del Este;-25.517;-54.616;320872;;
+C;BRA;Pelotas;-31.750;-52.330;320674;;
+C;RUS;Podolsk;55.380;37.530;320635;;
+C;UKR;Kherson;46.633;32.601;320477;;
+C;IND;Shahjahanpur;27.880;79.905;320434;;
+C;BRA;Itu;-23.260;-47.300;320170;;
+C;PHL;Legazpi;13.170;123.750;320081;;
+C;JPN;Akita;39.710;140.090;320069;;
+C;CMR;Maroua;10.596;14.325;319941;;
+C;BRA;Anápolis;-16.320;-48.960;319587;;
+C;MEX;Pachuca de Soto;20.106;-98.736;319581;Pachuca;Pachuca
+C;UZB;Bucara;39.780;64.430;319476;Bukhara;Bukhara
+C;RUS;Murmansk;68.970;33.100;319263;;
+C;CAN;Windsor;42.315;-83.037;319246;;
+C;CUB;Holguín;20.887;-76.263;319102;;
+C;KAZ;Öskemen;49.990;82.615;319067;Oskemen;Oskemen
+C;MEX;Tepic;21.505;-104.880;318781;;
+C;RUS;Vladimir;56.130;40.410;318648;;
+C;THA;Hat Yai;6.996;100.471;317954;;
+C;UKR;Poltava;49.574;34.570;317847;;
+C;IND;Nova Délhi;28.600;77.200;317797;Nova Deli|New Delhi;New Delhi
+C;VEN;Cumaná;10.450;-64.180;317603;;
+C;BLR;Hrodna;53.678;23.834;317365;Grodno;Grodno
+C;IND;Rohtak;28.900;76.580;317245;;
+C;EGY;Faium;29.310;30.840;316772;El Faiyum|Faiyum;El Faiyum
+C;ROU;Cluj-Napoca;46.788;23.598;316748;;
+C;NGA;Bauchi;10.310;9.840;316149;;
+C;ESP;Alicante;38.351;-0.484;315863;;
+C;IRN;Dezful;32.380;48.470;315482;;
+C;VEN;Maiquetía;10.600;-66.970;315442;;
+C;COL;Armênia;4.534;-75.681;315328;Armenia;
+C;ROU;Timișoara;45.759;21.223;315053;;
+C;SVN;Liubliana;46.055;14.515;314807;Ljubljana;Ljubljana
+C;ITA;Pescara;42.455;14.219;314789;;
+C;POL;Gdynia;54.520;18.530;314664;;
+C;PHL;Angeles;15.145;120.545;314493;;
+C;CHN;Ninde;26.680;119.530;314077;Jiaocheng;Jiaocheng
+C;EGY;Assuão;24.088;32.899;313442;Aswan;Aswan
+C;BGR;Varna;43.216;27.895;312770;;
+C;DEU;Coblença;50.350;7.600;312633;Koblenz;Koblenz
+C;USA;Youngstown;41.100;-80.650;311990;;
+C;RUS;Cherepovets;59.140;37.910;311850;;
+C;TJK;Qurghonteppa;37.837;68.771;311574;Bokhtar;Bokhtar
+C;KAZ;Semey;50.435;80.275;311353;;
+C;ROU;Galați;45.456;28.046;311156;;
+C;ROU;Brașov;45.648;25.607;311044;;
+C;IND;Sambalpur;21.470;83.970;310852;;
+C;PER;Pucallpa;-8.369;-74.535;310750;;
+C;CHL;Antofagasta;-23.650;-70.400;309832;;
+C;USA;Durham;36.000;-78.920;309495;;
+C;NGA;Sapele;5.890;5.680;309162;;
+C;SYR;Deir ez-Zor;35.330;40.130;309141;Dayr az Zawr;Dayr az Zawr
+C;RUS;Chita;52.055;113.465;308500;;
+C;COL;Valledupar;10.480;-73.250;308237;;
+C;BRA;Vitória da Conquista;-14.850;-40.840;308204;;
+C;MDG;Antsirabe;-19.850;47.033;307921;;
+C;RUS;Nalchik;43.498;43.618;307866;;
+C;UKR;Chernigov;51.505;31.302;307684;Chernihiv;Chernihiv
+C;IND;Ratlam;23.350;75.030;307229;;
+C;MAR;Alcácer-Quibir;35.020;-5.910;306600;Ksar El Kebir|Ksar el-Kebir;Ksar El Kebir
+C;MYS;Tawau;4.271;117.896;306462;;
+C;IND;Firozabad;27.150;78.395;306409;;
+C;BRA;Porto Velho;-8.750;-63.900;306180;;
+C;ARG;San Salvador de Jujuy;-24.183;-65.300;305891;;
+C;BRA;Franca;-20.530;-47.390;305041;;
+C;IND;Rajahmundry;17.030;81.790;304804;Rajamahendravaram;Rajamahendravaram
+C;PHL;Olongapo;14.830;120.283;304388;;
+C;ROU;Craiova;44.326;23.826;304142;;
+C;EGY;Kom Ombo;24.470;32.950;303962;;
+C;VEN;Los Teques;10.420;-67.020;303470;;
+C;ROU;Constança;44.203;28.610;303399;Constanța;Constanța
+C;RUS;Saransk;54.170;45.180;303394;;
+C;CHN;Mengzi City;23.362;103.406;303341;Mengzi;Mengzi
+C;AZE;Ganja;40.685;46.350;303268;Ganca;Ganca
+C;JPN;Hakodate;41.795;140.740;302984;;
+C;DEU;Chemnitz;50.830;12.920;302643;;
+C;GBR;Kingston upon Hull;53.750;-0.330;302296;;
+C;TUR;Batman;37.890;41.140;302074;;
+C;EGY;Qina;26.150;32.720;302027;Qena;Qena
+C;IND;Barddhaman;23.250;87.865;301725;Bardhaman;Bardhaman
+C;UGA;Jinja;0.440;33.200;301619;;
+C;PAK;Gujrat;32.580;74.080;301506;;
+C;RUS;Tambov;52.730;41.430;301482;;
+C;BLR;Brest;52.100;23.700;300715;;
+C;PAK;Mardan;34.200;72.040;300424;;
+C;IND;Bidar;17.923;77.518;300136;;
+C;BEN;Porto-Novo;6.483;2.617;300000;;
+C;KAZ;Qyzylorda;44.800;65.465;300000;Kyzylorda;Kyzylorda
+C;VNM;Rạch Giá;10.015;105.091;300000;;
+C;VNM;Sóc Trăng;9.604;105.980;300000;;
+C;BRN;Bandar Seri Begawan;4.883;114.933;296500;;
+C;TTO;Port of Spain;10.652;-61.517;294934;Port-of-Spain;Port-of-Spain
+C;BRA;Blumenau;-26.920;-49.090;293949;;
+C;BRA;Ponta Grossa;-25.090;-50.160;292177;;
+C;BRA;Limeira;-22.565;-47.402;289665;;
+C;BRA;Petrópolis;-22.509;-43.200;286071;;
+C;PNG;Port Moresby;-9.465;147.193;283733;;
+C;CHE;Berna;46.917;7.467;275329;Bern;Bern
+C;BRA;Crato;-7.230;-39.420;273883;;
+C;NAM;Windhoek;-22.570;17.084;268132;;
+C;GUY;Georgetown;6.802;-58.167;264350;;
+C;BRA;Cabo Frio;-22.890;-42.040;261721;;
+C;BRA;Petrolina;-9.380;-40.510;260985;;
+C;BRA;Uberaba;-19.780;-47.950;260843;;
+C;BRA;Rio Branco;-9.967;-67.800;257642;;
+C;BRA;Cascavel;-24.960;-53.460;257172;;
+C;SUR;Paramaribo;5.835;-55.167;254169;;
+C;BRA;Governador Valadares;-18.870;-41.970;250878;;
+C;BRA;Várzea Grande;-15.650;-56.140;249752;;
+C;BRA;Santa Maria;-29.683;-53.800;249219;;
+C;BRA;Caruaru;-8.280;-35.980;242094;;
+C;BRA;Palmas (Tocantins);-10.238;-48.288;235315;;
+C;BRA;Boa Vista;2.816;-60.666;235150;;
+C;TLS;Díli;-8.559;125.579;234331;Dili;Dili
+C;BRA;Ilhéus;-14.780;-39.050;230622;;
+C;BRA;Santarém;-2.433;-54.700;230428;;
+C;BHS;Nassau;25.083;-77.350;227940;;
+C;BRA;Juazeiro do Norte;-7.210;-39.320;225230;;
+C;BOL;Sucre;-19.041;-65.260;224838;;
+C;CYP;Nicósia;35.167;33.367;224300;Nicosia;Nicosia
+C;BRA;Itabuna;-14.790;-39.280;221938;;
+C;BRA;Imperatriz;-5.520;-47.490;218106;;
+C;LKA;Colombo;6.932;79.858;217000;;
+C;BRA;Marília;-22.210;-49.950;212218;;
+C;BRA;Presidente Prudente;-22.120;-51.390;209502;;
+C;BWA;Gaborone;-24.646;25.912;208411;;
+C;CIV;Yamoussoukro;6.818;-5.276;206499;;
+C;BRA;São Carlos;-22.020;-47.890;205035;;
+C;BRA;Criciúma;-28.680;-49.390;204217;;
+C;BRA;Guaratinguetá;-22.820;-45.190;203580;;
+C;BRA;Timon;-5.115;-42.845;203157;;
+C;BRA;Mossoró;-5.190;-37.340;202583;;
+C;BRA;Sete Lagoas;-19.450;-44.250;201334;;
+C;BRA;Divinópolis;-20.150;-44.900;193832;;
+C;BRB;Bridgetown;13.102;-59.617;191152;;
+C;BRA;Rio Grande;-32.049;-52.120;187838;;
+C;BRA;Arapiraca;-9.750;-36.670;187668;;
+C;BRA;Cachoeiro de Itapemirim;-20.850;-41.130;187019;;
+C;BRA;Rio Claro;-22.410;-47.560;180147;;
+C;BRA;Passo Fundo;-28.250;-52.420;179529;;
+C;FJI;Suva;-18.133;178.442;175399;;
+C;BRA;Nova Friburgo;-22.260;-42.540;171991;;
+C;BRA;Araçatuba;-21.210;-50.450;170024;;
+C;BRA;Barra Mansa;-22.560;-44.170;169386;;
+C;ISL;Reykjavík;64.143;-21.937;166212;;
+C;BRA;Marabá;-5.350;-49.116;166182;;
+C;BRA;Carpina;-7.847;-35.254;165579;;
+C;BRA;Lages;-27.810;-50.310;164676;Lajes;Lajes
+C;BRA;Dourados;-22.230;-54.810;162202;;
+C;BRA;Chapecó;-27.100;-52.640;160157;Xapeco;Xapeco
+C;BRA;Rio Largo;-9.480;-35.840;158545;;
+C;BRA;Barreiras;-12.140;-45.000;158292;;
+C;BRA;Sobral;-3.690;-40.350;157996;;
+C;GNQ;Malabo;3.750;8.783;155963;;
+C;BRA;Rondonópolis;-16.470;-54.640;152912;;
+C;BRA;Guarapuava;-25.380;-51.480;150850;;
+C;BRA;Poços de Caldas;-21.780;-46.570;146588;;
+C;BRA;Cabo de Santo Agostinho;-8.290;-35.030;146219;;
+C;MNE;Podgorica;42.466;19.266;145850;;
+C;BRA;Macaé;-22.380;-41.790;143029;;
+C;BRA;Paranaguá;-25.528;-48.534;141013;;
+C;BRA;Parnaíba;-2.910;-41.770;138008;;
+C;BRA;Castanhal;-1.290;-47.930;137406;;
+C;BRA;Jequié;-13.850;-40.080;135574;;
+C;BRA;Caxias;-4.833;-43.350;134640;;
+C;BRA;Pindamonhangaba;-22.920;-45.470;132218;;
+C;BRA;Jaraguá do Sul;-26.480;-49.100;130130;;
+C;COM;Moroni;-11.704;43.240;128698;;
+C;BRA;Bragança Paulista;-22.953;-46.533;127676;;
+C;BRA;Itapetininga;-23.590;-48.040;126243;;
+C;BRA;Alagoinhas;-12.140;-38.430;124070;;
+C;BRA;Uruguaiana;-29.770;-57.090;123480;;
+C;BRA;Porto Seguro;-16.430;-39.080;123173;;
+C;BRA;Barbacena;-21.220;-43.770;122211;;
+C;BRA;Jaú;-22.290;-48.570;119206;;
+C;BRA;Pouso Alegre;-22.220;-45.940;115201;;
+C;BRA;Botucatu;-22.880;-48.450;113862;;
+C;BRA;Santa Cruz do Sul;-29.710;-52.440;113625;;
+C;CPV;Praia;14.917;-23.517;113364;;
+C;MDV;Malé;4.172;73.509;112927;;
+C;BRA;Conselheiro Lafaiete;-20.670;-43.790;111596;;
+C;BRA;Garanhuns;-8.890;-36.500;110085;;
+C;BRA;Catanduva;-21.140;-48.980;109612;;
+C;LUX;Luxemburgo;49.612;6.130;107260;Luxembourg;Luxembourg
+C;BRA;Apucarana;-23.550;-51.470;107085;;
+C;BRA;Bagé;-31.320;-54.100;106098;;
+C;BRA;Linhares;-19.390;-40.050;105075;;
+C;BRA;Barretos;-20.550;-48.580;101220;;
+C;BRA;Teófilo Otoni;-17.870;-41.500;101170;;
+C;BRA;Passos;-20.710;-46.610;98752;;
+C;BTN;Thimbu;27.473;89.639;98676;Thimphu;Thimphu
+C;BRA;Ubá;-21.120;-42.950;97828;;
+C;BRA;Ourinhos;-22.970;-49.870;97799;;
+C;BRA;Trindade;-16.650;-49.500;97521;;
+C;BRA;Arapongas;-23.410;-51.430;97512;;
+C;BRA;Araguari;-18.640;-48.200;96565;;
+C;BRA;Corumbá;-19.016;-57.650;96520;;
+C;BRA;Erechim;-27.630;-52.270;96087;;
+C;BRA;Juazeiro;-9.420;-40.500;95132;;
+C;BRA;Ponta Porã;-22.530;-55.730;94331;;
+C;BRA;Bento Gonçalves;-29.169;-51.520;94271;;
+C;BRA;Tatuí;-23.350;-47.860;93580;;
+C;BRA;Patos;-7.020;-37.290;92575;;
+C;BRA;Itaituba;-4.259;-55.925;92308;;
+C;BRA;Tubarão;-28.480;-49.020;92275;;
+C;BRA;Muriaé;-21.130;-42.390;91173;;
+C;BRA;Itanhaém;-24.180;-46.800;90385;Itanhaem;Itanhaem
+C;SWZ;Mebabane;-26.317;31.133;90138;Mbabane;Mbabane
+C;BRA;Santana do Livramento;-30.880;-55.530;89694;;
+C;BRA;Nova Lima;-19.980;-43.850;88399;;
+C;BRA;Brusque;-27.130;-48.930;88284;;
+C;STP;São Tomé;0.337;6.730;88219;;
+C;BRA;Assis;-22.660;-50.420;87471;;
+C;BRA;Paulo Afonso;-9.403;-38.222;85350;;
+C;BRA;Ituiutaba;-18.970;-49.460;85345;;
+C;BRA;Cáceres;-16.050;-57.510;85274;;
+C;BRA;Porto de Santana;-0.040;-51.180;83927;Porto Santana;Porto Santana
+C;BRA;Codó;-4.480;-43.880;83288;;
+C;BRA;Araxá;-19.580;-46.950;82595;;
+C;BRA;Lavras;-21.250;-45.010;81472;;
+C;BRA;Avaré;-23.110;-48.930;81285;;
+C;BRA;Formosa;-15.539;-47.340;81232;;
+C;BRA;Itumbiara;-18.400;-49.210;79582;;
+C;BRA;Abaetetuba;-1.725;-48.885;79420;;
+C;BRA;Três Lagoas;-20.790;-51.720;78712;;
+C;BRA;São João del-Rei;-21.130;-44.250;78592;São João del Rei;São João del Rei
+C;BRA;Itaúna;-20.060;-44.570;77400;;
+C;BRA;São Mateus;-18.730;-39.860;77117;;
+C;BRA;Jataí;-17.880;-51.750;76547;;
+C;BRA;São João da Boa Vista;-21.980;-46.790;76540;;
+C;BRA;Tucuruí;-3.767;-49.674;76337;;
+C;SLB;Honiara;-9.438;159.950;76328;;
+C;BRA;Campo Mourão;-24.050;-52.420;75401;Campo Murao;Campo Murao
+C;BRA;Cachoeira do Sul;-30.030;-52.910;74694;;
+C;BRA;Bacabal;-4.230;-44.800;72372;;
+C;BRA;Porto União;-26.240;-51.080;71578;;
+C;BRA;Goiana;-7.560;-35.000;71549;;
+C;BRA;Ijuí;-28.390;-53.920;71202;;
+C;BRA;Altamira;-3.200;-52.210;70888;;
+C;BRA;Paracatu;-17.200;-46.870;70753;;
+C;BRA;Iguatu;-6.360;-39.300;70380;;
+C;BRA;Paragominas;-2.960;-47.490;69613;;
+C;BRA;Guajará-Mirim;-10.800;-65.350;69586;Guajara-Miram;Guajara-Miram
+C;BRA;Jaboticabal;-21.250;-48.330;69394;;
+C;BRA;Balsas;-7.520;-46.050;68056;;
+C;BRA;Santa Inês;-3.660;-45.390;67424;;
+C;BRA;Rio Negro;-26.100;-49.790;65597;;
+C;BRA;Santo Ângelo;-28.300;-54.280;65420;;
+C;BRA;Ji-Paraná;-10.833;-61.967;65016;;
+C;BRA;Gurupi;-11.720;-49.060;64789;;
+C;BRA;Parintins;-2.610;-56.740;64428;;
+C;BRA;Curvelo;-18.760;-44.430;63954;;
+C;BRA;Caçador;-26.770;-51.020;63726;;
+C;BRA;Irecê;-11.300;-41.870;63626;;
+C;BRA;Catalão;-18.180;-47.950;63544;;
+C;BRA;Valença;-13.360;-39.080;63231;;
+C;BRA;Vilhena;-12.717;-60.117;63231;;
+C;BRA;Itapeva;-23.980;-48.880;62957;;
+C;BRA;Tupã;-21.930;-50.520;62035;;
+C;BRA;Fernandópolis;-20.270;-50.260;61931;;
+C;WSM;Apia;-13.836;-171.769;61916;;
+C;BRA;Canela;-29.360;-50.810;60806;;
+C;BRA;Pirassununga;-21.990;-47.430;60413;;
+C;BRA;Pirapora;-17.330;-44.930;60164;;
+C;BRA;Caratinga;-19.790;-42.140;60066;;
+C;BRA;Itapetinga;-15.250;-40.250;59721;;
+C;BRA;São Borja;-28.660;-56.010;59613;;
+C;BRA;Carazinho;-28.290;-52.800;59417;;
+C;BRA;Santa Rosa;-27.870;-54.460;59281;;
+C;BRA;Manacapuru;-3.290;-60.620;59102;;
+C;BRA;Telêmaco Borba;-24.330;-50.620;58880;;
+C;BRA;Guanambi;-14.230;-42.790;58877;;
+C;BRA;Ariquemes;-9.940;-63.080;58096;;
+C;BRA;Timbaúba;-7.500;-35.320;57534;;
+C;BRA;Picos;-7.080;-41.440;57495;;
+C;BRA;Arcoverde;-8.420;-37.070;57163;;
+C;BRA;Bragança;-1.050;-46.770;57163;;
+C;BRA;Cruzeiro do Sul;-7.630;-72.670;56862;;
+C;BRA;Serrinha;-11.650;-39.010;56829;;
+C;BRA;Vacaria;-28.500;-50.940;56765;;
+C;BRA;Janaúba;-15.800;-43.310;56572;;
+C;BRA;Formiga;-20.460;-45.430;56404;;
+C;BRA;Nova Viçosa;-17.880;-39.370;55980;;
+C;BRA;Itapipoca;-3.500;-39.580;55784;;
+C;BRA;Estância;-11.270;-37.450;55654;;
+C;BRA;São Gabriel;-30.320;-54.320;55434;;
+C;BRA;Concórdia;-27.230;-52.030;55367;;
+C;BRA;São José de Ribamar;-2.550;-44.070;55265;;
+C;BRA;Caicó;-6.460;-37.100;54934;;
+C;BRA;Penápolis;-21.410;-50.080;54477;;
+C;AND;Andorra-a-Velha;42.511;1.527;53998;Andorra|Andorra la Vella;Andorra
+C;BRA;Coari;-4.080;-63.130;53305;;
+C;BRA;Registro;-24.490;-47.840;53273;;
+C;BRA;Camaquã;-30.840;-51.810;53169;;
+C;BRA;Crateús;-5.166;-40.666;52933;;
+C;BRA;Andradina;-20.910;-51.380;52406;;
+C;BRA;Garças;-15.880;-52.260;52398;Barra do Garças;Barra do Garças
+C;BMU;Hamilton;32.294;-64.784;52320;;
+C;BRA;Batatais;-20.890;-47.590;51976;;
+C;BRA;Itacoatiara;-3.140;-58.440;51509;;
+C;BRA;Tefé;-3.360;-64.700;51437;;
+C;BRA;Jacundá;-4.439;-49.116;51375;;
+C;BRA;Araguaína;-7.190;-48.210;50444;;
+C;VCT;Kingstown;13.156;-61.220;49485;;
+C;BRA;Quixadá;-4.970;-39.020;49328;;
+C;BRA;Corda;-5.510;-45.260;48901;Barra do Corda;Barra do Corda
+C;BRA;Floriano;-6.770;-43.030;48587;;
+C;BRA;Senhor do Bonfim;-10.450;-40.190;48471;;
+C;BRA;Rio Verde;-17.820;-50.930;48318;;
+C;BRA;Ponte Nova;-20.410;-42.900;48187;;
+C;BRA;Guaxupé;-21.290;-46.710;47889;;
+C;BRA;Goianésia;-15.310;-49.130;47883;;
+C;BRA;Capanema;-1.190;-47.180;47766;;
+C;BRA;Itamaraju;-17.040;-39.530;47628;;
+C;BRA;Campo Belo;-20.890;-45.280;47491;;
+C;BRA;Itaberaba;-12.520;-40.300;47301;;
+C;BRA;Breves;-1.680;-50.490;47164;;
+C;BRA;Leopoldina;-21.530;-42.640;46742;;
+C;BRA;Irati;-25.470;-50.660;45830;;
+C;BRA;Cametá;-2.240;-49.510;45200;;
+C;BRA;Laranjal do Jari;-0.850;-52.480;45000;;
+C;BRA;Piripiri;-4.270;-41.790;44864;;
+C;BRA;Camocim;-2.900;-40.850;44481;;
+C;BRA;Aracati;-4.560;-37.770;44293;;
+C;BRA;Inhumas;-16.360;-49.500;44058;;
+C;VUT;Port Vila;-17.733;168.317;44040;;
+C;BRA;Imbituba;-28.230;-48.660;43450;;
+C;BRA;Araranguá;-28.940;-49.500;43444;;
+C;GMB;Banjul;13.454;-16.592;43094;;
+C;BRA;Canindé;-4.350;-39.310;42720;;
+C;TON;Nuku'alofa;-21.139;-175.221;42620;;
+C;BRA;Salgueiro;-8.060;-39.130;42152;;
+C;BRA;Penedo;-10.270;-36.580;42097;;
+C;BRA;Castro;-24.790;-50.010;42091;;
+C;BRA;Brumado;-14.210;-41.670;41989;;
+C;BRA;Canoinhas;-26.180;-50.400;41498;;
+C;BRA;Jaguaquara;-13.530;-39.970;41498;;
+C;BRA;Garça;-22.220;-49.660;41302;;
+C;BRA;Palmeira dos Índios;-9.417;-36.617;41095;;
+C;BRA;Salinópolis;-0.609;-47.340;40998;;
+C;BRA;Frutal;-20.030;-48.940;40931;;
+C;BRA;Chapadinha;-3.740;-43.360;40804;;
+C;BRA;Aquidauana;-20.470;-55.790;40803;;
+C;BRA;Bom Jesus da Lapa;-13.250;-43.440;40691;;
+C;BRA;Alta Floresta;-9.900;-55.910;40466;;
+C;BRA;Laguna;-28.480;-48.780;39711;;
+C;BRA;Russas;-4.940;-37.980;39465;;
+C;BRA;Palmas (Paraná);-26.480;-52.000;39150;;
+C;BRA;Mineiros;-17.570;-52.560;38951;;
+C;BRA;Pinheiro;-2.520;-45.090;38893;;
+C;BRA;Joaçaba;-27.170;-51.500;38876;;
+C;LCA;Castries;14.008;-60.993;37963;;
+C;BRA;Remanso;-9.600;-42.110;37945;;
+C;BRA;Nanuque;-17.840;-40.350;37824;;
+C;BRA;Diamantina;-18.240;-43.610;37343;;
+C;BRA;Rosário do Sul;-30.250;-54.920;36721;;
+C;BRA;Cristalina;-16.770;-47.610;36531;;
+C;BRA;Salto del Guairá;-24.090;-54.270;36426;Guaira;Guaira
+C;MCO;Mônaco;43.740;7.407;36371;Mónaco|Monaco;Monaco
+C;LIE;Vaduz;47.134;9.517;36281;;
+C;BRA;São Francisco do Sul;-26.240;-48.600;36224;;
+C;BRA;Assu;-5.580;-36.910;36125;Açu;Açu
+C;BRA;Oriximiná;-1.760;-55.870;35581;;
+C;BRA;Barreiros;-8.830;-35.200;35565;;
+C;ATG;Saint John's;17.118;-61.850;35499;;
+C;BRA;Xique-Xique;-10.820;-42.730;35433;;
+C;BRA;Jacarezinho;-23.160;-49.980;35090;;
+C;BRA;Itapecuru-Mirim;-3.400;-44.360;34943;Itapecuru Mirim;Itapecuru Mirim
+C;BRA;Januária;-15.480;-44.370;34811;;
+C;BRA;Osório;-29.880;-50.270;34628;;
+C;BRA;Morrinhos;-17.730;-49.110;34143;;
+C;BRA;Coroatá;-4.130;-44.150;34129;;
+C;GRD;Saint George's;12.053;-61.742;33734;St. George's;St. George's
+C;SYC;Victoria;-4.617;55.450;33576;;
+C;BRA;Capitão Poço;-1.750;-47.090;32704;;
+C;BRA;Maués;-3.390;-57.720;32561;;
+C;BRA;Paranaíba;-19.680;-51.200;32217;;
+C;BRA;Bocaiuva;-17.110;-43.810;32114;Bocaiúva;
+C;BRA;São Luiz Gonzaga;-28.410;-54.960;31798;;
+C;BRA;Campo Maior;-4.820;-42.180;31739;;
+C;BRA;Jacareacanga;-6.228;-57.760;31661;;
+C;BRA;Bugres;-15.070;-57.190;31311;Barra do Bugres;Barra do Bugres
+C;BRA;Tucano;-10.970;-38.790;31203;;
+C;BRA;Presidente Dutra;-5.250;-44.520;30330;;
+C;BRA;Grajaú;-5.810;-46.150;30217;Grajau;Grajau
+C;BRA;Novo Horizonte;-21.460;-49.220;30158;;
+C;BRA;Iturama;-19.730;-50.200;29805;;
+C;BRA;Jaguarão;-32.560;-53.370;29613;;
+C;SMR;San Marino;43.936;12.442;29579;;
+C;BRA;Pontes e Lacerda;-15.220;-59.350;29381;;
+C;BRA;Almenara;-16.170;-40.700;29333;;
+C;BRA;Tauá;-5.999;-40.310;29188;;
+C;KIR;Tarawa do Sul;1.338;173.018;28802;Tarawa|South Tarawa;Tarawa
+C;BRA;Acaraú;-2.890;-40.120;28389;;
+C;BRA;Ubaitaba;-14.300;-39.330;28375;;
+C;BRA;Icó;-6.400;-38.850;28323;;
+C;BRA;Iporá;-16.450;-51.130;28254;;
+C;BRA;Santa Cruz;-6.220;-36.030;27775;;
+C;BRA;Santa Vitória do Palmar;-33.520;-53.370;27775;;
+C;BRA;Óbidos;-1.910;-55.520;27587;;
+C;BRA;Niquelândia;-14.470;-48.470;27541;;
+C;BRA;Colíder;-10.817;-55.451;27139;;
+C;BRA;Conceição do Araguaia;-8.250;-49.290;27115;;
+C;BRA;Aripuanã;-10.177;-59.444;26983;;
+C;BRA;Viana;-3.210;-45.000;26689;;
+C;BRA;Miracema;-21.410;-42.200;26684;;
+C;BRA;Ipu;-4.320;-40.720;26678;Ipú;
+C;BRA;Canavieiras;-15.640;-38.960;26375;;
+C;BRA;Alenquer;-1.940;-54.790;26290;;
+C;BRA;Sena Madureira;-9.070;-68.670;26192;;
+C;BRA;Granja;-3.120;-40.840;25879;;
+C;BRA;Pimenta Bueno;-11.640;-61.210;25762;;
+C;BRA;Lapa;-25.760;-49.730;25621;;
+C;MHL;Majuro;7.103;171.380;25400;;
+C;BRA;São Lourenço do Sul;-31.370;-51.980;25340;;
+C;BRA;Colinas;-6.040;-44.240;25158;;
+C;BRA;Pires do Rio;-17.300;-48.280;24822;;
+C;BRA;Rolim de Moura;-11.730;-61.781;24516;;
+C;BRA;Iguape;-24.720;-47.570;23784;;
+C;BRA;Jardim;-21.480;-56.150;23780;;
+C;BRA;Guanhães;-18.780;-42.950;23727;;
+C;BRA;Itambé;-15.240;-40.630;23558;;
+C;BRA;Santa Maria da Vitória;-13.390;-44.210;23488;;
+C;DMA;Roseau;15.301;-61.387;23336;;
+C;BRA;Quaraí;-30.380;-56.460;23229;;
+C;BRA;Nova Cruz;-6.470;-35.440;23166;;
+C;BRA;Maracaju;-21.610;-55.180;22690;;
+C;BRA;Baturité;-4.330;-38.880;22417;;
+C;BRA;Itaberaí;-16.020;-49.810;22129;;
+C;BRA;Araçuaí;-16.860;-42.070;22005;;
+C;KNA;Basseterre;17.302;-62.717;21887;;
+C;BRA;Eirunepé;-6.660;-69.874;21750;;
+C;BRA;Barras;-4.250;-42.300;21597;;
+C;BRA;Manicoré;-5.812;-61.297;21549;;
+C;BRA;Portel;-1.950;-50.820;21315;;
+C;BRA;Itupiranga;-5.120;-49.300;21301;;
+C;BRA;Paracuru;-3.400;-39.040;21196;;
+C;BRA;Santa Cruz Cabrália;-16.280;-39.030;19545;;
+C;BRA;Viseu;-1.196;-46.140;18958;;
+C;BRA;Ceres;-15.303;-49.605;18759;;
+C;BRA;Apodi;-5.650;-37.800;16757;;
+C;BRA;Vila Bela da Santíssima Trindade;-15.000;-59.950;16271;Santissima Trindade;Santissima Trindade
+C;BRA;Fonte Boa;-2.514;-66.092;16060;;
+C;BRA;São Gabriel da Cachoeira;-0.133;-67.083;15231;;
+C;BLZ;Belmopan;17.252;-88.767;15220;;
+C;BRA;Pedreiras;-4.570;-44.670;13638;;
+C;BRA;Barcelos;-0.975;-62.924;12584;;
+C;BRA;Caracaraí;1.816;-61.128;11368;;
+C;BRA;Alvorada;-12.470;-49.082;10232;;
+C;BRA;Porto Nacional;-10.700;-48.420;9129;;
+C;BRA;Novo Airão;-2.621;-60.944;9049;;
+C;BRA;Sinop;-11.850;-55.460;8961;;
+C;BRA;Tocantinópolis;-6.320;-47.420;8750;;
+C;PLW;Melequeoque;7.487;134.627;7026;Melekeok;Melekeok
+C;BRA;Rosário;-2.940;-44.260;6798;;
+C;TUV;Funafuti;-8.517;179.217;4749;;
+C;FSM;Palikir;6.917;158.150;4645;;
+C;BRA;Tonantins;-2.873;-67.802;4561;;
+C;BRA;Xinguara;-7.101;-49.948;4047;;
+C;BRA;Amapá;2.050;-50.800;1947;;
+C;BRA;Abunã;-9.695;-65.360;1929;;
+C;BRA;Juína;-11.430;-58.766;980;Juina;Juina
+C;BRA;Príncipe da Beira;-12.417;-64.417;956;Principe da Beira;Principe da Beira
+C;VAT;Vaticano;41.903;12.453;832;Vatican City;Vatican City
+C;BRA;Uruará;-3.830;-54.030;10;;
