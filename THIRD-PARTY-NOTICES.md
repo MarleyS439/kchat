@@ -52,7 +52,8 @@ downloaded by `cargo` from [crates.io](https://crates.io) at build time (exact v
 | windows (Windows builds only) | MIT OR Apache-2.0 |
 
 Indirect dependencies are under the same kind of permissive licenses (MIT, Apache-2.0, BSD,
-ISC, Zlib, Unicode-3.0, BSL-1.0, CDLA-Permissive-2.0); `ring` is under Apache-2.0 AND ISC and
+ISC, Zlib, Unicode-3.0, BSL-1.0, CDLA-Permissive-2.0); `ring` is under Apache-2.0 AND ISC, `aws-lc-rs` and `aws-lc-sys` (used by `rustls`) under
+ISC AND Apache-2.0 (with parts under MIT and BSD-3-Clause), and
 `option-ext` (used by `dirs`) under MPL-2.0. To list every crate with its license:
 
 ```bash
@@ -61,7 +62,7 @@ cd core && cargo metadata --format-version 1 --locked | python3 -c 'import json,
 
 ## System components (installed from your distribution)
 
-- **Qt 6** (LGPL-3.0-only), <https://www.qt.io/licensing/open-source-lgpl-obligations>
+- **Qt 6** (Core, Gui, Widgets, DBus, Network, Multimedia; LGPL-3.0-only), <https://www.qt.io/licensing/open-source-lgpl-obligations>
 - **PySide6 and shiboken6** (Qt for Python, LGPL-3.0-only),
   <https://doc.qt.io/qtforpython-6/licenses.html>. KChat does not include PySide6; it uses the copy
   installed on your system.
