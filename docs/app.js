@@ -47,7 +47,7 @@
     navCompat: "Requisitos",
     navInstall: "Instalar",
     navApps: "Mais apps",
-    heroKicker: "Chat mesh por Bluetooth · sem precisar de internet",
+    heroKicker: "Chat mesh por Bluetooth · sem precisar de internet · v1.3.0",
     heroTitle: "Converse com quem está por perto via Bluetooth, direto do KDE Plasma",
     heroLead: "O KChat conversa com quem está ao seu redor via Bluetooth LE, sem internet, rede móvel ou conta, no canal público #mesh ou em conversas privadas criptografadas de ponta a ponta. Ele é compatível com a rede mesh do BitChat, então conversa com os apps BitChat para Android e iOS. Pela internet, ele também entra em canais regionais do Nostr, que você escolhe num globo 3D dos relays.",
     ctaInstall: "Instalar",
