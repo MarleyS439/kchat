@@ -859,6 +859,7 @@ code {
 
 @media (max-width: 520px) {
   .badge-plasma,
+  .badge-version,
   #themeLabel {
     display: none;
   }
